@@ -1,0 +1,55 @@
+{
+  "id": "2026-11-29-1300",
+  "title": "黑粉科技 · 11-29 午报",
+  "updated_at": "2026-11-29T13:04:18.460772+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· GGUF：Q4_K_M 实测达 150.1GB\n· Sam Witteveen 拆解本地双向实时语音模型\n· b12843：修复 KL 散度评测分块参数并同步\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/openharness_Qwen3.5-4B-CalibForge500-E5-20261125-GGUF",
+      "weighted_length": 221,
+      "image": "0.png",
+      "hint": "150GB端侧巨兽与4B本地语音来了（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Hy4-flash-GGUF",
+      "text": "想本地跑腾讯 Hy4-flash 的先看一眼体积，Xylolabs 放出的 GGUF 量化版下载已破 3.7 万，但 Q4_K_M 权重高达 150.1GB，另加 0.73GB 视觉模块。16GB 到 64GB 设备根本吃不下，至少要 192GB 统一内存或多卡服务器。 https://huggingface.co/Xylolabs/Hy4-flash-GGUF",
+      "weighted_length": 221,
+      "image": "1.png",
+      "hint": "腾讯 Hy4-flash 量化版达 150.1GB，64GB 内存装不下"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · HARU-4B",
+      "text": "能在自己电脑上直接跑的实时语音模型来了。Sam Witteveen 最新实测了 4B 参数的 HARU-4B，它支持本地双向实时语音交互，还能按需微调成专属语音助手，上线不到一天播放已破 4.3 万。想折腾离线语音交互的，这期架构与复现拆解值得一看。 https://www.youtube.com/watch?v=rOOG2O3GrpE",
+      "weighted_length": 243,
+      "image": "2.png",
+      "hint": "4B 本地双向实时语音模型 HARU-4B 上手拆解"
+    },
+    {
+      "index": 3,
+      "label": "④ 免费资源 · Algo Lab",
+      "text": "学数据结构和算法总卡在脑补指针移动的，推荐这个完全免费的算法可视化网站 Algo Lab。开发者刚上线了 86 节交互课程，支持多语言，把每个算法画成立体示意图，点一步画面跟着动一步，零成本刷基础比硬啃代码直观太多。 https://x.com/dotey/status/2126782185541689809",
+      "weighted_length": 227,
+      "image": "3.png",
+      "hint": "完全免费算法可视化站 Algo Lab：86 节立体交互课"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · OpenHands v1.46",
+      "text": "开源自主编程 Agent 平台 OpenHands 更新到 v1.46.0 了。这版新增了团队组织共享会话的列表查看与一键取消共享管理，也补上了应用内反馈入口。想零成本在本地搭建自动化写代码工作流的，可以直接升级体验这套开源底座。 https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
+      "weighted_length": 227,
+      "image": "4.png",
+      "hint": "开源自主编程 Agent 底座 OpenHands 升级至 v1.46.0"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Gmail Send-As",
+      "text": "用免费 Gmail 代发自定义域名邮件的开发者注意避坑：Gmail 将于 2027 年 1 月停用外部域名代发功能，HackerNews 上已经顶到 184 分热议。如果你正拿 Cloudflare 邮件转发配 Gmail 白嫖域名邮箱，现在就得提前找替代发信方案。 https://news.ycombinator.com/item?id=50681509",
+      "weighted_length": 233,
+      "image": "5.png",
+      "hint": "Gmail 将于 2027 年 1 月停用外部域名代发功能"
+    }
+  ]
+}
