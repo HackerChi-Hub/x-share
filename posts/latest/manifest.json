@@ -1,15 +1,55 @@
 {
-  "id": "2026-11-28-1933-video",
-  "title": "黑粉科技 · 视频发布 · 免费API大洗牌！22家大模型双网实测：4家停供踩坑",
-  "updated_at": "2026-11-28T19:33:41.835797+08:00",
+  "id": "2026-11-29-0900",
+  "title": "黑粉科技 · 11-29 早报",
+  "updated_at": "2026-11-29T09:03:32.221244+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "昨晚本机直连加代理把 22 家免费API全测了一遍：Mistral、HF、GitHub、Cerebras 免费层全变天，OpenRouter 477 款砍剩 10 个还全是单上游。真能稳跑的 Groq、Gemini、智谱、魔搭和各自注册门槛都摊开写清了，完整正片与总表…\nYouTube：https://youtu.be/xtOjgmDH0BI\nB站：https://www.bilibili.com/video/BV1ZV1Tz1E36",
-      "weighted_length": 271,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· TheDrummer 发布 320B 去对齐微调模型\n· Two Minute Papers 拆解\n· Warden：超八成都在白白浪费大模型 Token\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/AminiTech_Soma-1X-lite-GGUF",
+      "weighted_length": 213,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "GGUF投毒警报与8B本地生图开源（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · GGUF 恶意模型",
+      "text": "本地跑 GGUF 模型千万别闭眼乱下了！安全机构刚披露，Hugging Face 上暗藏恶意软件的 GGUF 模型已导致 2400 人中招。平时下量化权重尽量认准官方仓或靠谱老牌量化作者，遇到陌生账号上传的模型务必先核对来源再运行。 https://news.ycombinator.com/item?id=50676752",
+      "weighted_length": 225,
+      "image": "1.png",
+      "hint": "Hugging Face 恶意 GGUF 模型已致 2400 人中招"
+    },
+    {
+      "index": 2,
+      "label": "③ 实用技巧 · LM Warden",
+      "text": "你的 API 账单可能一直在白烧钱。自托管网关团队 LM Warden 审计了 32 个开源项目，发现超八成都在反复踩坑、白白浪费大模型 Token。他们把常见提示词冗余和上下文开销做成了公开审计报告，自己调 API 前值得对照排雷。 https://lmwarden.com/leanprompt/audits/",
+      "weighted_length": 227,
+      "image": "2.png",
+      "hint": "审计 32 个开源项目发现超八成都在白烧大模型 Token"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · SenseNova-U1.6",
+      "text": "商汤刚开源原生多模态生图改图模型 SenseNova-U1.6-8B-MoT-Native。8B 参数按 FP8 量化约占 10.5GB 显存，16GB Mac 或 RTX 4060 12GB 独显就能本地顺畅跑，同时支持文生图与图像编辑，消费级设备可直接拉权重上手。 https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT-Native",
+      "weighted_length": 223,
+      "image": "3.png",
+      "hint": "商汤开源 8B 多模态生图改图模型，10.5GB 显存可跑"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Turbotap",
+      "text": "AI Agent 终于能直接接管 iPhone 了。GitHub 新开源的 Turbotap 提供了一套 MIT 协议的 CLI 工具，让智能体通过 Wi-Fi 直接驱动你的 iPhone。遇到那些既没网页版、也没 MCP 和 API 的手机原生 App，不用再手动点屏幕，可以顺手接进本地自动化工作流。 https://github.com/Maxteabag/turbotap",
+      "weighted_length": 256,
+      "image": "4.png",
+      "hint": "开源 CLI 工具 Turbotap 让 AI Agent 经 Wi-Fi 控 iPhone"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 本地模型 · GLM-Steam-320B",
+      "text": "去对齐微调圈顶流 TheDrummer 更新了重磅大块头：GLM-Steam-320B-A18B-v2-FP8。它基于智谱 GLM-5.3-Flash 深度微调，总参 320B 但每次仅激活 18B 参数，提供 FP8 开源权重，主打无限制角色扮演与深度生成，有大内存工作站或算力卡的玩家可以重点关注。 https://huggingface.co/TheDrummer/GLM-Steam-320B-A18B-v2-FP8",
+      "weighted_length": 257,
+      "image": "5.png",
+      "hint": "TheDrummer 发布 320B 去对齐微调版 GLM-Steam-v2-FP8"
     }
   ]
 }
