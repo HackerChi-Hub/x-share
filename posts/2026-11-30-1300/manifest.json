@@ -1,0 +1,55 @@
+{
+  "id": "2026-11-30-1300",
+  "title": "黑粉科技 · 11-30 午报",
+  "updated_at": "2026-11-30T13:03:43.413291+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DaisyRose-27B-GGUF\n· GDPx：无模型可靠通关，Gemini 4 Neon\n· llama.cpp b12855 为\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/Qwen3.5-9B-GGUF",
+      "weighted_length": 190,
+      "image": "0.png",
+      "hint": "27B 多模态 19.1GB 本地跑与 14 倍账单反差（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · DaisyRose-27B",
+      "text": "24GB 内存的 Mac 或 3090/4090 玩家有新玩具了！Xylolabs 放出 DaisyRose-27B 的 GGUF 多模态量化权重，4-bit 约占 19.1GB，Apache-2.0 协议，直接用 llama.cpp 就能本地跑图文理解，刚上线下载就破 4,000 了。 https://huggingface.co/Xylolabs/DaisyRose-27B-GGUF",
+      "weighted_length": 219,
+      "image": "1.png",
+      "hint": "27B 多模态 GGUF 上线：19.1GB 本地跑图文"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · GPT-6.2 Sol",
+      "text": "SemiAnalysis 刚放出的 GDPx 法律实务账单挺扎心：覆盖检索、起草和合同审阅八大领域，GPT-6.2 Sol 单任务只要 $0.75，拿到 36.2% 部分得分，反超单任务 $10.71 的 Claude Fable 5.2（33.8%），14 倍差价直接倒挂。 https://x.com/SemiAnalysis_/status/2127190910949585163",
+      "weighted_length": 223,
+      "image": "2.png",
+      "hint": "法律评测账单反差：$0.75 反超 $10.71"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · llama.cpp b12855",
+      "text": "用本地 GGUF 假装 Anthropic 接口的小伙伴可以升级 llama.cpp b12855 了！这次终于在 /v1/messages 的流式和非流式响应里补齐了 timings 字段，之前接 llama-swap 测速老报 -1 的毛病彻底修好，本地调优直观多了。 https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+      "weighted_length": 222,
+      "image": "3.png",
+      "hint": "llama.cpp 修好 Anthropic 接口测速返回 -1"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 重点消息 · Google 账号隔离",
+      "text": "用 Antigravity 最怕连累 Google 主号的同学可以稍微松口气了。宝玉跟进消息称，Noah 封号事件已解决，Google 官方公开承诺「AI 服务违规不株连主账号」，并放宽了短信自助解封。不过主力邮箱和云盘平时还是建议做好隔离备份。 https://x.com/dotey/status/2127234876529119588",
+      "weighted_length": 234,
+      "image": "4.png",
+      "hint": "Google 承诺 AI 服务违规不株连主账号"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 实用技巧 · AI 审阅 PR 四步法",
+      "text": "用 AI 帮着看 GitHub PR 最怕它顺着提交者的烂代码瞎点头。宝玉分享的四步法很实用：先分析问题，再判值不值得改，值得的话先让 AI 独立想一遍怎么实现，最后拿两套方案对照评估 PR，瞬间就能挑出硬伤。 https://x.com/dotey/status/2127192584267395428",
+      "weighted_length": 212,
+      "image": "5.png",
+      "hint": "AI 处理 GitHub PR 与 Issue 的四步防偏法"
+    }
+  ]
+}
