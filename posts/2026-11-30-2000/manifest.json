@@ -1,0 +1,55 @@
+{
+  "id": "2026-11-30-2000",
+  "title": "黑粉科技 · 11-30 晚报",
+  "updated_at": "2026-11-30T20:04:11.944788+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Bartowski发布Gemma-4-GemClone…\n· Google：系自动风控触发，与Antigravity…\n· llama.cpp发布b12859\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/Qwen3-8B-GGUF",
+      "weighted_length": 207,
+      "image": "0.png",
+      "hint": "18GB跑31B多模态！端侧量化与推理加速速报（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Gemma-4 31B GGUF",
+      "text": "31B多模态模型现在单张24GB显卡就能在本地跑起来了。Bartowski刚更新Gemma-4-GemClone-31B的GGUF权重，Q4_K_M体积18.18GB，加1.12GB视觉投影，32GB内存Mac也可直接装入，下载已达7846次，显存偏紧时建议关闭思考模式，避免长推理直接占满上下文窗口。 https://huggingface.co/bartowski/Ateron_Gemma-4-GemClone-31B-GGUF",
+      "weighted_length": 256,
+      "image": "1.png",
+      "hint": "24GB显卡本地跑31B多模态！Gemma-4量化版仅18.18GB"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Spectre-37B-v1",
+      "text": "无审核微调顶流TheDrummer刚放出Spectre-37B-v1，主打深度角色与自由对话，上线很快拿下989次下载。按4-bit量化估算约占25.6GB显存，48GB或64GB统一内存Mac及双24GB显卡可完整装入本地跑，想体验无限制大尺寸文本模型的朋友可直接拉取。 https://huggingface.co/TheDrummer/Spectre-37B-v1",
+      "weighted_length": 243,
+      "image": "2.png",
+      "hint": "TheDrummer发布37B无审核新模型，48GB Mac可本地跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 新潮 Skill · 乔木 UI 插件",
+      "text": "让AI写前端最头疼的就是说不清设计风格，向阳乔木刚把「乔木UI学习」改成了Antigravity原生插件并开源。里面收录了13561套真实界面参考、62个交互组件词典和44种风格，看到喜欢的界面点一下复制就能喂给Agent直接复刻，日常做网页和工具界面省心不少。 https://x.com/vista8/status/2127304046705098824",
+      "weighted_length": 257,
+      "image": "3.png",
+      "hint": "让AI写前端不翻车！13561套UI参考变身AGY开源插件"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · sglang-dmtp",
+      "text": "大模型投机解码又有新提速思路，刚上榜Hugging Face热门论文的DMTP已放出sglang-dmtp开源代码。传统并行块草稿只要第一个候选词验证不通过就会把整块全废掉，新方案借助MTP重点优化首词预测质量，能直接减少无效算力浪费，折腾本地高吞吐推理的可以跟进。 https://github.com/Sylvan820/sglang-dmtp",
+      "weighted_length": 260,
+      "image": "4.png",
+      "hint": "投机解码提速新开源：DMTP专治并行块草稿首词翻车"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Antigravity",
+      "text": "最近不少开发者担心用Antigravity会导致Google账号被封，刚刚终于有官方口径了。据TestingCatalog披露，Google已明确回应这波账号异常源于自动风控系统的误标，并非因为使用Antigravity本身触发封禁，正常遵循平台与Gemini使用政策即可放心继续用。 https://x.com/testingcatalog/status/2127318706271232223",
+      "weighted_length": 254,
+      "image": "5.png",
+      "hint": "Google辟谣封号潮：系自动风控误标，与Antigravity无关"
+    }
+  ]
+}
