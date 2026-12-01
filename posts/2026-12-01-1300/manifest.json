@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-01-1300",
+  "title": "黑粉科技 · 12-01 午报",
+  "updated_at": "2026-12-01T13:04:08.227939+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 阿里通义发布全双工实时语音模型 Qwen-Audio-…\n· Anthropic 推迟下代旗舰预训练至少 6\n· v1.6.8：新增多架构支持并强化 CPU 卸载\n关键门槛都在图里了\nhttps://www.ithome.com/1/034/580.htm",
+      "weighted_length": 233,
+      "image": "0.png",
+      "hint": "通义全双工语音与端侧多模态提速（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Qwen-Audio-3.1",
+      "text": "阿里通义刚发了全双工实时语音模型 Qwen-Audio-3.1-Live，采用交错双流架构，说话时可随时自然打断并并行响应。它支持自定义后端模型，还能直接接入业务 Agent 系统跑实时语音协作，做语音助手和客服的朋友可以重点试下。 https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "weighted_length": 229,
+      "image": "1.png",
+      "hint": "通义发布全双工实时语音模型，支持挂载自定义后端 Agent"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · Anthropic",
+      "text": "Anthropic 突然踩下刹车：下一代旗舰模型预训练至少推迟 6 周，从 11 月顺延到明年 1 月。更罕见的是官方承诺，每款突破能力边界的新模型训练完成后，前 14 天不用于加速自身研发。大厂军备竞赛里主动降速，值得持续观察。 https://x.com/scaling01/status/2127402022626271705",
+      "weighted_length": 230,
+      "image": "2.png",
+      "hint": "Anthropic 推迟下代旗舰预训练 6 周，设 14 天自研冷却期"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · MLX-VLM",
+      "text": "苹果芯片本地多模态检索又有新利器：Mistral 刚开源的 1.24B 多模态向量模型首日就跑通了 MLX-VLM，把图文和视频统一进同一向量空间。M5 Max 实测每秒处理 196.7 张图，4-bit 量化也能拿下 180/180 满检索。 https://x.com/Prince_Canuma/status/2127550525721686189",
+      "weighted_length": 216,
+      "image": "3.png",
+      "hint": "Mistral 1.24B 多模态嵌入首日跑通 MLX，M5 Max 近 200 图/秒"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · gstack",
+      "text": "让 Claude Code 写代码最怕它顺手敲出删库命令。开源项目 gstack 直接给编程 Agent 补齐了工程护栏：自动做代码审查与 QA 验证、内置危险命令拦截，还能让每个 PR 自带测试证据。MIT 协议完全免费，日常重度用 Agent 写代码建议装上。 https://github.com/garrytan/gstack",
+      "weighted_length": 241,
+      "image": "4.png",
+      "hint": "MIT 开源编程 Agent 护栏 gstack，自带审查与危险命令拦截"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · Kandinsky SR 2.0",
+      "text": "想免费给模糊老图做高清放大，不用折腾本地显卡环境了。Hugging Face 飙升榜刚冲上来的 Kandinsky-ImageSR-2.0 在线 Demo，打开网页就能直接上传原图体验超分效果，零成本免部署，临时修图或对比画质非常顺手。 https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "weighted_length": 219,
+      "image": "5.png",
+      "hint": "Kandinsky 图像超分 2.0 在线 Demo 免费开放，浏览器直用"
+    }
+  ]
+}
