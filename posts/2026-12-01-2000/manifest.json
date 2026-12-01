@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-01-2000",
+  "title": "黑粉科技 · 12-01 晚报",
+  "updated_at": "2026-12-01T20:04:40.525374+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 腾讯混元发布原生 3D 生成模型 Hy3D 3.6\n· Antigravity：放行跨工具调用且不连坐主号\n· 腾讯混元 Hy4 flash 在 OpenCode\n关键门槛都在图里了\nhttps://x.com/TencentHunyuan/status/2127381848011731395",
+      "weighted_length": 224,
+      "image": "0.png",
+      "hint": "混元Hy4免费用与Qwen3.6本地跑（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 免费资源 · Hy4 flash",
+      "text": "腾讯混元 Hy4 flash 上线两周就跑出 125T tokens、吸引 16.48 万用户，现在在 OpenCode 里依然可以直接免费白嫖。如果免费额度不够用，还能花 $10 买到价值 $100 的 OpenCode Go 额度，日常写代码或跑批处理任务非常划算，缺备用主力模型的可以直接上手试试。 https://x.com/TencentHunyuan/status/2127608598285230104",
+      "weighted_length": 264,
+      "image": "1.png",
+      "hint": "腾讯混元 Hy4 flash 在 OpenCode 仍可免费白嫖"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · Antigravity",
+      "text": "Google 刚刚改写了 Antigravity 服务条款，新第 6 条明确允许被 Claude Code 等其他 AI 编程工具当成子智能体调用。更重要的是违规只会停用 Antigravity 且支持申诉，不再连坐 Google 主账号，多工具混编工作流终于可以放心跑起来了。 https://x.com/dotey/status/2127614521762074895",
+      "weighted_length": 241,
+      "image": "2.png",
+      "hint": "Google 改写 Antigravity 条款放行 Claude Code 调用"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Qwen3.6-35B-A3B",
+      "text": "Bartowski 放出 Qwen3.6-35B-A3B 灵活对话模板的多模态 GGUF 量化权重，下载量已超 3500 次。它是总参 35B、每次仅激活 3B 的 MoE 架构，4-bit 约占 24GB 内存，32GB Mac 或 24GB 显存单卡就能本地流畅跑起来，兼顾体量与吞吐速度。 https://huggingface.co/bartowski/distil-labs_Qwen3.6-35B-A3B-flexible-chat-template-GGUF",
+      "weighted_length": 239,
+      "image": "3.png",
+      "hint": "Qwen3.6-35B-A3B 多模态 GGUF 量化权重发布"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 重点消息 · Step 5",
+      "text": "阶跃星辰正式发布旗舰模型 Step 5，之前在匿名测试里火过一阵的 HungerG 就是它的早期版本。这次主打日常生产力和 Agent 自主干活，在编程和知识类工作基准上全面超越 Step 5 Preview，国产 Agent 旗舰的竞争又卷到一个新台阶。 https://x.com/StepFun_ai/status/2127593712020799889",
+      "weighted_length": 235,
+      "image": "4.png",
+      "hint": "阶跃星辰正式发布旗舰 Agent 模型 Step 5"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 新潮 Skill · 多Agent编排",
+      "text": "想让 Claude Code 写后端、Codex 写前端，两套工具互不认识怎么搭管道？宝玉拆解了 T3 Code 和 Orca 两个开源编排器，把多 Agent 协同总结成四层架构：先用 MCP 或命令行加 Skill 发现队友，再靠函数调用或信箱传话，思路非常清晰。 https://x.com/dotey/status/2127694846206861746",
+      "weighted_length": 239,
+      "image": "5.png",
+      "hint": "四层架构打通 Claude Code 与 Codex 跨工具协同"
+    }
+  ]
+}
