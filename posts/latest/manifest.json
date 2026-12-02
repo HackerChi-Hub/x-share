@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-02-1252-video",
-  "title": "黑粉科技 · 视频发布 · 大模型降智真相！代码率52%暴跌10%，扒透动态路由",
-  "updated_at": "2026-12-02T12:52:38.463312+08:00",
+  "id": "2026-12-02-1300",
+  "title": "黑粉科技 · 12-02 午报",
+  "updated_at": "2026-12-02T13:03:54.205791+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "付费大模型越用越蠢真不是错觉：斯坦福实测代码率从52%摔到10%，Anthropic复盘认领16%误路由和TPU丢词元。我把18份一手报告和欧美退费法条扒了一遍，顺手整理了3招反制，你最近被哪家坑过👇\nYouTube：https://youtu.be/dAynKd-P6zQ\nB站：https://www.bilibili.com/video/BV1nu1rz7EYW",
-      "weighted_length": 238,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Amazon Ergo 1.1T 稀疏模型登顶美国开源…\n· GPT-6.2-Astra：仅用前代三分之一\n· ScaleDown 获 500 万美元融资\n关键门槛都在图里了\nhttps://www.youtube.com/watch?v=awkIEc8nmNs",
+      "weighted_length": 215,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "亚马逊1.1T开源登顶·端侧去对齐速报（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Amazon Ergo",
+      "text": "亚马逊悄悄拿下了美国开源权重第一。Amazon Ergo 总参 1.1T、每步只激活 55B，在 Artificial Analysis 智商榜跑出 38 分，直接甩开美国同类开源模型 7 分。大总参低激活的 MoE 路线越来越稳，开源第一梯队又要洗牌了。 https://x.com/ArtificialAnlys/status/2127880592868229498",
+      "weighted_length": 226,
+      "image": "1.png",
+      "hint": "亚马逊 1.1T 开源模型登顶美国第一，仅激活 55B"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Inkling-2-Mini",
+      "text": "Inkling-2-Mini 去对齐多模态版来了，Huihui-AI 刚放出完整 GGUF 量化权重。Q4_K_M 主文件精确 15.47GB，加上视觉组件一共不到 16.6GB，24GB 独显或 32GB 内存 Mac 直接离线跑图文，不联网也少了各种莫名拒答。 https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF",
+      "weighted_length": 219,
+      "image": "2.png",
+      "hint": "Inkling-2-Mini 去对齐多模态 GGUF：15.47GB 本地跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Granite-Docling",
+      "text": "1.07GB 就能在 Mac 本地做文档视觉解析，IBM 刚放出 granite-docling-v2-500m 的 MLX 原生权重。16GB 统一内存或 8GB 独显轻松带起，专门啃 PDF 表格和版面提取，把脏活累活留在本地跑既省 API 钱又保隐私。 https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx",
+      "weighted_length": 216,
+      "image": "3.png",
+      "hint": "IBM 放出 1.07GB 文档解析 MLX 权重，16GB Mac 直跑"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · ScaleDown",
+      "text": "刚拿了 500 万美元融资的 ScaleDown，宣布整个 12 月旗下全部 AI 模型免费用。它不卷通用大模型，而是专做极小型的单任务模型，比如从合同里抽日期、给长报告写摘要，高频杂活拿去白嫖省 token 非常划算。 https://x.com/testingcatalog/status/2127900776152629564",
+      "weighted_length": 214,
+      "image": "4.png",
+      "hint": "ScaleDown 获 500 万美元融资，12 月全系微型模型免费"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 开源工具 · GoModel",
+      "text": "嫌 LiteLLM 太重的朋友可以看看 GoModel，一个开源 AI 网关替代方案。作者今年 4 月在 HN 首发，现在已经跑到 145K+ 文档访问并进入生产环境。多模型统一接入、切免费和付费渠道都更利索，自托管开销低得多。 https://gomodel.enterpilot.io/",
+      "weighted_length": 217,
+      "image": "5.png",
+      "hint": "开源 AI 网关 GoModel：更轻量的 LiteLLM 生产级平替"
     }
   ]
 }
