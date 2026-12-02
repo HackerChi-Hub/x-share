@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-02-1305-video",
-  "title": "黑粉科技 · 视频发布 · Linux崛起真相！超算500台、AI机房338:0",
-  "updated_at": "2026-12-02T13:05:43.605516+08:00",
+  "id": "2026-12-02-1308-video",
+  "title": "黑粉科技 · 视频发布 · 鼠标没动一下，电脑怎么就全楼沦陷了？网络蠕虫四十年硬",
+  "updated_at": "2026-12-02T13:08:23.001132+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "都说今年是Linux桌面元年，我翻完Cloudflare和Phoronix实测先泼盆冷水：桌面流量52%是爬虫，单卡跑模型和Win11基本打平。但超算500台全员Linux，MLPerf 6.1机房更是338:0。这期把三道底层基因扒透了，你平时拿哪套系统跑AI👇\nYouTube：https://youtu.be/bVIrWMjEsiU\nB站：https://www.bilibili.com/video/BV1KZ16zRErn",
-      "weighted_length": 270,
+      "text": "《黑客入侵考古》【003】扒最不讲武德的网络蠕虫：88年小莫里斯算错1/7分母瘫痪10%互联网，最后却逆袭回案发地MIT当终身教授；10年震网靠4个零日震碎千台核离心机；17年永恒之蓝被10.69美元域名急刹👇\nYouTube：https://youtu.be/o_w99KCTw2I\nB站：https://www.bilibili.com/video/BV1KZ16zREF1",
+      "weighted_length": 248,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
