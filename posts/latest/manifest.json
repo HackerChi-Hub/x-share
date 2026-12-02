@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-02-0900",
-  "title": "黑粉科技 · 12-02 早报",
-  "updated_at": "2026-12-02T09:04:17.061345+08:00",
+  "id": "2026-12-02-1252-video",
+  "title": "黑粉科技 · 视频发布 · 大模型降智真相！代码率52%暴跌10%，扒透动态路由",
+  "updated_at": "2026-12-02T12:52:38.463312+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen3.8 零误拒去对齐 GGUF 权重体积仅\n· Anthropic 发布格密码学理论论文合集引爆\n· llama.cpp b12909 优化 Vulkan\n关键门槛都在图里了\nhttps://huggingface.co/Abiray/Inkling-2-Mini-Unbound-Uncensored-v3.1-GSQ-RCO-GGUF",
-      "weighted_length": 220,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "付费大模型越用越蠢真不是错觉：斯坦福实测代码率从52%摔到10%，Anthropic复盘认领16%误路由和TPU丢词元。我把18份一手报告和欧美退费法条扒了一遍，顺手整理了3招反制，你最近被哪家坑过👇\nYouTube：https://youtu.be/dAynKd-P6zQ\nB站：https://www.bilibili.com/video/BV1nu1rz7EYW",
+      "weighted_length": 238,
       "image": "0.png",
-      "hint": "1.38GB去对齐Qwen3.8与Grok Build重写（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 重点消息 · Anthropic 格密码",
-      "text": "Anthropic 突然放出格密码学理论论文合集，直接引爆全网抗量子加密大讨论。此前外媒传言用提示词撬动了 ML-KEM 标准，不过安全审查组已确认目前对现行加密无即时威胁，大模型跨界数学研究的速度确实越来越猛了。 https://x.com/AnthropicAI/status/2127538548119339339",
-      "weighted_length": 220,
-      "image": "1.png",
-      "hint": "Anthropic 发布格密码理论论文引爆全网抗量子安全热议"
-    },
-    {
-      "index": 2,
-      "label": "③ 重点消息 · Grok Build",
-      "text": "Cursor 居然正式改名叫 Grok Build 了，而且官方直接宣布从零重写，号称速度飙升 3 到 10 倍、内存占用也压得更低。从 xAI 到 SpaceXAI 再把 Cursor 收编重写，这波编辑器重构的节奏太野了，老用户估计得先适应新名字。 https://x.com/neversitdull/status/2127633937069682742",
-      "weighted_length": 227,
-      "image": "2.png",
-      "hint": "Cursor 更名 Grok Build 并从零重写提速 3-10 倍"
-    },
-    {
-      "index": 3,
-      "label": "④ 本地模型 · Qwen3.8 1.38GB",
-      "text": "1.38GB 就能跑去对齐版 Qwen3.8，老显卡和轻薄本终于又能爽玩了。IndrasMirror 新更的这个 Swift 1.5 XQ 零误拒 GGUF 权重，8GB 独显或 16GB 内存 Mac 直接拉起无压力，想测本地无限制小模型的可以直接冲。 https://huggingface.co/IndrasMirror/Qwen3.8-Flash-Next-Swift-1.5-XQ-Uncensored",
-      "weighted_length": 215,
-      "image": "3.png",
-      "hint": "1.38GB 零误拒去对齐 Qwen3.8，8GB 显卡直接本地跑"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 免费资源 · OpenRouter 免费",
-      "text": "OpenRouter 又上新免费羊毛了，官方模型库刚新增 scaledown/toolcall:free，专打工具调用场景。平时折腾 Agent 工作流或者测函数调用不想烧 API 账单的，直接拿这个免费接口接进去跑，零成本试错真香。 https://openrouter.ai/scaledown/toolcall:free",
-      "weighted_length": 211,
-      "image": "4.png",
-      "hint": "OpenRouter 新上架免费工具调用模型 scaledown/toolcall"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 开源工具 · llama.cpp b12909",
-      "text": "llama.cpp 刚发 b12909，Vulkan 后端迎来低比特量化加速。这次把 IQ1 到 IQ3 网格表改走存储缓冲再进共享内存，减少发散加载；提交记录还明写着由 Claude Opus 5.5 协助完成，AI 都开始给推理引擎写加速补丁了。 https://github.com/ggml-org/llama.cpp/releases/tag/b12909",
-      "weighted_length": 220,
-      "image": "5.png",
-      "hint": "llama.cpp b12909 优化 Vulkan 低比特量化加速推理"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
