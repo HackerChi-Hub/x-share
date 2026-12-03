@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-03-1300",
-  "title": "黑粉科技 · 12-03 午报",
-  "updated_at": "2026-12-03T13:04:12.692243+08:00",
+  "id": "2026-12-03-1321-video",
+  "title": "黑粉科技 · 视频发布 · 肉眼早失效！如何识别AI？15份论文与2亿骗局拆透文",
+  "updated_at": "2026-12-03T13:21:47.847953+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google DeepMind 发布 Gemini\n· Nous Research 桌面端 Hermes\n· OpenRouter 上新零成本模型\n关键门槛都在图里了\nhttps://x.com/GoogleDeepMind/status/2127810443485851867",
-      "weighted_length": 197,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "翻完15份论文和反诈判例，最大反常识不是AI多逼真，而是旧防线全崩了：PNAS盲测肉眼识假脸仅48.2%还更信任合成脸，OpenAI亲爹做的检测器半年就拔插头，香港2亿大案视频会议全员换脸。三界零成本防伪拆透了。\nYouTube：https://youtu.be/Ud9olpHQ1kM\nB站：https://www.bilibili.com/video/BV1V9kzzZEJM",
+      "weighted_length": 254,
       "image": "0.png",
-      "hint": "开源新王Ergo登场：免费100万上下文API与实时语音齐发（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 免费资源 · Particle-1",
-      "text": "OpenRouter 刚上新免费模型 Particle-1，直接给到 1049K 超长上下文，零成本就能接进 Cline、OpenCode 或黑粉盒子处理长文档。不过目前仅 Particle AI 单供应商承载，拿来白嫖测试很香，重要任务记得留好备用线路。 https://openrouter.ai/particle-ai/particle-1",
-      "weighted_length": 223,
-      "image": "1.png",
-      "hint": "OpenRouter 上新 0 元模型 Particle-1，白嫖 1049K 上下文"
-    },
-    {
-      "index": 2,
-      "label": "③ 本地模型 · Amazon Ergo",
-      "text": "亚马逊突然下场开源编程与 Agent 推理模型 Amazon Ergo，权重直接上架 Hugging Face 且免费可商用。云端 Bedrock 定价每100万 token 输入 1 美元、输出 3 美元，还同步接入了自家 Kiro 编程工具，开源编码赛道又添1位狠角色。 https://x.com/dotey/status/2127885185647579533",
-      "weighted_length": 233,
-      "image": "2.png",
-      "hint": "亚马逊开源商用编码与 Agent 模型 Amazon Ergo"
-    },
-    {
-      "index": 3,
-      "label": "④ 重点消息 · Gemini 4 Live",
-      "text": "Google DeepMind 刚刚连发两款音频模型：Gemini 4 Live 主打低延迟自然语音对话，还支持为复杂任务开启思考模式；Gemini 4 Live Translate 则把实时语音翻译扩展到 70 多种语言，速度和准确率同步升级，跨语种交流体验拉满。 https://x.com/GoogleDeepMind/status/2128176059686248660",
-      "weighted_length": 232,
-      "image": "3.png",
-      "hint": "Google 连发两款 Gemini 4 音频模型，支持思考与 70+ 语种翻译"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 重点消息 · 后量子密码 PQC",
-      "text": "罕见一幕：Anthropic、OpenAI、苹果、谷歌、微软、亚马逊、Cloudflare 与 Oracle 八大巨头联名发声，全力支持美国政府与 NIST 推进后量子密码迁移。AI 算力狂飙之外，底层加密体系的代际切换已经进入倒计时。 https://x.com/AnthropicAI/status/2128328091781226844",
-      "weighted_length": 217,
-      "image": "4.png",
-      "hint": "八大科技与 AI 巨头罕见联名，加速推进后量子密码标准迁移"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 开源工具 · Gemini CLI v0.72",
-      "text": "终端写代码党可以升级了：Google 官方刚刚发布 Gemini CLI v0.72.0，重点修掉了嵌套 .gitignore 否定规则失效的顽疾，还顺手改善了 Windows 下的波浪号路径展开与最近会话恢复，日常本地开发稳了不少。 https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-      "weighted_length": 211,
-      "image": "5.png",
-      "hint": "Google 发布 Gemini CLI v0.72.0，修复嵌套忽略规则与路径问题"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
