@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-02-2000",
-  "title": "黑粉科技 · 12-02 晚报",
-  "updated_at": "2026-12-02T20:03:45.495793+08:00",
+  "id": "2026-12-03-0900",
+  "title": "黑粉科技 · 12-03 早报",
+  "updated_at": "2026-12-03T09:03:25.424912+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Anthropic 发布 Claude Fable\n· SemiAnalysis 披露 GPT-6.2\n· llama.cpp 发布 b12924\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/allenai_DR-Tulu2-4B-GGUF",
-      "weighted_length": 191,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 商汤开源循环层端侧多模态权重 SenseNova-Lo…\n· 贝索斯亲自宣布亚马逊开源 1.1T 参数 MoE\n· b12931：RPC 分布式推理新增\n关键门槛都在图里了\nhttps://huggingface.co/OpenUncensored/Ergo-Uncensored",
+      "weighted_length": 225,
       "image": "0.png",
-      "hint": "Claude 5.2与5.66GB端侧多模态速报（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "AI极客早报：55B激活MoE可商与RPC算子探测上线（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · Claude Fable 5.2",
-      "text": "Anthropic 刚刚悄悄放出两款新旗舰 Claude Fable 5.2 和 Mythos 5.2，主打高难推理与长程智能体。两款定价都是输入 8 美元、输出 40 美元每100万 Token，其中 Mythos 5.2 仅向通过网络安全等验证的组织开放，重度调 API 的先盯紧账单。 https://platform.claude.com/docs/en/release-notes/overview",
-      "weighted_length": 242,
+      "label": "② 重点消息 · Amazon Ergo 1.1T",
+      "text": "亚马逊终于下场开源大模型了，贝索斯亲自宣布发布 Ergo。1.1T 总参数 MoE 架构，每 token 激活 55B，允许自由微调、修改并直接商用，既能跑在自有硬件也能上 Bedrock，私有化部署又多了一个顶级底座。 https://x.com/JeffBezos/status/2127828099622695164",
+      "weighted_length": 210,
       "image": "1.png",
-      "hint": "Anthropic 发布 Claude 5.2 双旗舰"
+      "hint": "亚马逊开源 1.1T 模型 Ergo，55B 激活可商用"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · SenseNova-Loop-9B",
-      "text": "5.66GB 就能在本地跑 9B 级多模态！商汤放出 SenseNova-Loop-9B 的 AWQ 量化权重，从原版 17.99GB 瘦身到 8GB 独显和 16GB Mac 都能直接带得动。循环层架构配中英图文理解，想离线识图的可以拉下来试试。 https://huggingface.co/sensenova/SenseNova-Loop-9B-AWQ",
+      "label": "③ 安全深挖 · ML-KEM",
+      "text": "外媒爆出大消息：Anthropic 即将宣布找到攻破抗量子加密标准 ML-KEM 的方法。看过结果的密码学家 Nadim Kobeissi 表示，这看起来完全是通过提示 Claude 发现的。如果属实，AI 攻防拐点来得比预期快得多。 https://x.com/kimmonismus/status/2127496244503228603",
       "weighted_length": 213,
       "image": "2.png",
-      "hint": "5.66GB 本地跑商汤循环层多模态"
+      "hint": "传 Anthropic 纯提示 Claude 攻破抗量子加密"
     },
     {
       "index": 3,
-      "label": "④ 本地模型 · Qwen3.8-Flash-Next",
-      "text": "本地玩家盯紧这个权重：基于 Qwen3.8-Flash-Next 的无审核 GGUF 版在 Hugging Face 已经冲破 43 万次下载。一口气给了 IQ2 到高精度共 15 档量化，不管你是 Mac 还是消费级显卡，走 llama.cpp 都能按显存精准塞进去跑。 https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
-      "weighted_length": 227,
+      "label": "④ 本地模型 · SenseNova-Loop-9B",
+      "text": "端侧多模态再添新兵，商汤日日新开源了循环层高密模型 SenseNova-Loop-9B。实查 Safetensors 权重精确体积 17.99GB，单张 24GB 独显或 32GB 以上内存的 Mac 就能直接本地跑图文理解，下载已破 6,100 次。 https://huggingface.co/sensenova/SenseNova-Loop-9B",
+      "weighted_length": 213,
       "image": "3.png",
-      "hint": "无审核 Qwen3.8 放出 15 档本地量化"
+      "hint": "商汤 17.99GB 端侧多模态模型，32GB Mac 能跑"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · llm-cost-audit",
-      "text": "调旗舰大模型 API 账单莫名其妙飙升，很多时候不是模型太贵，而是代码里藏着白烧 Token 的坑。GitHub 新开源的 llm-cost-audit 专门用来扫描代码库，自动把浪费 LLM Token 的写法揪出来，上线前免费扫一遍真能省不少钱。 https://github.com/florijan12/llm-cost-audit",
-      "weighted_length": 228,
+      "label": "⑤ 开源工具 · llama.cpp b12931",
+      "text": "多机本地组网跑大模型的朋友快升级 llama.cpp b12931。这次给 RPC 模块补上了 SUPPORTS_OP 算子能力探测命令，以前远程节点默认全算子支持导致 Vulkan 跑 Flash Attention 直接崩溃的老毛病终于修掉了。 https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
+      "weighted_length": 212,
       "image": "4.png",
-      "hint": "开源代码扫描器专抓 LLM Token 浪费"
+      "hint": "llama.cpp 更新修补多机 RPC 分布式推理崩溃"
     },
     {
       "index": 5,
-      "label": "⑥ 新潮 Skill · qwen-code v0.29.2",
-      "text": "阿里 qwen-code 更新到 v0.29.2，有两个很实用的工程升级：一是新增只读接口，可直接拉取当前会话里所有可调用的 Skill 名称与描述；二是支持按单模型独立设定 thinking、effort 和上下文上限，轻重任务分开控成本顺手多了。 https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
-      "weighted_length": 232,
+      "label": "⑥ 新潮 Agent · Dictator AI agent",
+      "text": "Telegram 悄悄端出了独立 macOS 测试版应用 Dictator AI agent。底层由 Hermes Agent 驱动，启动后自动配好本地虚拟机并连接 Telegram 账号，关键是原生支持通过 Ollama 调用本地模型，把隐私和算力留在自己电脑上。 https://x.com/testingcatalog/status/2128258781960118411",
+      "weighted_length": 224,
       "image": "5.png",
-      "hint": "qwen-code 开放会话技能只读接口"
+      "hint": "Telegram 推出 macOS 独立智能体，原生接 Ollama"
     }
   ]
 }
