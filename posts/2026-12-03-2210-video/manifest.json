@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-03-2210-video",
+  "title": "黑粉科技 · 视频发布 · 告别截图烧钱！5.5万星 agent-browser",
+  "updated_at": "2026-12-03T22:10:55.661584+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "AI 点网页还在发截图烧钱点歪？实测 5.5 万星 agent-browser：纯 Rust 命令行压成 @e1/@e60 无障碍树，弹窗挡住直接报错绝不瞎蒙；也聊两个实测坑（跳页重拍+无登录态）👇\nYouTube：https://youtu.be/tLgKL_zCyDU\nB站：https://www.bilibili.com/video/BV1UDkkz4EZz\n#agentbrowser #GitHub #AIAgent",
+      "weighted_length": 252,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
