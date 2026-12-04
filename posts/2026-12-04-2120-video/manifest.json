@@ -5,11 +5,13 @@
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "千问4这次值得跑一轮。350 亿主干在软件工程榜拿 61.8，过了 1250 亿主干前代的 58.7。同组独立智能指数 25 分，中位数 11。方寸智匣马上支持，欢迎带着机型和内存来测试。正片和原始数据放首条回复👇\nYouTube：https://youtu.be/k2SmRTmCUZk\nB站：https://www.bilibili.com/video/BV1TFkszBETN",
-      "weighted_length": 248,
+      "label": "千问4快讯 · 复制封面并打开发帖框",
+      "text": "千问4这次值得跑一轮。350 亿主干在软件工程榜拿 61.8，过了 1250 亿主干前代的 58.7。同组独立智能指数 25 分，中位数 11。方寸智匣马上支持，欢迎带着机型和内存来测试。正片和原始数据放首条回复👇",
+      "weighted_length": 186,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "主帖发布后，把以下文案贴到首条回复。\n正片 https://youtu.be/k2SmRTmCUZk\nB站 https://www.bilibili.com/video/BV1TFkszBETN\n模型卡 https://huggingface.co/Qwen/Qwen4-35B-A3B\n独立评测 https://artificialanalysis.ai/models/qwen4-35b-a3b\n本地吞吐 https://unsloth.ai/docs/models/qwen4",
+      "reply_text": "正片 https://youtu.be/k2SmRTmCUZk\nB站 https://www.bilibili.com/video/BV1TFkszBETN\n模型卡 https://huggingface.co/Qwen/Qwen4-35B-A3B\n独立评测 https://artificialanalysis.ai/models/qwen4-35b-a3b\n本地吞吐 https://unsloth.ai/docs/models/qwen4",
+      "reply_weighted_length": 153
     }
   ]
 }
