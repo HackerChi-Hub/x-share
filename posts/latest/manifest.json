@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-04-1628-video",
-  "title": "黑粉科技 · 视频发布 · 一句话本地剪片！ffmpeg-skill｜热库速览【",
-  "updated_at": "2026-12-04T16:28:03.977024+08:00",
+  "id": "2026-12-04-1630-video",
+  "title": "黑粉科技 · 视频发布 · 散笔记变白板！obsidian-skills｜热库速",
+  "updated_at": "2026-12-04T16:30:52.571233+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "试了下 ffmpeg-skill，把一段 12 秒录屏剪成 6 秒竖屏。它能剪片、去静音、加字幕、调响度，剪完还能打开本地审片页核对结果。语音自动转字幕得另备转录引擎。原链和安装命令放一楼。\nYouTube：https://youtu.be/22bxJHdCUBk\nB站：https://www.bilibili.com/video/BV1D8kpzuEuH",
-      "weighted_length": 232,
+      "text": "我把六篇 Markdown 笔记串成一张 Obsidian 原生白板，双击卡片还能回到原文。故意改错一处文件路径，白板当场提示未找到原文件。官方技能和安装命令放一楼。\nYouTube：https://youtu.be/rbblX9e393U\nB站：https://www.bilibili.com/video/BV1Dtkpz6Ezp",
+      "weighted_length": 208,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
