@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-1630-video",
-  "title": "黑粉科技 · 视频发布 · 散笔记变白板！obsidian-skills｜热库速",
+  "title": "黑粉科技 · 视频发布 · 散笔记变白板！obsidian-skills｜热库速览【03】",
   "updated_at": "2026-12-04T16:30:52.571233+08:00",
   "entries": [
     {
@@ -9,7 +9,9 @@
       "text": "我把六篇 Markdown 笔记串成一张 Obsidian 原生白板，双击卡片还能回到原文。故意改错一处文件路径，白板当场提示未找到原文件。官方技能和安装命令放一楼。\nYouTube：https://youtu.be/rbblX9e393U\nB站：https://www.bilibili.com/video/BV1Dtkpz6Ezp",
       "weighted_length": 208,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "主帖发布后，将以下文字贴到首条回复。\n项目 https://github.com/obsidianmd/obsidian-skills\ncodex plugin marketplace add obsidianmd/obsidian-skills",
+      "reply_text": "项目 https://github.com/obsidianmd/obsidian-skills\ncodex plugin marketplace add obsidianmd/obsidian-skills",
+      "reply_weighted_length": 84
     }
   ]
 }
