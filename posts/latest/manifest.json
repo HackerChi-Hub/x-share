@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-04-2148-video",
+  "id": "2026-12-04-2151-video",
   "title": "黑粉科技 · 视频发布 · Qwen4-35B-A3B 本地免费实测！32.8G",
-  "updated_at": "2026-12-04T21:48:11.125390+08:00",
+  "updated_at": "2026-12-04T21:51:37.042413+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "在 M5 Pro 64GB 实测 Qwen4-35B-A3B：32.8G 靠 SSD 词表只占 21G 内存（峰值 27G），6 题看图 71/71 满分飙 100 tok/s，2D 物理 94 分；但 3D 机械臂第 347 行多写个 Math.PI 把夹爪翻倒立了。避坑：别拉普通 4-bit，KLD 比…\nYouTube：https://youtu.be/Ea00I9H7Nzw\nB站：https://www.bilibili.com/video/BV1yUk4zkEmT",
-      "weighted_length": 271,
+      "text": "M5 Pro 64GB 零样本实测 Qwen4-35B-A3B：32.8G靠SSD词表仅占21G内存（峰值27G），6图看图71/71满分飙100 tok/s，2D物理94分；但3D机械臂347行多写Math.PI把夹爪翻倒立了。避坑：别拉普通4-bit，认准oQ4e-mtp。\nYouTube：https://youtu.be/Ea00I9H7Nzw\nB站：https://www.bilibili.com/video/BV1yUk4zkEmT",
+      "weighted_length": 256,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
