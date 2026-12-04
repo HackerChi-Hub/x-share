@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-04-1300",
-  "title": "黑粉科技 · 12-04 午报",
-  "updated_at": "2026-12-04T13:04:15.590567+08:00",
+  "id": "2026-12-04-1327-video",
+  "title": "黑粉科技 · 视频发布 · MiniMax M4 实测翻车还是真香？便宜6.5倍",
+  "updated_at": "2026-12-04T13:27:25.403622+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 阿里通义开源 Qwen4-35B-A3B 多模态\n· M4：3T 开源权重打出 Terra 级低价与高前端审美\n· v0.1.928-beta：9.3GB 跑\n关键门槛都在图里了\nhttps://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "weighted_length": 218,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "用本地 Key 实测刚发的 MiniMax M4，体感冰火两重天：多轮财报工具调用 5.08 秒 154 tok/s 满分，可单轮写代码根本刹不住——7 组共 7.1 万词，94.1% 全在空想，补测 64K 直接弹 429 烧光套餐。完整实测与保命调参。\nYouTube：https://youtu.be/KDS5HNCFBhs\nB站：https://www.bilibili.com/video/BV1JvkWzRE2k",
+      "weighted_length": 262,
       "image": "0.png",
-      "hint": "Qwen4-35B仅9.3GB本地跑，端侧MoE大爆发（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 重点消息 · Qwen4-35B-A3B",
-      "text": "阿里通义刚放出 Qwen4-35B-A3B，35B 总参仅激活 3B，支持图文多模态与 Apache-2.0 协议。不过原版权重实查 105.84GB，需 192GB+ 内存或多卡，普通 16-64GB 电脑别盲目下原版，直接蹲量化版更稳。 https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "weighted_length": 205,
-      "image": "1.png",
-      "hint": "阿里开源 Qwen4-35B-A3B 多模态 MoE，注意原版权重高达 105.84GB"
-    },
-    {
-      "index": 2,
-      "label": "③ 开源工具 · Unsloth",
-      "text": "Qwen4-35B-A3B 刚发布，Unsloth v0.1.928-beta 就把门槛直接打下来了。用它的 Dynamic GGUF 最低只要约 9.3GB 内存或显存就能本地跑起带视觉与 1M 上下文的 35B MoE，这版还支持直接在 GGUF 上训 LoRA 以及知识库图视频检索，端侧玩家必升。 https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta",
-      "weighted_length": 247,
-      "image": "2.png",
-      "hint": "Unsloth v0.1.928-beta 首日支持 Qwen4-35B，9.3GB 内存就能本地跑"
-    },
-    {
-      "index": 3,
-      "label": "④ 本地模型 · MiniCPM5-15B",
-      "text": "面壁智能悄悄端出 MiniCPM5-15B-A2.5B，总参 15B 每次只激活 2.5B，专为端侧长上下文与工具调用打造。实查原版 Safetensors 权重 27.95GB，64GB 统一内存 Mac 或双 24GB 显卡可直接跑原版，后续量化出来后普通 16GB 电脑也很有戏。 https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "weighted_length": 238,
-      "image": "3.png",
-      "hint": "面壁开源端侧 MoE MiniCPM5-15B-A2.5B，原生权重 27.95GB"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 免费资源 · OpenRouter",
-      "text": "OpenRouter 免费模型池刚刚上新了 particle-ai/particle-1:free，零成本就能通过标准 API 直接调用。平时用本地聚合网关或者免费额度跑日常问答、轻度自动化任务的朋友，可以顺手把它加进备用通道里测测稳定性和响应速度。 https://openrouter.ai/particle-ai/particle-1:free",
-      "weighted_length": 230,
-      "image": "4.png",
-      "hint": "OpenRouter 免费池上新 particle-ai/particle-1:free，零成本直连"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 重点消息 · MiniMax M4",
-      "text": "MiniMax M4 这波 3T 开源权重模型在中文开发者圈炸锅了。博主 Orange 实测指出两大亮点：一是在算力与数据紧缺下依然练出了接近 Opus 5.5 的前端审美；二是国产卡推理优化极猛，硬把 3T 级模型价格打到了 Terra 档位，性价比直接拉满。 https://x.com/oran_ge/status/2128652334557184258",
-      "weighted_length": 242,
-      "image": "5.png",
-      "hint": "MiniMax M4 3T 开源权重模型刷屏：高前端审美叠加国产卡推理低价"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
