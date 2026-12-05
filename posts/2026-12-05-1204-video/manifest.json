@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-05-1204-video",
+  "title": "黑粉科技 · 视频发布 · 1.2G内存Mac本地读图！开源视觉框架 MLX-V",
+  "updated_at": "2026-12-05T12:04:15.121738+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "试了专为苹果芯片做的开源视觉框架 MLX-VLM：5 亿参数 4-bit 小模型离线读交付截图，状态和数字全对，峰值内存才 1.2GB。但也测出边界——同一张图缩小后再问就读错了，有小字记得先裁出来放大再喂。原链和仓库放一楼👇\nYouTube：https://youtu.be/HmHb_ZKjmkE\nB站：https://www.bilibili.com/video/BV1j9kazyE2U",
+      "weighted_length": 265,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
