@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-05-1157-video",
-  "title": "黑粉科技 · 视频发布 · 微软19万星开源！办公文档一键转Markdown M",
-  "updated_at": "2026-12-05T11:57:13.083525+08:00",
+  "id": "2026-12-05-1200-video",
+  "title": "黑粉科技 · 视频发布 · Mac本地1秒出SRT字幕！5.5万星 whispe",
+  "updated_at": "2026-12-05T12:00:41.147861+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "把 Word 和 Excel 交付单直接喂给 AI，表格老变形？试了微软 19 万星开源的 MarkItDown：标题、单元格一键转 Markdown，字段全对齐。踩坑点也测出来了——纯图扫描 PDF 直接转会空，先跑本地 OCR 再转才读出四位编号。原链和…\nYouTube：https://youtu.be/ra-y9jAGdqk\nB站：https://www.bilibili.com/video/BV12vkazoEmZ",
-      "weighted_length": 272,
+      "text": "拿 12 秒真人录音在 M5 Pro 上实测 5.5 万星的 whisper.cpp：离线跑 Base 模型只用 1.07 秒直接出 SRT 字幕。对比下来 Tiny 虽快但把词听歪了，换 Base 立刻纠正，不过人名和尾部时间码仍要人工核一眼。原链和命令放一楼👇\nYouTube：https://youtu.be/V2hEmmshJOY\nB站：https://www.bilibili.com/video/BV14vkazoEWj",
+      "weighted_length": 268,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
