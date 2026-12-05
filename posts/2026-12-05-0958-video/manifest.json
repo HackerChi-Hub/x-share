@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-05-0958-video",
+  "title": "黑粉科技 · 视频发布 · 装个免费技能，私钥和账单可能一起送走！agent-s",
+  "updated_at": "2026-12-05T09:58:31.151787+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "装个免费技能，私钥和账单可能一起送走！\nagent-scan：Snyk 开源的 AI 技能安全扫描器\n✓ 3.3k stars · Apache-2.0\n✓ 一行命令扫遍本机 Agent 配置\n✓ 揪出提示注入和工具投毒\n实测：inspect 免费免 token，scan 要 Snyk token 有日限，扫 MCP 会真跑命令。\n…\n#热库速览 #GitHub #AI安全",
+      "weighted_length": 268,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
