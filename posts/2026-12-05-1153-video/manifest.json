@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-05-1153-video",
+  "title": "黑粉科技 · 视频发布 · 终端回显压掉98%！8.8万星省Token神器 RT",
+  "updated_at": "2026-12-05T11:53:30.609643+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "64 个测试全过，终端还在刷 64 行废话烧 AI Token？实测 8.8 万星的 RTK：同一组 cargo test 回显从 2,211 字节压到 40 字节（少了 98.2%）。特意加了条失败测试，断言和退出码 101 照常保留，排错也能切回原文。原链和安装…\nYouTube：https://youtu.be/l4VtirxpQXM\nB站：https://www.bilibili.com/video/BV1xvkazoEx8",
+      "weighted_length": 271,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
