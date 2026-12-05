@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-05-1204-video",
-  "title": "黑粉科技 · 视频发布 · 1.2G内存Mac本地读图！开源视觉框架 MLX-V",
-  "updated_at": "2026-12-05T12:04:15.121738+08:00",
+  "id": "2026-12-05-1300",
+  "title": "黑粉科技 · 12-05 午报",
+  "updated_at": "2026-12-05T13:04:30.856766+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "试了专为苹果芯片做的开源视觉框架 MLX-VLM：5 亿参数 4-bit 小模型离线读交付截图，状态和数字全对，峰值内存才 1.2GB。但也测出边界——同一张图缩小后再问就读错了，有小字记得先裁出来放大再喂。原链和仓库放一楼👇\nYouTube：https://youtu.be/HmHb_ZKjmkE\nB站：https://www.bilibili.com/video/BV1j9kazyE2U",
-      "weighted_length": 265,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4 开放 35B 多模态权重，激活参数 3B\n· 独立评测称 Qwen4 小模型智力指数领先 5 分\n· llama.cpp 更新 Qwen4 多令牌预测计算路径\n关键门槛都在图里了\nhttps://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit",
+      "weighted_length": 235,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "千问开放权重，端侧部署先看内存（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Qwen4-35B-A3B",
+      "text": "千问把 35B 多模态模型开放了，每次只激活 3B 参数。原生100万令牌上下文，许可也给到 Apache 2.0。真正要留神的是内存：激活少，不代表只装那点权重，长上下文还会继续吃容量。先按设备挑版本，别被参数名骗了。 https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "weighted_length": 221,
+      "image": "1.png",
+      "hint": "千问开放多模态权重，激活参数仅占小部分"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · MedGemma 2",
+      "text": "医疗模型的量化主权重不到 5GB，但别漏下视觉文件。这个版本主权重 4.77GB，另有 0.92GB 视觉投影，标注门槛是 8GB 显存或 16GB Mac。文件小不等于运行零开销，更不等于能替医生诊断，拿来研究和正式看病是两回事。 https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF",
+      "weighted_length": 223,
+      "image": "2.png",
+      "hint": "医疗模型量化权重不到5GB，视觉文件另算"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · llama.cpp",
+      "text": "本地跑千问，推理引擎又有新改动。这版把多令牌预测里的投影合成单次矩阵乘法，苹果芯片也有现成构建。先别脑补速度翻倍，发布说明没有给倍数。用对应模型的人值得关注，其他模型则不能直接套用这项更新的收益。 https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+      "weighted_length": 220,
+      "image": "3.png",
+      "hint": "本地推理更新，千问多令牌投影改走合并计算"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · Tinsel Alpha",
+      "text": "100万上下文接口标价 0 元，这次是 Tinsel Alpha。窗口给到 1049K，可以接进常用客户端处理长材料。但只有单家供应商，速率和每日额度也没写清楚。省钱入口值得收下，关键任务别只押它一个，免费价格不是永久稳定的承诺。 https://openrouter.ai/stealth/tinsel-alpha",
+      "weighted_length": 229,
+      "image": "4.png",
+      "hint": "100万上下文接口免费，只有单家供应商承载"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 实用技巧 · Token Misuse",
+      "text": "智能体账单爆了，先别急着怪模型太贵。谷歌这套异常检测专门盯令牌突增、递归摘要和无限循环，用统计分析加大模型区分正常重度使用与失控消耗。真正该警惕的是任务没往前走，调用却一直继续，换便宜模型也未必堵得住。 https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "weighted_length": 226,
+      "image": "5.png",
+      "hint": "智能体账单失控，谷歌盯上递归摘要与死循环"
     }
   ]
 }
