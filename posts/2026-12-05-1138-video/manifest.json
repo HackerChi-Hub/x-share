@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-05-1138-video",
+  "title": "黑粉科技 · 视频发布 · 别让AI乱改全局！网页圈行审计划 Plannotat",
+  "updated_at": "2026-12-05T11:38:04.184993+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "让 AI 助手只改文件名，它却准备动全局配置？试了 1.6 万星开源审阅台 Plannotator：浏览器直接打开计划，划一行就能把批注和行号绑回去。实测退回本地 JSON 很稳，但审完计划助手还得重改稿，改动范围记得再过一遍。原链和…\nYouTube：https://youtu.be/hycen_P6wr4\nB站：https://www.bilibili.com/video/BV1mvkazoE3R",
+      "weighted_length": 271,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
