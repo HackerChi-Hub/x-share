@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-05-1014-video",
-  "title": "黑粉科技 · 视频发布 · AI生成的网页一眼假？反AI味设计神器来了！Hall",
-  "updated_at": "2026-12-05T10:14:49.934305+08:00",
+  "id": "2026-12-05-1107-video",
+  "title": "黑粉科技 · 视频发布 · 让AI用你已登录的浏览器！BrowserSkill｜",
+  "updated_at": "2026-12-05T11:07:25.800697+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "AI 生成的网页，一眼就能看出是机器做的？\n本期介绍 Hallmark：一个专治 AI 味的设计技能，让 AI 生成的页面看起来像人做的，不像机器生成的。\n✓ 66,900+ stars · MIT 完全免费开源\n✓ 16 条硬性设计底线，禁紫色渐变、禁卡片套卡片\n✓ 50 个材质主题库，真实照片、真实数据\n✓ 生成完还…",
-      "weighted_length": 269,
+      "text": "让 AI 帮你操作网页，它却连登录态都没有？\n本期介绍腾讯开源的 BrowserSkill：让 AI Agent 直接接管你已登录的浏览器标签页，不用重新扫码登录。\n✓ 10,900+ stars · MIT 完全免费开源\n✓ 支持 Claude Code / Codex / Cur…\nYouTube：https://youtu.be/i_7WBNOjyf4\nB站：https://www.bilibili.com/video/BV1DHk8zZE1z",
+      "weighted_length": 270,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
