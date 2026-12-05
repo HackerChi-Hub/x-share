@@ -1,13 +1,13 @@
 {
   "id": "2026-12-05-1014-video",
-  "title": "黑粉科技 · 视频发布 · 让AI用你已登录的浏览器！BrowserSkill｜",
-  "updated_at": "2026-12-05T10:14:13.214015+08:00",
+  "title": "黑粉科技 · 视频发布 · Office订阅一年几百块？免费开源平替来了！Gen",
+  "updated_at": "2026-12-05T10:14:24.755930+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "让 AI 帮你操作网页，它却连登录态都没有？\n本期介绍腾讯开源的 BrowserSkill：让 AI Agent 直接接管你已登录的浏览器标签页，不用重新扫码登录。\n✓ 10,900+ stars · MIT 完全免费开源\n✓ 支持 Claude Code / Codex / Cursor / DeepSeek Harness 等 15 种 Agent\n✓ 浏览器扩展 + 本地 dae…",
-      "weighted_length": 270,
+      "text": "Office 订阅一年几百块，其实有免费开源平替！\n本期介绍 GenOffice：一个免费开源的 AI Office 套件，支持 Word、Excel、PPT 的创建、编辑和格式转换。\n✓ 13,400+ stars · Apache-2.0 完全免费开源\n✓ 读写真正的 .docx / .xlsx / .pptx 文件，不转私有格式\n✓ 内置 AI agent 直接编辑文…",
+      "weighted_length": 269,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
