@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-06-2000",
-  "title": "黑粉科技 · 12-06 晚报",
-  "updated_at": "2026-12-06T20:04:30.297108+08:00",
+  "id": "2026-12-07-0652-video",
+  "title": "黑粉科技 · 视频发布 · 零点击漏洞：不点链接不亮屏就能接管手机？700万美元",
+  "updated_at": "2026-12-07T06:52:29.167031+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· ISTA-DASLab 发布 Qwen4-35B-A3…\n· Qwen4-35B-A3B 跑出 Opus 4.8\n· OpenAI 开源终端编程代理 openai/code…\n关键门槛都在图里了\nhttps://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
-      "weighted_length": 213,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "零点击漏洞：不点链接不亮屏就能接管手机？《黑客入侵考古【005】》拆透 700 万美元零点击完整链、FORCEDENTRY 用 7 万条 JBIG2 传真指令搭出 64 位虚拟电脑、三角测量行动敲开芯片未公开 MMIO 寄存器，以及普通人三条零成本…\nYouTube：https://youtu.be/--AakDuBAHw\nB站：https://www.bilibili.com/video/BV1c6CVzvEAs",
+      "weighted_length": 272,
       "image": "0.png",
-      "hint": "AI挖出加密弱点与Qwen4端侧20GB权重（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 重点消息 · Anthropic×OpenAI",
-      "text": "Anthropic 和 OpenAI 罕见发了同一份联合声明：两家在测试未发布新模型时，各自在保护日常互联网的部分加密算法里发现了底层数学弱点。前沿模型的能力边界已经触及密码学底层，基础设施安全评估要全面提速了。 https://x.com/AnthropicAI/status/2129264898932899987",
-      "weighted_length": 218,
-      "image": "1.png",
-      "hint": "两大 AI 巨头罕见联手发声明：未发布模型挖出加密算法弱点"
-    },
-    {
-      "index": 2,
-      "label": "③ 本地模型 · Qwen4-35B-A3B",
-      "text": "Qwen4-35B-A3B 的端侧高精 GGUF 权重已放出，Q8_0 精确体积仅 20.27GB。作为总参 35B、仅激活 3B 的开源 MoE 模型，24GB 独显或 32GB 统一内存 Mac 都能轻松跑起来，吞吐轻快且原生支持100万上下文，本地部署性价比拉满。 https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "weighted_length": 229,
-      "image": "2.png",
-      "hint": "20.27GB 就能本地跑 Q8_0！Qwen4-35B-A3B 精确权重放出"
-    },
-    {
-      "index": 3,
-      "label": "④ 免费资源 · Antigravity",
-      "text": "Google 刚宣布 Antigravity 活跃用户突破 500 万，顺手把所有人的使用额度全部重置了。之前把免费额度薅光、卡在半路的开发者现在可以立刻回去继续免费测，这波官方回血非常实在，趁刚重置赶紧把积压的复杂任务跑一遍。 https://x.com/testingcatalog/status/2129339180241093085",
-      "weighted_length": 227,
-      "image": "3.png",
-      "hint": "Google Antigravity 破 500 万活用户，全体用户免费重置额度"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 开源工具 · openai/codex",
-      "text": "OpenAI 开源的终端编程代理 codex 已经飙到 13.7 万星，今天还在高频更新。项目用纯 Rust 编写、采用 Apache-2.0 协议完全免费，直接常驻命令行帮你读代码、改文件和跑测试，不依赖重型 IDE 就能在本地搭起轻快的工作流。 https://github.com/openai/codex",
-      "weighted_length": 229,
-      "image": "4.png",
-      "hint": "纯 Rust 开源终端编程代理 openai/codex 飙升至 13.7 万星"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 重点消息 · FreeBSD 15.2",
-      "text": "AI 找漏洞已经开始直接改写操作系统的发版节奏了。FreeBSD 官方宣布，受 AI 发现的安全漏洞公告影响，原定推出的 FreeBSD 15.2 正式版不得不推迟发布，先推进 RC2 修复。从核心系统到日常开源组件，AI 自动化审计正在重塑安全基线。 https://www.phoronix.com/news/FreeBSD-15.2-RC2",
-      "weighted_length": 239,
-      "image": "5.png",
-      "hint": "AI 挖出安全漏洞直接改写发版计划，FreeBSD 15.2 宣布推迟"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
