@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-06-1634-video",
+  "title": "黑粉科技 · 视频发布 · MiniCPM5-15B-A2.5B真机实测！不到1",
+  "updated_at": "2026-12-06T16:34:17.987399+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "刚在 M5 Pro 上把 MiniCPM5-15B-A2.5B 拆了一遍：不到 10G 塞进 16G 本，DSpark 改 n=4 飙到 122.8 tok/s，37 秒全自动修通 3 模块单测；但硬刚 Qwen4 前端居然把 CDN 的 @ 脱敏成 <邮箱> 还白屏。完整实测与避坑。\nYouTube：https://youtu.be/9CGbT_Ft5Ac\nB站：https://www.bilibili.com/video/BV14pCuzhE5w",
+      "weighted_length": 261,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
