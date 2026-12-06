@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-06-0900",
-  "title": "黑粉科技 · 12-06 早报",
-  "updated_at": "2026-12-06T09:04:01.867624+08:00",
+  "id": "2026-12-06-1300",
+  "title": "黑粉科技 · 12-06 午报",
+  "updated_at": "2026-12-06T13:03:41.624279+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 正式登陆 LM\n· 宝玉拆解 Anthropic 两篇 AI\n· Qe：Qwen3.8-Flash-Next\n关键门槛都在图里了\nhttps://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "weighted_length": 191,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen：聚焦本地设备前沿智能\n· SemiAnalysis：Google 修复\n· b13024：落地 MoE 专家缓存流水线直接\n关键门槛都在图里了\nhttps://huggingface.co/blog/qwen4",
+      "weighted_length": 204,
       "image": "0.png",
-      "hint": "AI极客早报：Qwen4-35B-与Qe 对比 llam（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "Qwen4端侧发力！llama.cpp升级MoE直读（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · NIST 后量子加密",
-      "text": "OpenAI 与 Anthropic 罕见发布联合声明，指出当前在线常用加密算法已暴露弱点，呼吁加速迁移至 NIST 后量子标准。两大头部实验室罕见联手预警，意味着底层加密防线正面临实打实的升级压力，做基础设施和安全的开发者得提前准备了。 https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "weighted_length": 238,
+      "label": "② 开源工具 · llama.cpp b13024",
+      "text": "llama.cpp 刚发了 b13024，直接给 MoE 混合专家模型上了硬菜。这次合入了 moe-cache 流水线直接 I/O 读取，专门优化大参数 MoE 专家权重的调度瓶颈，Mac 苹果芯片原生包已经放出来了，平时在本地跑大 MoE 模型的建议立刻更新。 https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+      "weighted_length": 234,
       "image": "1.png",
-      "hint": "OpenAI 与 Anthropic 联手预警在线加密弱点"
+      "hint": "llama.cpp 新版优化 MoE 专家缓存流水线直读"
     },
     {
       "index": 2,
       "label": "③ 本地模型 · Qwen4-35B-A3B",
-      "text": "Qwen4-35B-A3B 正式登陆 LM Studio！35B 总参仅激活 3B，本地约占 22GB 内存，32GB 内存的 Mac 或 24GB 独显就能直接跑顺。更新前记得先升级运行时 lms runtime update，否则容易加载报错，手头有卡的可以立刻拉下来测一波。 https://x.com/lmstudio/status/2128886385926914152",
-      "weighted_length": 232,
+      "text": "Qwen4-35B-A3B 的去对齐版已经冲上 Hugging Face 了，支持图文多模态而且移除拒绝限制。不过大家先别盲目拉取，实查它的 Safetensors 原版权重高达 105.84GB，16G 到 64G 设备根本吃不下，普通玩家还是等 24GB 左右的 4-bit 量化包最稳。 https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "weighted_length": 244,
       "image": "2.png",
-      "hint": "Qwen4-35B-A3B 登陆 LM Studio，22GB 本地跑"
+      "hint": "Qwen4-35B-A3B 去对齐版上线，先看体积再下载"
     },
     {
       "index": 3,
-      "label": "④ 开源工具 · Qe 推理引擎",
-      "text": "大模型已经开始自己写底层推理引擎了？HN 热议开源项目 Qe，据称是由 Qwen3.8-Flash-Next 自行编写的本地推理引擎，速度直接跑到 llama.cpp 的 2 倍。不管实测能维持多少领先，模型反过来优化自家推理底座这个闭环，对本地部署党来说确实够刺激。 https://news.ycombinator.com/item?id=50774037",
-      "weighted_length": 252,
+      "label": "④ 重点消息 · Anthropic & OpenAI",
+      "text": "活久见，Anthropic 和 OpenAI 这对老冤家刚刚就密码学最新进展发了联合声明，直接把 Hacker News 干到 748 分。能让两家顶级闭源模型厂商罕见统一口径发声，说明前沿 AI 在密码学与安全攻防上的边界可能真的要变天了，建议安全圈朋友重点盯紧。 https://news.ycombinator.com/item?id=50775641",
+      "weighted_length": 250,
       "image": "3.png",
-      "hint": "AI 自写推理引擎 Qe 开源，号称比 llama.cpp 快 2 倍"
+      "hint": "Anthropic 与 OpenAI 就密码学进展罕见联合发声"
     },
     {
       "index": 4,
-      "label": "⑤ 新潮 Skill · Browser-Use MCP",
-      "text": "想让本地或云端大模型直接接管真实浏览器干活，Browser-Use 刚发的 1.0.11 很值得升级。新版把命令行和 MCP 彻底打通，直接用 --mcp 参数就能提供 browser_exec 能力，还接入了新的 browser-harness 套件，给日常 Agent 配上浏览器手脚省事不少。 https://github.com/browser-use/browser-use/releases/tag/1.0.11",
-      "weighted_length": 252,
+      "label": "⑤ 实用技巧 · Gemini 4 Neon",
+      "text": "用 Gemini 4 Neon 觉得烧钱的注意了，SemiAnalysis 实测 Google 刚修好了 Antigravity 里的缓存机制。首周缓存未命中占了总成本的 80%，修完直接砍半降到 40%。平时跑长上下文 Agent 一定要把静态提示词固定在最前头，缓存命中率就是省钱密码。 https://x.com/SemiAnalysis_/status/2129380384475349205",
+      "weighted_length": 250,
       "image": "4.png",
-      "hint": "Browser-Use 1.0.11 打通 MCP，一键赋予 AI 浏览器操控"
+      "hint": "Gemini 4 Neon 修复缓存，未命中成本占比直接腰斩"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · Claude in Chrome",
-      "text": "用 Claude in Chrome 跑亚马逊业务的先别折腾本地网络和配置了！从 12 月 5 日起，官方直接把整个 amazon.com 域名按安全限制拦截，广告、KDP 报表和商品页全挂，GitHub 已有 64 位开发者复现确认。这不是你电脑坏了，老老实实等官方修复策略吧。 https://github.com/anthropics/claude-code/issues/114233",
-      "weighted_length": 252,
+      "label": "⑥ 新潮 Skill · OpenAI mcpfs",
+      "text": "OpenAI 悄悄开源了个很实用的小轮子 mcpfs，专门做 MCP 协议下的文件系统工具集。以前给本地 Agent 接本机目录读写总要自己封装权限和防越界逻辑，现在直接白嫖官方这套标准实现就能接入各类 MCP 客户端，省心不少。 https://news.ycombinator.com/item?id=50773105",
+      "weighted_length": 224,
       "image": "5.png",
-      "hint": "Claude in Chrome 突发拦截亚马逊全站，官方 Bug 避坑"
+      "hint": "OpenAI 开源官方 MCP 文件系统工具集 mcpfs"
     }
   ]
 }
