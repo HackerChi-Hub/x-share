@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-07-1300",
+  "title": "黑粉科技 · 12-07 午报",
+  "updated_at": "2026-12-07T13:04:00.493836+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· GGUF：Q4_K_M 仅 1.21GB\n· Google Antigravity 最新构建版曝光\n· v280：优先淘汰空闲 GGUF 模型并对齐\n关键门槛都在图里了\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "weighted_length": 207,
+      "image": "0.png",
+      "hint": "加密算法预警与轻量无审核权重（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Anthropic+OpenAI",
+      "text": "Anthropic 和 OpenAI 罕见同日发联合声明：两家在测未发布前沿模型时，都挖出了日常互联网加密算法的底层数学弱点。AI 攻防边界正在加速改写，安全圈接下来要重点盯紧算法迁移与补丁动向。 https://x.com/dotey/status/2129365734069329958",
+      "weighted_length": 199,
+      "image": "1.png",
+      "hint": "两大厂罕见联合声明：未发布模型挖出加密算法数学弱点"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "Qwen4-35B-A3B 无审核版 GGUF 权重冲上热门，实测 Q4_K_M 体积只有 1.21GB，加上视觉组件 mmproj 也才 0.84GB。8GB 独显或 16GB 内存的 Mac 就能直接本地跑，下载量已破 16 万。 https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "weighted_length": 189,
+      "image": "2.png",
+      "hint": "Qwen4-35B-A3B 无审核 GGUF 仅 1.21GB，16GB Mac 可跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · llama-swap v280",
+      "text": "本地多模型党必装神器 llama-swap 刚发了 v280：新版优先淘汰长期空闲的 GGUF 模型释放显存，加载态流式输出完全对齐 OpenAI 接口规范，还会自动清理上传临时文件，小显存多模型切换稳了不少。 https://github.com/mostlygeek/llama-swap/releases/tag/v280",
+      "weighted_length": 203,
+      "image": "3.png",
+      "hint": "本地多模型热切换神器 llama-swap v280 升级显存回收"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · OpenRouter",
+      "text": "白嫖免费 API 的同学注意避坑：OpenRouter 零定价池刚刚下架了 baidu/ernie-5.5-flash-preview:free，之前在 Cline 或本地聚合代理里配了这条免费路由的，记得马上切到备用节点，免得跑任务突然报错。 https://openrouter.ai/models?max_price=0",
+      "weighted_length": 210,
+      "image": "4.png",
+      "hint": "OpenRouter 免费池下架百度 ERNIE 5.5 预览版，及时切路由"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Antigravity",
+      "text": "谷歌 Antigravity 最新内测构建版被挖出新玩法：内置 200 种带状态动画的 PixelBots 智能体头像，还配齐了侧边栏交互与标签逻辑。多 Agent 协作正从纯命令行走向更直观的可视化分工。 https://x.com/testingcatalog/status/2129720512225927178",
+      "weighted_length": 194,
+      "image": "5.png",
+      "hint": "谷歌 Antigravity 曝光 200 种 PixelBots 动态智能体头像"
+    }
+  ]
+}
