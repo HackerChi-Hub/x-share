@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-08-1821-video",
-  "title": "黑粉科技 · 视频发布 · 雨夜迷情：网聊20天女神竟已失联4个月？AI换脸杀局",
-  "updated_at": "2026-12-08T18:21:30.792653+08:00",
+  "id": "2026-12-08-2000",
+  "title": "黑粉科技 · 12-08 晚报",
+  "updated_at": "2026-12-08T20:03:45.290781+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "开了一个全新的全桌面悬疑系列《黑粉秘事》，第一期《雨夜迷情》（11 分 50 秒无旁白）：网聊 20 天突然视频卡顿漏出男咳，靠原图 EXIF、反光超分、14.2kHz 频谱和 rPPG 撕开 AI 换脸杀局，看到 03:00 还有反转。\nYouTube：https://youtu.be/L2E5JN4bZi0\nB站：https://www.bilibili.com/video/BV1cECczwEdS",
-      "weighted_length": 259,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 去对齐 Heretic\n· EmbeddingGemma：普通 Mac\n· v0.35.0：1709 个提交，首发支持 Kimi\n关键门槛都在图里了\nhttps://huggingface.co/IndrasMirror/Qwen4-35B-A3B-XQ-Uncensored",
+      "weighted_length": 205,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "Qwen4去对齐版24GB可跑，vLLM大更支持Kimi（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Qwen4-35B-A3B",
+      "text": "35B 大模型只要 24GB 就能本地跑，还没动不动就拒答！Qwen4-35B-A3B 的 Heretic v2 去对齐 GGUF 版在 HF 下载已破 14.8 万次。因为是稀疏 MoE 每次仅激活 3B 参数，32GB Mac 或 RTX 3090/4090 用 llama.cpp 就能跑得飞快。 https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+      "weighted_length": 230,
+      "image": "1.png",
+      "hint": "24GB 内存就能本地跑的 35B 去对齐大模型火了"
+    },
+    {
+      "index": 2,
+      "label": "③ 实用技巧 · EmbeddingGemma 2",
+      "text": "想在普通 Mac 上搭本地知识库，别再硬扛笨重的向量模型了。宝玉刚实测推荐 Google 的 EmbeddingGemma 2：推理速度快、原生支持多模态，关键是资源消耗很低，普通笔记本就能流畅离线跑，把个人文档和图片检索彻底免费化。 https://x.com/dotey/status/2130185003959021891",
+      "weighted_length": 228,
+      "image": "2.png",
+      "hint": "普通 Mac 搭本地多模态知识库，首选 EmbeddingGemma 2"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · vLLM v0.35.0",
+      "text": "开源推理引擎卷疯了！vLLM 刚发 v0.35.0 大版本，一口气合并 1709 个提交、571 位贡献者参与。直接首发支持 Kimi K3.1 Pro 在 Blackwell 和 MI355X 上的专用解码与 P/D 分离，还同步适配了腾讯 HY4 多模态与投机解码，自建服务可以立刻升级。 https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "weighted_length": 248,
+      "image": "3.png",
+      "hint": "vLLM v0.35.0 巨量更新：首发支持 Kimi K3.1 Pro 与腾讯 HY4"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · llama.cpp b13072",
+      "text": "用 AI 写代码来修本地 AI 推理引擎已经是常态了。llama.cpp 刚发 b13072 版本，把 Jinja 模板里浮点数输出对齐了 Python 的 str() 行为，提交记录里赫然写着由 Claude Opus 5.5 协助完成。Mac 用户直接下 Apple Silicon 预编译包就能升级。 https://github.com/ggml-org/llama.cpp/releases/tag/b13072",
+      "weighted_length": 246,
+      "image": "4.png",
+      "hint": "llama.cpp b13072 更新，Claude Opus 5.5 协助修好模板坑"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · NeurIPS 2026",
+      "text": "NeurIPS 2026 悉尼现场流出几个炸裂数字：今年论文投稿量比去年暴涨 42%，但经 Pangram 检测有 20% 到 30% 的论文 AI 生成概率超 90%。更有意思的是，真正前沿的研究风向正从扎堆做 RL 大幅回流底层模型架构，下一轮效率革新已在路上。 https://x.com/swyx/status/2130021565748429019",
+      "weighted_length": 242,
+      "image": "5.png",
+      "hint": "NeurIPS 2026 投稿暴涨 42%，研究风向正从 RL 重回架构基础"
     }
   ]
 }
