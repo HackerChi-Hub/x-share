@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-08-1729-video",
-  "title": "黑粉科技 · 视频发布 · 手写汇编网安秘籍：为什么2026还要写汇编？6个高级",
-  "updated_at": "2026-12-08T17:29:51.717102+08:00",
+  "id": "2026-12-08-1818-video",
+  "title": "黑粉科技 · 视频发布 · Whisper王座易主？Cohere Transcr",
+  "updated_at": "2026-12-08T18:18:06.389336+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "手写汇编网安秘籍：2026 年都有 Rust 和 AI 了，为什么顶尖网安专家仍离不开汇编？《黑客入侵考古【006】》拆透 Clang -O3 偷删清密代码、KyberSlash 计时泄漏、Linux 内核 Retpoline、EB 01 E8 花指令、ROP 与 Intel CET / ARM PAC 反杀、Ring 0 特权内核…\n视频：https://youtu.be/osplp366RK4",
-      "weighted_length": 269,
+      "text": "刚在 M5 Pro 上拿 Cohere Transcribe 2（2B / 450M Nano）硬刚 Whisper Large-v3-Turbo：60 秒中文干声 0.87s 跑完（快 3.4 倍）、30 秒纯静默 0 字幻觉；但也抓出 Nano 中文同音翻车、中文 80ms 网格和砍掉热词提示 3 大短…\nYouTube：https://youtu.be/DNr8bEr2tj4\nB站：https://www.bilibili.com/video/BV1wjCczYEk9",
+      "weighted_length": 271,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
