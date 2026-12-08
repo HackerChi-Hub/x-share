@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-08-1300",
+  "title": "黑粉科技 · 12-08 午报",
+  "updated_at": "2026-12-08T13:04:02.941436+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· MTP：免重下 GGUF 提速 15%-20%\n· Banana：支持 4K 与透明 PNG\n· S3：消费级 GPU 实时输出 1080p 交互视频\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF",
+      "weighted_length": 211,
+      "image": "0.png",
+      "hint": "Qwen4原地提速20%与Vidu S3开源（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Qwen4-35B MTP",
+      "text": "Qwen4-35B 本地玩家别再重下几10GB 权重了！Unsloth 实测官方 MTP 更新在草稿词元 ≥2 时提速 15%-20%，现已放出带 SHA 校验的嫁接脚本，只替换 shard 0 尾部模块即可原地升级原有 GGUF，32GB 内存 Mac 与 24GB 显卡省流量又提速。 https://x.com/danielhanchen/status/2129947240072724692",
+      "weighted_length": 238,
+      "image": "1.png",
+      "hint": "Qwen4-35B 免重下原地提速 20% 实测补丁"
+    },
+    {
+      "index": 2,
+      "label": "③ 开源工具 · Vidu S3",
+      "text": "消费级显卡也能实时跑 1080p 交互视频了！生数科技刚刚开源 Vidu S3 代码并登榜 HF 每日高赞论文。它采用大 MoE 骨干网络，支持语音文字驱动角色互动、视频编辑与代码驱动游戏生成，想折腾本地实时视频工作流的极客可直接拉库开测。 https://github.com/shengshu-ai/Vidu-S3",
+      "weighted_length": 239,
+      "image": "2.png",
+      "hint": "消费级显卡实时 1080p：Vidu S3 视频代码开源"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · Neon Banana 3",
+      "text": "Google 新生图模型又要放大招了。海外内测挖掘大神 TestingCatalog 确认「Neon Banana 3」即将亮相，最快明天就能见面，核心升级直接指向 4K 高清输出与原生透明背景 PNG，对日常做海报、贴纸和素材合成的设计党非常实用。 https://x.com/testingcatalog/status/2130094977489526946",
+      "weighted_length": 230,
+      "image": "3.png",
+      "hint": "Google Neon Banana 3 确认将至，支持 4K 透明图"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · Qwen4-35B-A3B",
+      "text": "Mac 本地跑 Qwen4-35B-A3B 怎么配才最顺手？向阳乔木横测多款引擎后给出的最优解是 Splash 1.7.7 搭 UD-Q4_K_M 与 DFlash2，还分享了先查本机内存、磁盘和 GPU 再一键接入 Cherry Studio 的自动化提示词思路，32GB 统一内存可直接抄作业。 https://x.com/vista8/status/2129762449935192224",
+      "weighted_length": 245,
+      "image": "4.png",
+      "hint": "Mac 跑 Qwen4-35B-A3B 最优引擎量化组合出炉"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · Bone 2D Cloud",
+      "text": "做 2D 骨骼动画不想为高价商业软件买单？社区刚冒出一款 MIT 协议完全开源的网页版编辑器 Bone 2D Cloud，直接定位免费平替 Spine。不用折腾本地安装，打开浏览器就能上手制作与调试骨骼动画，独立游戏开发者与轻量动效创作者值得收藏。 https://www.v2ex.com/t/1262912#reply1",
+      "weighted_length": 243,
+      "image": "5.png",
+      "hint": "MIT 开源网页版 2D 骨骼编辑器，免费平替 Spine"
+    }
+  ]
+}
