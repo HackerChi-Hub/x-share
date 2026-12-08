@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-08-1729-video",
+  "title": "黑粉科技 · 视频发布 · 手写汇编网安秘籍：为什么2026还要写汇编？6个高级",
+  "updated_at": "2026-12-08T17:29:51.717102+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "手写汇编网安秘籍：2026 年都有 Rust 和 AI 了，为什么顶尖网安专家仍离不开汇编？《黑客入侵考古【006】》拆透 Clang -O3 偷删清密代码、KyberSlash 计时泄漏、Linux 内核 Retpoline、EB 01 E8 花指令、ROP 与 Intel CET / ARM PAC 反杀、Ring 0 特权内核…\n视频：https://youtu.be/osplp366RK4",
+      "weighted_length": 269,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
