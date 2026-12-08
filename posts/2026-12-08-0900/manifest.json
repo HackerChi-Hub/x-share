@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-08-0900",
+  "title": "黑粉科技 · 12-08 早报",
+  "updated_at": "2026-12-08T09:04:41.687076+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Cohere 更新开源语音转录模型并推出 Nano\n· Antigravity 隐藏构建曝光 Neon\n· v0.1.930-beta：支持 Qwen4\n关键门槛都在图里了\nhttps://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "weighted_length": 210,
+      "image": "0.png",
+      "hint": "AI极客早报：Nano 轻量开源语与24GB以内显卡跑Q（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 开源工具 · Unsloth v0.1.930",
+      "text": "Unsloth 新版直接打通了 Qwen4 与通用 GGUF 本地微调！24GB 以内显卡跑 Qwen4 和低比特缓存解码提速 2 倍，训完的 LoRA 能无缝加载回 llama.cpp，还新增了 INT8 全参微调、可视化导入导出页面和 Mac 端加速，个人电脑自己炼丹的门槛又降了一大截。 https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta",
+      "weighted_length": 253,
+      "image": "1.png",
+      "hint": "Unsloth 打通 Qwen4 GGUF 本地微调与 2 倍提速"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Transcribe 2.0",
+      "text": "Cohere 刚开源了语音转录模型 Transcribe 2.0 和 450M 轻量 Nano 版，最爽的是双版本全走 Apache 2.0 协议，而且首发当天就能在 Mac 上完全本地离线跑起来。 https://x.com/Prince_Canuma/status/2130085057251491918",
+      "weighted_length": 170,
+      "image": "2.png",
+      "hint": "Cohere 开源 450M 轻量语音模型，Mac 首发本地跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Qwen4-35B-A3B",
+      "text": "OpenRouter 刚上线了 Qwen4-35B-A3B 的 TEE 可信执行环境节点，担心云端接口泄露隐私、手头又缺大内存设备的同学有新选择了。这款开源模型总参 35B 仅激活 3B，量化后约占 24GB，32GB 内存 Mac 或 24GB 显卡可在本地运行，云端临时调用也能靠硬件级加密兜底。 https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+      "weighted_length": 264,
+      "image": "3.png",
+      "hint": "Qwen4-35B-A3B 上线 OpenRouter TEE 隐私节点"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Open WebUI",
+      "text": "本地大模型工作台 Open WebUI 刚发了 v0.14.0，正式补齐 Teams 团队协作！现在能把项目文件夹、模型和知识库共享给团队并置顶概览页，管理员还能建公开或邀请制团队及子团队，小团队零成本自托管内部 AI 平台更顺手了。 https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+      "weighted_length": 227,
+      "image": "4.png",
+      "hint": "Open WebUI v0.14.0 补齐 Teams 团队共享协作"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Neon Banana",
+      "text": "专门挖大厂隐藏开关的 TestingCatalog 刚在 Antigravity 最新构建里发现一个叫 Neon Banana 的动画香蕉吉祥物，还带出疑似原生生图能力。看来新一代图像模型大概率就叫这名字，平时在工具里直接顺手出图配图的朋友可以盯紧官方灰度放量。 https://x.com/testingcatalog/status/2129985611717067253",
+      "weighted_length": 244,
+      "image": "5.png",
+      "hint": "Antigravity 隐藏构建曝光 Neon Banana 原生生图线索"
+    }
+  ]
+}
