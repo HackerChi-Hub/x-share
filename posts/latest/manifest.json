@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-08-1818-video",
-  "title": "黑粉科技 · 视频发布 · Whisper王座易主？Cohere Transcr",
-  "updated_at": "2026-12-08T18:18:06.389336+08:00",
+  "id": "2026-12-08-1821-video",
+  "title": "黑粉科技 · 视频发布 · 雨夜迷情：网聊20天女神竟已失联4个月？AI换脸杀局",
+  "updated_at": "2026-12-08T18:21:30.792653+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "刚在 M5 Pro 上拿 Cohere Transcribe 2（2B / 450M Nano）硬刚 Whisper Large-v3-Turbo：60 秒中文干声 0.87s 跑完（快 3.4 倍）、30 秒纯静默 0 字幻觉；但也抓出 Nano 中文同音翻车、中文 80ms 网格和砍掉热词提示 3 大短…\nYouTube：https://youtu.be/DNr8bEr2tj4\nB站：https://www.bilibili.com/video/BV1wjCczYEk9",
-      "weighted_length": 271,
+      "text": "开了一个全新的全桌面悬疑系列《黑粉秘事》，第一期《雨夜迷情》（11 分 50 秒无旁白）：网聊 20 天突然视频卡顿漏出男咳，靠原图 EXIF、反光超分、14.2kHz 频谱和 rPPG 撕开 AI 换脸杀局，看到 03:00 还有反转。\nYouTube：https://youtu.be/L2E5JN4bZi0\nB站：https://www.bilibili.com/video/BV1cECczwEdS",
+      "weighted_length": 259,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
