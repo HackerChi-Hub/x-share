@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-10-1300",
-  "title": "黑粉科技 · 12-10 午报",
-  "updated_at": "2026-12-10T13:03:37.935614+08:00",
+  "id": "2026-12-10-1758-video",
+  "title": "黑粉科技 · 视频发布 · SQL注入活了28年：为什么连AI Agent也防不",
+  "updated_at": "2026-12-10T17:58:33.142960+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· GPT-6.3-Astra 即将推出\n· 科技记者把 299 美元 Meta Muse\n· ponytail：专治 AI 编程 Agent 过度编码\n关键门槛都在图里了\nhttps://x.com/Alibaba_Qwen/status/2128694591499210952",
-      "weighted_length": 206,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "SQL注入活了28年，为什么连 2026 AI Agent 也防不住？《黑客入侵考古【007】》从执行前源码一路追到 SQLite EXPLAIN 字节码与填位槽，结合 16 份一手档案与本机 14 组实测，拆透三大盲区、八类攻击谱系、MOVEit 核爆与只读 A…\nYouTube：https://youtu.be/T5SHDKmA2EM\nB站：https://www.bilibili.com/video/BV1BaCjzqEVp",
+      "weighted_length": 272,
       "image": "0.png",
-      "hint": "GPT-6.3持久化曝光，免费API再扩容（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 重点消息 · Alignment Science",
-      "text": "Anthropic 刚刚放出对齐科学重磅研究：模型出现偏离预期的危险输出，根源往往早在预训练数据阶段就埋下了，单靠后期微调防不住。他们直接建议所有开发者在预训练前就严格过滤高风险语料，这条研究在海外技术圈已经引发超 2300 赞热议。 https://x.com/AnthropicAI/status/2130790798488994004",
-      "weighted_length": 242,
-      "image": "1.png",
-      "hint": "Anthropic 证实预训练数据会直接埋下模型对齐偏移隐患"
-    },
-    {
-      "index": 2,
-      "label": "③ 重点消息 · GPT-6.3-Astra",
-      "text": "GPT-6.3-Astra 真的快来了！独立压测博主 scaling01 刚放出消息，除了主体版本之外，这次还会同步推出全新的持久化版本。这意味着长周期编程、跨会话状态保持和复杂 Agent 任务可能迎来底层质变，做本地与云端工作流切换的可以提前留好接口。 https://x.com/scaling01/status/2130847420112068641",
-      "weighted_length": 248,
-      "image": "2.png",
-      "hint": "GPT-6.3-Astra 即将上线并同步推出全新持久化版本"
-    },
-    {
-      "index": 3,
-      "label": "④ 开源工具 · ponytail",
-      "text": "用 AI 写代码最怕它越改越臃肿？GitHub 上一个叫 ponytail 的开源项目直接火到 20.8 万星。它的核心理念特别反直觉：让 AI 像房间里最懒的资深工程师一样思考，最好的代码就是根本不用写的代码。MIT 协议开源免费，专门治 Agent 过度设计。 https://github.com/DietrichGebert/ponytail",
-      "weighted_length": 246,
-      "image": "3.png",
-      "hint": "MIT 开源神器 ponytail：专治 AI 编程 Agent 过度编码"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 免费资源 · HyphenBox",
-      "text": "想零成本白嫖多模态大模型 API 的可以看最新雷达清单。黑粉盒子 HyphenBox 刚实测更新，目前 agnes-2.5-flash、生图视频模型与 gemini-3-flash-preview 均在线可用，本地统一接口零费用调用，Key 只存本机更安心。 https://github.com/HackerChi-Hub/hyphenbox-release/releases",
-      "weighted_length": 222,
-      "image": "4.png",
-      "hint": "黑粉盒子实测免费多模态大模型 API 雷达清单更新"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 实用技巧 · Nano Banana 3",
-      "text": "见过拿修图模型来编辑音频的吗？今天看到一个 Nano Banana 3 的硬核跨界玩法：先把音频转成频谱图，直接塞给图片编辑模型让它按需求改图，最后再把改好的频谱图逆转回音频。换个模态维度思考，很多现成模型都能玩出新花样。 https://x.com/karminski3/status/2130852684483957088",
-      "weighted_length": 231,
-      "image": "5.png",
-      "hint": "跨模态实用奇招：用修图模型 Nano Banana 3 编辑音频"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
