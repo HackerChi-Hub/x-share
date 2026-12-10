@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-10-1758-video",
-  "title": "黑粉科技 · 视频发布 · SQL注入活了28年：为什么连AI Agent也防不",
-  "updated_at": "2026-12-10T17:58:33.142960+08:00",
+  "id": "2026-12-10-1821-video",
+  "title": "黑粉科技 · 视频发布 · 抓外挂捅出四大主板高危漏洞！《三角洲》《无畏契约》D",
+  "updated_at": "2026-12-10T18:21:50.824598+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "SQL注入活了28年，为什么连 2026 AI Agent 也防不住？《黑客入侵考古【007】》从执行前源码一路追到 SQLite EXPLAIN 字节码与填位槽，结合 16 份一手档案与本机 14 组实测，拆透三大盲区、八类攻击谱系、MOVEit 核爆与只读 A…\nYouTube：https://youtu.be/T5SHDKmA2EM\nB站：https://www.bilibili.com/video/BV1BaCjzqEVp",
-      "weighted_length": 272,
+      "text": "打《三角洲》《无畏契约》被弹窗逼着改 BIOS、升固件，真不是厂商瞎折腾：为了抓跳过系统的 PCIe DMA 硬件挂，安全团队顺手揪出华硕、技嘉、微星、华擎四大主板厂 4 个高危固件漏洞（VU，开机前谎报 IOMMU 已开实际…\nYouTube：https://youtu.be/nRG9fcYWrQE\nB站：https://www.bilibili.com/video/BV1mQCjz9EZU\n#382314",
+      "weighted_length": 271,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
