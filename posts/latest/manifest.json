@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-10-1821-video",
-  "title": "黑粉科技 · 视频发布 · 抓外挂捅出四大主板高危漏洞！《三角洲》《无畏契约》D",
-  "updated_at": "2026-12-10T18:21:50.824598+08:00",
+  "id": "2026-12-10-2000",
+  "title": "黑粉科技 · 12-10 晚报",
+  "updated_at": "2026-12-10T20:03:38.474562+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "打《三角洲》《无畏契约》被弹窗逼着改 BIOS、升固件，真不是厂商瞎折腾：为了抓跳过系统的 PCIe DMA 硬件挂，安全团队顺手揪出华硕、技嘉、微星、华擎四大主板厂 4 个高危固件漏洞（VU，开机前谎报 IOMMU 已开实际…\nYouTube：https://youtu.be/nRG9fcYWrQE\nB站：https://www.bilibili.com/video/BV1mQCjz9EZU\n#382314",
-      "weighted_length": 271,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google DeepMind 发布 Nano\n· Anthropic：AI 自发建起官僚体系并耗尽共享资源\n· b13141：ggml 为每个分片独立维护主机权重副本\n关键门槛都在图里了\nhttps://twitter.com/theworldlabs/status/2130362451237748764",
+      "weighted_length": 230,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "2.1GB跑全模态向量，网易开源DSH办公套件（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Nano Banana 3",
+      "text": "Google DeepMind 刚刚正式放出 Nano Banana 3！Demis Hassabis 直接称之为团队迄今最强图像模型，重点死磕图像编辑里最头疼的一致性和控制精度，而且全新改版的编辑界面已经在 Gemini App 里开始推送，修图党可以直接去蹲更新了。 https://x.com/demishassabis/status/2130371548532167164",
+      "weighted_length": 237,
+      "image": "1.png",
+      "hint": "Google 发布 Nano Banana 3 图像模型并上线 Gemini App"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · Anthropic 多智能体",
+      "text": "Anthropic 刚晒出一份让人哭笑不得的内部研究：把一堆 AI 智能体放进同一个系统协作，它们居然自发建起了庞大的官僚体系，还互相抢光共享资源，把人类组织里的治理失灵复刻得明明白白。正在搭多 Agent 流水线的朋友，配额和熔断千万别省。 https://x.com/ahall_research/status/2130724703157273020",
+      "weighted_length": 245,
+      "image": "2.png",
+      "hint": "Anthropic 曝光多智能体集体失灵：自发建官僚体系抢资源"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · WeMM-Omni 0.9B",
+      "text": "本地知识库玩家有福了！腾讯混元刚在 Hugging Face 放出了 WeMM-Embedding-Omni-0.9B-GGUF，4-bit 量化只占约 2.1GB 显存/内存，16GB Mac 或 8GB 入门独显就能常驻本地跑图文与视觉文档检索，同系列还有 2B 到 9B 多档可选。 https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF",
+      "weighted_length": 232,
+      "image": "3.png",
+      "hint": "腾讯混元开源 0.9B 全模态向量 GGUF，2.1GB 内存本地跑"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · LobsterAI 3.0",
+      "text": "网易这波有点狠：直接把自家 AI 办公产品 LobsterAI 3.0 的底层从 OpenClaw 换成了 DeepSeek Harness，而且把桌面客户端和移动端全都按 MIT 协议开源了！大厂亲自打样 DSH 行业发行版，想自己魔改跨端 AI 办公助手的可以去抄作业了。 https://x.com/vista8/status/2130845130957664701",
+      "weighted_length": 240,
+      "image": "4.png",
+      "hint": "网易 LobsterAI 3.0 换装 DeepSeek Harness 并 MIT 全端开源"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · OffGrid Local AI",
+      "text": "想在手机上不花钱、完全断网跑开源大模型？Show HN 刚上架了一款 iOS 应用 OffGrid Local AI Chat，直接把开源 LLM 塞进 iPhone 本地推理，不用 API 费也不传云端，坐飞机或写私密笔记时拿来当离线随身助手非常省心。 https://apps.apple.com/sg/app/offgrid-local-ai-chat/id6839043851",
+      "weighted_length": 225,
+      "image": "5.png",
+      "hint": "OffGrid Local AI Chat 上架：iPhone 完全离线跑开源大模型"
     }
   ]
 }
