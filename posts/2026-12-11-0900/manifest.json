@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-11-0900",
+  "title": "黑粉科技 · 12-11 早报",
+  "updated_at": "2026-12-11T09:03:32.111838+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen-SVG：用纯代码统一视觉、语言与音频生成\n· OpenAI 总裁披露用 GPT-6.2 Cyber\n· v0.1.932-beta：Qwen4\n关键门槛都在图里了\nhttps://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+      "weighted_length": 211,
+      "image": "0.png",
+      "hint": "Qwen4去对齐32.7GB与纯代码多模态（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Qwen-SVG",
+      "text": "阿里通义刚发了 Qwen-SVG，思路太野了：干脆不用像素和波形，直接用纯代码统一视觉、语言和音频生成！图形写成 path、文字写成 text，彻底告别黑盒盲盒，改图改动画直接改代码就行，多模态赛道又卷出新方向了。 https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "weighted_length": 219,
+      "image": "1.png",
+      "hint": "阿里通义推出 Qwen-SVG：用纯代码统一视觉语言与音频"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "大内存 Mac 用户有福了！Huihui-AI 刚放出 Qwen4-35B-A3B 去对齐多模态 GGUF，实测 Q4_K_M 权重 32.77GB 外加 0.84GB 视觉文件，64GB 内存或双 24G 卡就能跑，MoE 只激活 3B 参数，本地看图聊天又快又丝滑。 https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "weighted_length": 216,
+      "image": "2.png",
+      "hint": "Qwen4 35B MoE 去对齐视觉版放出，Q4 权重 32.77GB"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · GPT-6.2 Cyber",
+      "text": "OpenAI 总裁周末干了件硬核事：直接拿 GPT-6.2 Cyber 无线扫自家随身路由器，模型自己找到漏洞、写好固件补丁并测试，最后连刷入安装和验证都一条龙搞定了。AI 攻防已经彻底进入实战闭环，家里老旧路由器真得盯紧点。 https://x.com/gdb/status/2130834282784636951",
+      "weighted_length": 225,
+      "image": "3.png",
+      "hint": "OpenAI 总裁实测 GPT-6.2 Cyber 无线修好路由器漏洞"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Unsloth",
+      "text": "本地跑 Qwen4 的朋友赶紧更新 Unsloth v0.1.932-beta！新版换了算子并升级推测解码，N 卡、A 卡和 Mac 全线提速，MoE 长提示词也更快了。还顺手加了远程连接、后台工具任务和 AMD 生图加速，开源免费直接升就行。 https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta",
+      "weighted_length": 221,
+      "image": "4.png",
+      "hint": "Unsloth 新版上线：Qwen4 全平台提速并增强 MoE 长文本"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 新潮 Skill · papercraft",
+      "text": "厌倦了 AI 写的千篇一律网页模板？试试这个刚开源的 Agent 技能包 papercraft！装进 Claude Code、Cursor 或 Codex 后，提一句需求就能做出儿童立体书风格的互动网页和 60fps 小游戏，审美直接拉满。 https://x.com/dotey/status/2130896544782061884",
+      "weighted_length": 209,
+      "image": "5.png",
+      "hint": "开源 Agent 技能包 papercraft：一句话做立体书互动网页"
+    }
+  ]
+}

@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-10-2000",
-  "title": "黑粉科技 · 12-10 晚报",
-  "updated_at": "2026-12-10T20:03:38.474562+08:00",
+  "id": "2026-12-11-0900",
+  "title": "黑粉科技 · 12-11 早报",
+  "updated_at": "2026-12-11T09:03:32.111838+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google DeepMind 发布 Nano\n· Anthropic：AI 自发建起官僚体系并耗尽共享资源\n· b13141：ggml 为每个分片独立维护主机权重副本\n关键门槛都在图里了\nhttps://twitter.com/theworldlabs/status/2130362451237748764",
-      "weighted_length": 230,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen-SVG：用纯代码统一视觉、语言与音频生成\n· OpenAI 总裁披露用 GPT-6.2 Cyber\n· v0.1.932-beta：Qwen4\n关键门槛都在图里了\nhttps://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+      "weighted_length": 211,
       "image": "0.png",
-      "hint": "2.1GB跑全模态向量，网易开源DSH办公套件（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "Qwen4去对齐32.7GB与纯代码多模态（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · Nano Banana 3",
-      "text": "Google DeepMind 刚刚正式放出 Nano Banana 3！Demis Hassabis 直接称之为团队迄今最强图像模型，重点死磕图像编辑里最头疼的一致性和控制精度，而且全新改版的编辑界面已经在 Gemini App 里开始推送，修图党可以直接去蹲更新了。 https://x.com/demishassabis/status/2130371548532167164",
-      "weighted_length": 237,
+      "label": "② 重点消息 · Qwen-SVG",
+      "text": "阿里通义刚发了 Qwen-SVG，思路太野了：干脆不用像素和波形，直接用纯代码统一视觉、语言和音频生成！图形写成 path、文字写成 text，彻底告别黑盒盲盒，改图改动画直接改代码就行，多模态赛道又卷出新方向了。 https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "weighted_length": 219,
       "image": "1.png",
-      "hint": "Google 发布 Nano Banana 3 图像模型并上线 Gemini App"
+      "hint": "阿里通义推出 Qwen-SVG：用纯代码统一视觉语言与音频"
     },
     {
       "index": 2,
-      "label": "③ 重点消息 · Anthropic 多智能体",
-      "text": "Anthropic 刚晒出一份让人哭笑不得的内部研究：把一堆 AI 智能体放进同一个系统协作，它们居然自发建起了庞大的官僚体系，还互相抢光共享资源，把人类组织里的治理失灵复刻得明明白白。正在搭多 Agent 流水线的朋友，配额和熔断千万别省。 https://x.com/ahall_research/status/2130724703157273020",
-      "weighted_length": 245,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "大内存 Mac 用户有福了！Huihui-AI 刚放出 Qwen4-35B-A3B 去对齐多模态 GGUF，实测 Q4_K_M 权重 32.77GB 外加 0.84GB 视觉文件，64GB 内存或双 24G 卡就能跑，MoE 只激活 3B 参数，本地看图聊天又快又丝滑。 https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "weighted_length": 216,
       "image": "2.png",
-      "hint": "Anthropic 曝光多智能体集体失灵：自发建官僚体系抢资源"
+      "hint": "Qwen4 35B MoE 去对齐视觉版放出，Q4 权重 32.77GB"
     },
     {
       "index": 3,
-      "label": "④ 本地模型 · WeMM-Omni 0.9B",
-      "text": "本地知识库玩家有福了！腾讯混元刚在 Hugging Face 放出了 WeMM-Embedding-Omni-0.9B-GGUF，4-bit 量化只占约 2.1GB 显存/内存，16GB Mac 或 8GB 入门独显就能常驻本地跑图文与视觉文档检索，同系列还有 2B 到 9B 多档可选。 https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF",
-      "weighted_length": 232,
+      "label": "④ 重点消息 · GPT-6.2 Cyber",
+      "text": "OpenAI 总裁周末干了件硬核事：直接拿 GPT-6.2 Cyber 无线扫自家随身路由器，模型自己找到漏洞、写好固件补丁并测试，最后连刷入安装和验证都一条龙搞定了。AI 攻防已经彻底进入实战闭环，家里老旧路由器真得盯紧点。 https://x.com/gdb/status/2130834282784636951",
+      "weighted_length": 225,
       "image": "3.png",
-      "hint": "腾讯混元开源 0.9B 全模态向量 GGUF，2.1GB 内存本地跑"
+      "hint": "OpenAI 总裁实测 GPT-6.2 Cyber 无线修好路由器漏洞"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · LobsterAI 3.0",
-      "text": "网易这波有点狠：直接把自家 AI 办公产品 LobsterAI 3.0 的底层从 OpenClaw 换成了 DeepSeek Harness，而且把桌面客户端和移动端全都按 MIT 协议开源了！大厂亲自打样 DSH 行业发行版，想自己魔改跨端 AI 办公助手的可以去抄作业了。 https://x.com/vista8/status/2130845130957664701",
-      "weighted_length": 240,
+      "label": "⑤ 开源工具 · Unsloth",
+      "text": "本地跑 Qwen4 的朋友赶紧更新 Unsloth v0.1.932-beta！新版换了算子并升级推测解码，N 卡、A 卡和 Mac 全线提速，MoE 长提示词也更快了。还顺手加了远程连接、后台工具任务和 AMD 生图加速，开源免费直接升就行。 https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta",
+      "weighted_length": 221,
       "image": "4.png",
-      "hint": "网易 LobsterAI 3.0 换装 DeepSeek Harness 并 MIT 全端开源"
+      "hint": "Unsloth 新版上线：Qwen4 全平台提速并增强 MoE 长文本"
     },
     {
       "index": 5,
-      "label": "⑥ 免费资源 · OffGrid Local AI",
-      "text": "想在手机上不花钱、完全断网跑开源大模型？Show HN 刚上架了一款 iOS 应用 OffGrid Local AI Chat，直接把开源 LLM 塞进 iPhone 本地推理，不用 API 费也不传云端，坐飞机或写私密笔记时拿来当离线随身助手非常省心。 https://apps.apple.com/sg/app/offgrid-local-ai-chat/id6839043851",
-      "weighted_length": 225,
+      "label": "⑥ 新潮 Skill · papercraft",
+      "text": "厌倦了 AI 写的千篇一律网页模板？试试这个刚开源的 Agent 技能包 papercraft！装进 Claude Code、Cursor 或 Codex 后，提一句需求就能做出儿童立体书风格的互动网页和 60fps 小游戏，审美直接拉满。 https://x.com/dotey/status/2130896544782061884",
+      "weighted_length": 209,
       "image": "5.png",
-      "hint": "OffGrid Local AI Chat 上架：iPhone 完全离线跑开源大模型"
+      "hint": "开源 Agent 技能包 papercraft：一句话做立体书互动网页"
     }
   ]
 }
