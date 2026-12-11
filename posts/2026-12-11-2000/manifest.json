@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-11-2000",
+  "title": "黑粉科技 · 12-11 晚报",
+  "updated_at": "2026-12-11T20:03:32.252915+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 南北阁3B量化权重仅2.6GB，16GB Mac可入门\n· Ollama官方强调16GB即可开始玩本地AI\n· llama-swap v281重做认证\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/Egzakta_Kvark-Sparkle-2.0-35B-A3B-GGUF",
+      "weighted_length": 214,
+      "image": "0.png",
+      "hint": "2.6GB本地模型与24小时缓存清理（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Nanbeige4.3-3B",
+      "text": "本地小模型不用先买大内存：南北阁3B的量化权重只有2.6GB。官方已有GGUF仓库，16GB Mac就能作为入门设备。注意这只是文件大小，运行缓存还要另算，别把下载体积当成总内存占用，也别直接按基座下载量判断量化版表现。 https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+      "weighted_length": 225,
+      "image": "1.png",
+      "hint": "南北阁3B只需2.6GB权重就能本地部署"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "别看到激活3B，就拿小模型的内存预算来套：这款Qwen4去对齐MLX变体，权重仍有33.11GB。Mac建议64GB统一内存起步，还得另留缓存空间。4bit不是低占用保证，去对齐也不等于更聪明，先看容量再决定下载。 https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit",
+      "weighted_length": 210,
+      "image": "2.png",
+      "hint": "Qwen4去对齐量化版仍要33.11GB"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · llama-swap",
+      "text": "本地模型接口不能只管跑通，不管谁能调用。llama-swap新版重做认证：浏览器改用密钥登录，还能按不同密钥分配访问权限，并支持同机套接字。多人共用模型服务，这比又多一个切换按钮实在；它管访问，不是给推理速度打鸡血。 https://github.com/mostlygeek/llama-swap/releases/tag/v281",
+      "weighted_length": 230,
+      "image": "3.png",
+      "hint": "llama-swap让本地模型接口按密钥分权限"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · Ollama MLX",
+      "text": "本地AI用久了，磁盘缓存也得有人收拾。Ollama候选版给MLX闲置检查点加了默认24小时过期规则，保留时间还能自己调，后台每5分钟检查。注意清的是磁盘缓存，不是模型权重，更不代表统一内存突然省下一大块；正式升级前先认清候选版身份。 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
+      "weighted_length": 242,
+      "image": "4.png",
+      "hint": "Ollama候选版让闲置缓存24小时后过期"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · Google AI Edge",
+      "text": "只想让AI判断对错、选个选项，真不必每次都把问题送上云。谷歌展示了端侧单次结构化决策，能离线输出判断和评分，也没有逐词元云端账单。官方应用已有交互示例，先看这类小任务能否在本机解决，别默认所有需求都要聊天大模型。 https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "weighted_length": 234,
+      "image": "5.png",
+      "hint": "谷歌端侧决策能离线跑还免云端词元费"
+    }
+  ]
+}
