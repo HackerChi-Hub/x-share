@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-12-2000",
+  "title": "黑粉科技 · 12-12 晚报",
+  "updated_at": "2026-12-12T20:04:47.933470+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· GPT-6.3 Astra 正式上线\n· Astra 生成的纯代码 3D 梦核场景可逐元素交互\n· v0.1.934-beta：Qwen4 GGUF\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF",
+      "weighted_length": 207,
+      "image": "0.png",
+      "hint": "GPT-6.3 Astra上线与35B压进33.65GB（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · GPT-6.3",
+      "text": "GPT-6.3 Astra 正式上线，API 价格与 6.2 持平。OpenAI 官方宣布 GPT-6.3 Astra 当天开始向 ChatGPT Work 与 Codex 全量推送，覆盖 Plus、Pro、Business、Enterprise 与 Edu 用户。 https://x.com/OpenAI/status/2131479599213351401",
+      "weighted_length": 192,
+      "image": "1.png",
+      "hint": "GPT-6.3 Astra 正式上线，API 价格与 6.2 持平"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Astra",
+      "text": "Astra 前端能力升级，页面排版观感明显变好。OpenAI 官方第二条发布帖聚焦 GPT-6.3 Astra 的前端能力提升，生成结果在布局、间距和字体排印上更接近设计稿，官方直接用「更好看的站点、更好用的应用」概括，附完整演示视频供对比。 https://x.com/OpenAI/status/2131479048404742555",
+      "weighted_length": 238,
+      "image": "2.png",
+      "hint": "Astra 前端能力升级，页面排版观感明显变好"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Persistent",
+      "text": "Persistent 模式上线：单个请求可连续跑超过一天。官方说明 Persistent 模式让 GPT-6.3 Astra 在一个请求上持续花时间，甚至超过一天，允许多轮试验并改进产出；示例中它可为任务自建自定义渲染器。该模式面向 ChatGPT Work 与 Codex 环境，属于实验性特性。 https://x.com/OpenAI/status/2131479151567843480",
+      "weighted_length": 263,
+      "image": "3.png",
+      "hint": "Persistent 模式上线：单个请求可连续跑超过一天"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 本地模型 · Anthropic",
+      "text": "Anthropic 更新 8 月风险报告：模型自身在变，离线评估风险被上调。Anthropic 发布 2026 年 8 月风险报告的两项更新，说明公司内部最新模型的变化如何改变了他们对「自动化 AI 研究」和「模型失配（misalignment）」两项风险的评估，并介绍相应的缓解思路。 https://x.com/AnthropicAI/status/2131186019987063040",
+      "weighted_length": 262,
+      "image": "4.png",
+      "hint": "Anthropic 更新 8 月风险报告：模型自身在变，离线评估风险被上调"
+    }
+  ]
+}
