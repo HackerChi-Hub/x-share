@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-0710-ep08-video",
+  "title": "验证码 CAPTCHA 为何从认字变打勾？本机千问实测老图｜黑客入侵考古【008】",
+  "updated_at": "2026-12-15T07:10:58.881260+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "主推（1 楼自评附 YouTube/B站双链）",
+      "text": "从 1998 年 AltaVista 专利挖到 reCAPTCHA 帮旧书众包识字，为什么验证码一路从扭曲字母退到打勾甚至无感？本机 M5 Pro 拉出 Tesseract 和 Qwen2.5-VL 同台认 2005 年老图，结果很直观。黑客入侵考古 008 完整版放 1 楼👇",
+      "weighted_length": 205,
+      "image": "0.png",
+      "hint": "主帖零外链防降权，发完主帖一键复制 1 楼自评贴双端链接。",
+      "reply_text": "完整正片：\nYouTube（繁體字幕）：https://youtu.be/7bC_LCkYupU\nB站：https://www.bilibili.com/video/BV18nUcztEtU",
+      "reply_weighted_length": 84
+    }
+  ]
+}
