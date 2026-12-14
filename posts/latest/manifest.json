@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-13-2000",
-  "title": "黑粉科技 · 12-13 晚报",
-  "updated_at": "2026-12-13T20:03:40.340645+08:00",
+  "id": "2026-12-14-0900",
+  "title": "黑粉科技 · 12-14 早报",
+  "updated_at": "2026-12-14T09:03:38.106337+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 极小体积 kaiPTQ\n· Anthropic：Claude Chat 与\n· GitHub Copilot CLI\n关键门槛都在图里了\nhttps://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1",
-      "weighted_length": 190,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 推出 MLX\n· 开发者用 GPT-6.3 Astra\n· v1.7.4：修复多卡内存卸载并新增热 Token 池\n关键门槛都在图里了\nhttps://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+      "weighted_length": 203,
       "image": "0.png",
-      "hint": "1.87GB跑35B与3.1GB本地语音（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "21GB跑30B模型，Astra永久3倍配额（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 本地模型 · Qwen4-35B-A3B",
-      "text": "35B 开源 MoE 模型主权重直接压进 1.87GB，端侧门槛又降了一档。The Kaitchup 放出 Qwen4-35B-A3B 的 kaiPTQ 量化版，Q8_0 主权重仅 1.87GB，加 0.84GB 视觉组件，8GB 独显和 16GB 内存 Mac 都能离线本地跑，下载量已破 5600。 https://huggingface.co/kaitchup/Qwen4-35B-A3B-chimachima-kaiPTQ",
-      "weighted_length": 234,
+      "label": "② 重点消息 · GPT-6.3 Astra",
+      "text": "OpenAI 确认把 GPT-6.3 Astra 的 3 倍用量做成永久配置了。TestingCatalog 实测开 Persistent 持续模式连跑 20 多个小时，只用掉 Pro 100 订阅一半额度，还攒了 2 次重置。挂机让模型通宵写项目终于不用提心吊胆算账了。 https://x.com/testingcatalog/status/2132025044423549284",
+      "weighted_length": 228,
       "image": "1.png",
-      "hint": "35B 开源 MoE 压进 1.87GB，8GB 独显也能本地跑"
+      "hint": "GPT-6.3 Astra 永久 3 倍用量配额落地"
     },
     {
       "index": 2,
-      "label": "③ 重点消息 · GPT-6.3 Astra",
-      "text": "GPT-6.3 Astra 超过 100 项新基准结果刚出炉，直接登顶 Lisan Capabilities Index 榜首。独立压测显示它在机器人与数学两个维度大幅超越当前公开前沿模型，更关键的是用户偏好基准领先 +4.2，不只是跑分高，实际体感也很能打。 https://x.com/scaling01/status/2131889746183938335",
-      "weighted_length": 234,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "Apple Silicon 用户注意，MLX 社区刚放出 Qwen4-35B-A3B 的 oQ8h-mtp 量化版，支持图生文多模态和 MTP 加速。不过实查权重精确体积高达 56.86GB，64GB 内存 Mac 塞不下，属于 128GB 以上大内存 Mac 的专属满血本地主力。 https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8h-mtp",
+      "weighted_length": 228,
       "image": "2.png",
-      "hint": "GPT-6.3 Astra 登顶 LCI 第一，用户偏好领先 +4.2"
+      "hint": "Qwen4-35B MLX 高精度版实查 56.86GB"
     },
     {
       "index": 3,
-      "label": "④ 重点消息 · Claude 统一工作台",
-      "text": "Anthropic 准备把 Claude Chat 和 Claude Code 合二为一了。最新挖出的隐藏开关显示，用户很快可以在统一新界面和旧版之间自由切换。之前 OpenAI 刚朝同一方向整合，接下来日常聊天和写代码不用再频繁切窗口，工作流会顺手很多。 https://x.com/testingcatalog/status/2131898784644772256",
-      "weighted_length": 236,
+      "label": "④ 新潮 Skill · taste-skill",
+      "text": "还在嫌 AI 写的网页一眼模板味？这个 MIT 开源技能包 taste-skill 专门给编码 Agent 补审美课。它把艺术指导规范、参考图对齐和浏览器实渲染核验打包成标准流程，装进工作流就能让 Agent 边看页面边打磨，零成本告别廉价排版。 https://github.com/Leonxlnx/taste-skill",
+      "weighted_length": 234,
       "image": "3.png",
-      "hint": "Anthropic 隐藏开关曝光：Chat 与 Code 即将合一"
+      "hint": "MIT 开源审美技能包 taste-skill 给 Agent 补设计课"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · Copilot CLI",
-      "text": "GitHub Copilot CLI 刚更新 v1.0.126-3，第一时间把 GPT-6.3 Astra 塞进了模型选择器。这次还新增了 reasoningSummary 配置，可按需切自动、简洁、详细或关闭推理摘要，工具调用权限提示也加上了 JS 语法高亮，终端写代码更省心。 https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
-      "weighted_length": 237,
+      "label": "⑤ 开源工具 · Intel TSNC",
+      "text": "Intel 刚开源了神经纹理压缩技术 TSNC，最高能把 3D 纹理体积压到原来的 1/18。高清贴图一直是游戏和 3D 应用吃爆显存的元凶，这套方案用神经网络替代传统块压缩，未来中小显存显卡跑高画质资产的压力会小很多。 https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html",
+      "weighted_length": 220,
       "image": "4.png",
-      "hint": "GitHub Copilot CLI 更新：接入 GPT-6.3 Astra"
+      "hint": "Intel 开源神经纹理压缩 TSNC，最高压至 1/18"
     },
     {
       "index": 5,
-      "label": "⑥ 免费资源 · LongCat-AudioDiT2",
-      "text": "美团 LongCat 开源了 2.5B 中英双语语音合成模型 AudioDiT2-AR，直接给到 MIT 协议，免费可商用。按 4-bit 量化估算本地只占约 3.1GB 显存，16GB 内存 Mac 或 8GB 入门独显都能离线流畅跑，想白嫖本地配音的值得收一个。 https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
-      "weighted_length": 228,
+      "label": "⑥ 重点消息 · Gravity Linux",
+      "text": "苹果芯片折腾原生 Linux 又有大进展：Gravity Linux 正式发布 M4 Mac 支持版，而且直接带上了 Vulkan 1.4 驱动，官方还确认 M5 适配马上就来。以后大内存 Mac 不止能跑 MLX，原生 Linux 下用 Vulkan 折腾本地推理也有戏了。 https://news.ycombinator.com/item?id=50880229",
+      "weighted_length": 231,
       "image": "5.png",
-      "hint": "美团开源 2.5B 中英双语 TTS，3.1GB 内存免费商用"
+      "hint": "Gravity Linux 登陆 M4 Mac 并支持 Vulkan 1.4"
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-14-0900",
+  "title": "黑粉科技 · 12-14 早报",
+  "updated_at": "2026-12-14T09:03:38.106337+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 推出 MLX\n· 开发者用 GPT-6.3 Astra\n· v1.7.4：修复多卡内存卸载并新增热 Token 池\n关键门槛都在图里了\nhttps://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+      "weighted_length": 203,
+      "image": "0.png",
+      "hint": "21GB跑30B模型，Astra永久3倍配额（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · GPT-6.3 Astra",
+      "text": "OpenAI 确认把 GPT-6.3 Astra 的 3 倍用量做成永久配置了。TestingCatalog 实测开 Persistent 持续模式连跑 20 多个小时，只用掉 Pro 100 订阅一半额度，还攒了 2 次重置。挂机让模型通宵写项目终于不用提心吊胆算账了。 https://x.com/testingcatalog/status/2132025044423549284",
+      "weighted_length": 228,
+      "image": "1.png",
+      "hint": "GPT-6.3 Astra 永久 3 倍用量配额落地"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "Apple Silicon 用户注意，MLX 社区刚放出 Qwen4-35B-A3B 的 oQ8h-mtp 量化版，支持图生文多模态和 MTP 加速。不过实查权重精确体积高达 56.86GB，64GB 内存 Mac 塞不下，属于 128GB 以上大内存 Mac 的专属满血本地主力。 https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8h-mtp",
+      "weighted_length": 228,
+      "image": "2.png",
+      "hint": "Qwen4-35B MLX 高精度版实查 56.86GB"
+    },
+    {
+      "index": 3,
+      "label": "④ 新潮 Skill · taste-skill",
+      "text": "还在嫌 AI 写的网页一眼模板味？这个 MIT 开源技能包 taste-skill 专门给编码 Agent 补审美课。它把艺术指导规范、参考图对齐和浏览器实渲染核验打包成标准流程，装进工作流就能让 Agent 边看页面边打磨，零成本告别廉价排版。 https://github.com/Leonxlnx/taste-skill",
+      "weighted_length": 234,
+      "image": "3.png",
+      "hint": "MIT 开源审美技能包 taste-skill 给 Agent 补设计课"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Intel TSNC",
+      "text": "Intel 刚开源了神经纹理压缩技术 TSNC，最高能把 3D 纹理体积压到原来的 1/18。高清贴图一直是游戏和 3D 应用吃爆显存的元凶，这套方案用神经网络替代传统块压缩，未来中小显存显卡跑高画质资产的压力会小很多。 https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html",
+      "weighted_length": 220,
+      "image": "4.png",
+      "hint": "Intel 开源神经纹理压缩 TSNC，最高压至 1/18"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Gravity Linux",
+      "text": "苹果芯片折腾原生 Linux 又有大进展：Gravity Linux 正式发布 M4 Mac 支持版，而且直接带上了 Vulkan 1.4 驱动，官方还确认 M5 适配马上就来。以后大内存 Mac 不止能跑 MLX，原生 Linux 下用 Vulkan 折腾本地推理也有戏了。 https://news.ycombinator.com/item?id=50880229",
+      "weighted_length": 231,
+      "image": "5.png",
+      "hint": "Gravity Linux 登陆 M4 Mac 并支持 Vulkan 1.4"
+    }
+  ]
+}
