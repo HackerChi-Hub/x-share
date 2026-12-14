@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-0710-ep09-video",
+  "title": "重装服务器为何还会失守？拆解 NemesIIS 路径走私｜黑客入侵考古【009】",
+  "updated_at": "2026-12-15T07:11:04.774256+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "主推（1 楼自评附 YouTube/B站双链）",
+      "text": "重装服务器几小时后又被拿走权限？拆透 9.8 分微软 NemesIIS 路径走私：同一条网址前门网关和后门服务器解析出两条路，48 小时 3,247 台沦陷、machineKey 总钥匙零告警失守。完整源码对照与 3 步排查放 1 楼👇",
+      "weighted_length": 194,
+      "image": "0.png",
+      "hint": "主帖零外链防降权，发完主帖一键复制 1 楼自评贴双端链接。",
+      "reply_text": "完整正片：\nYouTube（繁體字幕）：https://youtu.be/0-1Um0Ui090\nB站：https://www.bilibili.com/video/BV1tsUczREnv",
+      "reply_weighted_length": 84
+    }
+  ]
+}
