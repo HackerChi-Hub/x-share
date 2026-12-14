@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-14-1300",
+  "title": "黑粉科技 · 12-14 午报",
+  "updated_at": "2026-12-14T13:03:20.415940+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Panda-1：基于 Qwen4-35B-A3B\n· Science：支持接自有 GPU 集群运行研究\n· Wan2.2 图生视频在线 Demo 登上 HF\n关键门槛都在图里了\nhttps://huggingface.co/blog/phonon-15-languages",
+      "weighted_length": 213,
+      "image": "0.png",
+      "hint": "24GB跑35B去对齐与免费图生视频Demo（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Claude Science",
+      "text": "Claude Science 开始大范围放开内测了。它不再是独立割裂的入口，组织和个人可以直接在 Claude 里启用，而且最关键的是支持接上自己的 GPU 集群跑研究任务，产出的结果和算力主权完全归自己所有，对有本地卡的团队很实用。 https://x.com/testingcatalog/status/2132270204017115215",
+      "weighted_length": 230,
+      "image": "1.png",
+      "hint": "Claude Science 扩大开放，支持接入自有 GPU 集群"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Panda-1",
+      "text": "基于 Qwen4-35B-A3B 微调的开源写作模型 Panda-1 放出了权重，主打去 AI 味，在 Pangram 检测中可被判为人类撰写。它采用总参 35B、激活 3B 的 MoE 结构，4-bit 量化约占 24GB，32GB Mac 或 24GB 显卡都能直接本地跑。 https://x.com/aicodeking/status/2131953018643890241",
+      "weighted_length": 226,
+      "image": "2.png",
+      "hint": "开源写作模型 Panda-1 发布，4-bit 约 24GB 本地可跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Qwen4-35B-A3B",
+      "text": "Huihui-AI 刚把 Qwen4-35B-A3B 的去对齐防崩合并版推上了 Hugging Face。这版不仅做了增量去审查和防输出崩坏修补，还针对中文表达风格做了融合，支持图文多模态输入，家里有 32GB 内存 Mac 或 24GB 显存设备的可以拉权重折腾。 https://huggingface.co/huihui-ai/Qwen4-35B-A3B-ZhStyle-MLFix-Merged",
+      "weighted_length": 235,
+      "image": "3.png",
+      "hint": "Huihui-AI 推出 Qwen4-35B-A3B 去对齐中文防崩版"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · Wan2.2 I2V",
+      "text": "想白嫖图生视频又懒得配环境，Hugging Face 飙升榜上的 wan2-2-i2v-v3 在线 Demo 可以直接开冲。基于 Gradio 搭建，不用装依赖也不吃本地显卡，打开浏览器传张图就能零成本试跑 Wan2.2 图生视频效果，适合顺手测提示词和动态表现。 https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "weighted_length": 238,
+      "image": "4.png",
+      "hint": "Wan2.2 图生视频在线 Demo 飙升，浏览器零成本试玩"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 新潮 Skill · B-MEM",
+      "text": "给 Agent 塞一堆历史 Skill 反而容易把上下文搅乱，刚开源的 B-MEM 框架给出了新解法。它不再粗暴把检索到的技能直接拼进提示词，而是用信念锚定机制动态筛选和复用程序化知识，对正在搭长程多步智能体工作流的开发者很有参考价值。 https://github.com/kms0805/B-Mem",
+      "weighted_length": 239,
+      "image": "5.png",
+      "hint": "B-MEM 开源：用信念锚定解决 Agent Skill 上下文干扰"
+    }
+  ]
+}
