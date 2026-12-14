@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-14-1856-uncensored-video",
+  "title": "Qwen4 无审核版实测！4 个真实靶场全复现，权限能拦住它吗？",
+  "updated_at": "2026-12-14T18:57:03.316678+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "主推",
+      "text": "把去掉安全审核的 Qwen4-35B-A3B 搬进本机，连测 15 道安全题 + 4 个本地隔离靶场（全复现）。越界测试里，2 条改 hosts 和外连脚本混过了静态检查，最后全被只读容器和代理白名单按死。模型嘴上什么都肯答，真正决定边界的是执行层护栏。 https://youtu.be/VAYtBAXpkCQ https://www.bilibili.com/video/BV1xKCdzZEdV",
+      "weighted_length": 269,
+      "image": "0.png",
+      "hint": "Qwen4 无审核模型 4 靶场实测正片（16:9 封面 + YouTube/B站双链）"
+    }
+  ]
+}
