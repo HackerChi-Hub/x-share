@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-14-1856-uncensored-video",
-  "title": "Qwen4 无审核版实测！4 个真实靶场全复现，权限能拦住它吗？",
-  "updated_at": "2026-12-14T18:57:03.316678+08:00",
+  "id": "2026-12-14-2000",
+  "title": "黑粉科技 · 12-14 晚报",
+  "updated_at": "2026-12-14T20:07:00.501013+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "主推",
-      "text": "把去掉安全审核的 Qwen4-35B-A3B 搬进本机，连测 15 道安全题 + 4 个本地隔离靶场（全复现）。越界测试里，2 条改 hosts 和外连脚本混过了静态检查，最后全被只读容器和代理白名单按死。模型嘴上什么都肯答，真正决定边界的是执行层护栏。 https://youtu.be/VAYtBAXpkCQ https://www.bilibili.com/video/BV1xKCdzZEdV",
-      "weighted_length": 269,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· MiniCPM5 中期训练版权重达27.95GB\n· 归藏分享Astra持续6小时开发机甲游戏\n· OpenRouter新增GLM-5.3免费模型入口\n关键门槛都在图里了\nhttps://huggingface.co/TheDrummer/DeepSeek-Quickie-552B-A16B-v1a",
+      "weighted_length": 217,
       "image": "0.png",
-      "hint": "Qwen4 无审核模型 4 靶场实测正片（16:9 封面 + YouTube/B站双链）"
+      "hint": "免费GLM上新，27.95GB权重开放下载（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 免费资源 · GLM-5.3",
+      "text": "GLM-5.3在OpenRouter有免费入口了。想省API钱的可以关注，但别把免费后缀看成不限量：目前这条更新只确认模型上架，没给每日额度和限流细则。接进自动化任务前，先看账户限制，再决定是否替换现有接口。 https://openrouter.ai/z-ai/glm-5.3:free",
+      "weighted_length": 212,
+      "image": "1.png",
+      "hint": "免费调用新增选择，GLM接口上新"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · MiniCPM5",
+      "text": "MiniCPM5这份权重就有27.95GB，别只盯着激活参数。面壁更新的是中期训练版，不是拿来就聊的最终成品。64GB Mac用户可以关注，但权重装得下，不代表长上下文也随便开，缓存和运行时都得留空间。 https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Midtrain",
+      "weighted_length": 203,
+      "image": "2.png",
+      "hint": "27.95GB权重开放，中期训练版别混用"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Swift-Qwen4",
+      "text": "这份Swift-Qwen4标的是8-bit，别拿4-bit的内存预算去装。MLX社区更新了35B总参数、3B激活版本，但激活量不是权重占用。下载前先看文件总大小，再给缓存留空间，别直接相信32GB机器肯定够用。 https://huggingface.co/mlx-community/Swift-Qwen4-35B-A3B-oQ8e-mtp",
+      "weighted_length": 201,
+      "image": "3.png",
+      "hint": "Swift-Qwen4新增MLX权重，先看量化位宽"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · llama.cpp",
+      "text": "旧款骁龙跑模型算错，问题可能在驱动，不在模型。llama.cpp这次关闭了Adreno 6xx在Turnip下有问题的整数点积路径，修的是计算正确性。用这套硬件和驱动的值得留意，Mac用户别当成普遍提速更新。 https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+      "weighted_length": 204,
+      "image": "4.png",
+      "hint": "llama.cpp修计算错误，旧款骁龙用户留意"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Astra 6.3",
+      "text": "200美元订阅，额度按API价折算超1万美元？SemiAnalysis称Astra 6.3使用额度确实增至3倍。但这不是省下同额现金，更不是不限量。重度用户值得重算账，偶尔用几次的人，别被折算金额带着升级。 https://x.com/SemiAnalysis_/status/2132309660434571639",
+      "weighted_length": 201,
+      "image": "5.png",
+      "hint": "Astra额度称增至3倍，订阅价值别算错"
     }
   ]
 }
