@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-15-1300",
+  "title": "黑粉科技 · 12-15 午报",
+  "updated_at": "2026-12-15T13:03:37.386439+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Unsloth 发布 DeepSeek-V4.1-Fl…\n· bit：体积砍半至 250GB，64GB+ 内存可跑\n· v0.49.0：集成 ACE Music V1\n关键门槛都在图里了\nhttps://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "weighted_length": 212,
+      "image": "0.png",
+      "hint": "DeepSeek瘦身54%与Mac实时控屏（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · OpenAI Skydive",
+      "text": "OpenAI 刚发布 Skydive，ChatGPT 现在能实时看懂屏幕并直接操控你的 Mac 电脑了。你可以用打字或语音下达任务，它在执行过程中还能随时听你指挥调整方向，告别盲跑式桌面代理，复杂操作顺手很多，官方今日起已分批推送。 https://openai.com/index/meet-skydive",
+      "weighted_length": 228,
+      "image": "1.png",
+      "hint": "OpenAI 推出 Skydive，ChatGPT 可实时看屏语音操控 Mac"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · DeepSeek V4.1 1-bit",
+      "text": "DeepSeek V4.1-Flash-1214 居然压到 1-bit 能在本地跑了！Unsloth 把原本 515GB 的巨无霸权重直接砍到 250GB，体积足足省下 54%，精度还稳住约 91.2%。64GB 以上大内存机器就能拉起运行，在代码和终端基准上表现很能打，手头有高配主机的赶紧看看。 https://x.com/UnslothAI/status/2132648900880445531",
+      "weighted_length": 254,
+      "image": "2.png",
+      "hint": "Unsloth 压出 250GB 1-bit 版 DeepSeek V4.1-Flash"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · ComfyUI v0.49.0",
+      "text": "ComfyUI 刚发了 v0.49.0，这次更新对本地出图和做音乐都很实在。一方面直接集成 ACE Music V1 Flash，另一方面补齐了无缝平铺纹理节点，Flux、Qwen Image 等主流生图模型都能直接用，最香的是 Spark attention 向下兼容到了更老的显卡，旧卡用户也能白嫖加速。 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+      "weighted_length": 265,
+      "image": "3.png",
+      "hint": "ComfyUI v0.49.0 集成音乐模型并向老显卡下放加速"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · Reasoning Effort",
+      "text": "觉得模型变笨先别急着换一家，Artificial Analysis 刚放出的实测很打脸：调推理强度往往比换模型更管用。同一模型最低和最高推理档位相差 29 分，超过两款旗舰满血版 23 分的差距。以后碰上难题，先把思考深度拉满再说。 https://x.com/ArtificialAnlys/status/2132666233858539805",
+      "weighted_length": 228,
+      "image": "4.png",
+      "hint": "实测调高推理强度拉开 29 分，比换模型更立竿见影"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · Bellbird",
+      "text": "安卓手机离线听书又有新玩法了！有开发者刚开源了 Bellbird 听书引擎，直接调用手机本地 NPU 跑 2B 级别大模型，4-bit 量化估算只占约 2.8GB 内存，还能直接接入 Legado 阅读器。不用联网、不花一分钱 API 费，通勤和坐飞机也能拥有自然语音朗读体验。 https://www.v2ex.com/t/1264633#reply0",
+      "weighted_length": 257,
+      "image": "5.png",
+      "hint": "开源离线安卓听书引擎 Bellbird，手机 NPU 跑 2B 模型"
+    }
+  ]
+}
