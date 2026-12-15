@@ -1,16 +1,16 @@
 {
-  "id": "2026-12-15-1043-ep10-video",
-  "title": "黑客入侵考古 EP10 · Vite 9.1分漏洞偷AI密钥",
-  "updated_at": "2026-12-15T10:43:17.504033+08:00",
+  "id": "2026-12-15-1043-aimoney-video",
+  "title": "普通人用AI到底怎么赚到真钱（5079份真账单）",
+  "updated_at": "2026-12-15T10:43:24.319933+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "Vite 9.1分漏洞（黑客入侵考古 010）",
-      "text": "写前端或 Vibe Coding 赶紧查本机 Vite 版本！CISA 将 9.1 分漏洞 CVE-2026-140097 列入在野利用，敲过 vite --host 零认证就被植入内存后门 /_sw_rpc，专偷 Claude Code、Codex、Antigravity 与 Gemini 密钥。8 分钟扒透补丁源码+30 秒自检，完整正片放 1 楼👇",
-      "weighted_length": 242,
+      "label": "普通人用 AI 赚钱真相（5079 份真账单）",
+      "text": "别听卖课嘴炮了！我扒完 5,079 家绑定 Stripe 只读密钥的 AI 项目流水、法院判例与 OpenAI×Upwork 报告：AI 短剧 9 个月跌价 90%、闲鱼卖家月均仅 897 元、海外 54% AI Agent 零收入，但选对这 3 条路真能挣到钱，完整正片放 1 楼👇",
+      "weighted_length": 215,
       "image": "0.png",
       "hint": "主推文零外链配 16:9 封面图，发完立刻把 1 楼回复贴在评论区。",
-      "reply_text": "完整正片：\nYouTube（繁體字幕）：https://youtu.be/Ubx6yER4RGQ\nB站：https://www.bilibili.com/video/BV1S4UAzwEAi",
+      "reply_text": "完整正片：\nYouTube（繁體字幕）：https://youtu.be/9jNUX7uW2Dw\nB站：https://www.bilibili.com/video/BV1nCUAznEXi",
       "reply_weighted_length": 84
     }
   ]
