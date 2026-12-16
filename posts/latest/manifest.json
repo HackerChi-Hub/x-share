@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-16-0900",
-  "title": "黑粉科技 · 12-16 早报",
-  "updated_at": "2026-12-16T09:03:31.302240+08:00",
+  "id": "2026-12-16-1300",
+  "title": "黑粉科技 · 12-16 午报",
+  "updated_at": "2026-12-16T13:02:57.950269+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DeepSeek-V4.1-Flash-1214\n· GPT-6.3 Astra 单次俯拍即可重建被碎纸机粉…\n· Unsloth v0.1.935-beta 发布\n关键门槛都在图里了\nhttps://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "weighted_length": 210,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Phonon 开源三款 12MB 至 22MB\n· OpenAI 在 ChatGPT macOS\n· Diffusers.js：浏览器内直接本地生成图\n关键门槛都在图里了\nhttps://huggingface.co/mlx-community/DeepSeek-V4.1-Flash-1214-oQ4e-ngram-mtp",
+      "weighted_length": 205,
       "image": "0.png",
-      "hint": "DeepSeek新量化本地可跑，iOS零日工具公开（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "12MB离线语音开源，AI桌面接管来了（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · GPT-6 Cyber",
-      "text": "安全圈的风向彻底变了：OpenAI 刚发文披露，用 GPT-6 Cyber 配合动态怪异机编程评估 NGINX HTTP/2 漏洞，发现很多以前被认为极难稳定触发的缺陷，现在都能被 AI 可靠利用。以后修补丁真不能再赌「黑客写不出利用链」了。 https://openai.com/index/dynamic-weird-machine-programming",
-      "weighted_length": 228,
+      "label": "② 重点消息 · OpenAI Skydive",
+      "text": "OpenAI 刚在 ChatGPT macOS 桌面端推出 Skydive，动嘴或打字就能让 AI 极速帮你操作电脑。直接把桌面视频流喂给模型做实时推理，首批面向非欧英地区 Pro 用户开放，桌面 Agent 体验彻底变天。 https://x.com/OpenAI/status/2132557293476823050",
+      "weighted_length": 202,
       "image": "1.png",
-      "hint": "OpenAI 用 GPT-6 Cyber 实测 NGINX 漏洞，AI 攻防迈入自动化利用阶段"
+      "hint": "OpenAI在ChatGPT桌面端上线Skydive极速接管电脑"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · DeepSeek-V4.1",
-      "text": "本地部署玩家有福了！Unsloth 刚放出 DeepSeek-V4.1-Flash-1214 全套量化版，覆盖 IQ4_NL 到 BF16。最香的是 UD-Q4_K_XL 用 Q8_0 校准把 RMSE 压到 0.0055，主线 llama.cpp 直接就能加载，大内存 Mac 和桌面卡都能马上开跑。 https://x.com/danielhanchen/status/2132651944087077127",
-      "weighted_length": 232,
+      "label": "③ 本地模型 · Phonon TTS",
+      "text": "离线语音合成卷到 12MB 了！Phonon 刚开源三款 12MB 到 22MB 的超迷你 TTS 模型，几乎不占内存就能本地跑。Mac 端 mlx-audio v0.6.12 已第一时间跟进适配，普通电脑也能轻松拥有零延迟离线语音。 https://huggingface.co/blog/phonon-small",
+      "weighted_length": 205,
       "image": "2.png",
-      "hint": "DeepSeek-V4.1-Flash Unsloth 量化版上线，主线 llama.cpp 直接可跑"
+      "hint": "Phonon开源三款12MB至22MB超轻量离线语音模型"
     },
     {
       "index": 3,
-      "label": "④ 免费资源 · toolcall-fast",
-      "text": "白嫖清单加新成员：OpenRouter 官方刚上线免费模型 scaledown/toolcall-fast:free，看定位专门面向高速工具调用场景。平时写 Agent 或跑自动化脚本老心疼 Token 费的，直接用标准 OpenAI 接口改个模型名就能零成本接上试水。 https://openrouter.ai/scaledown/toolcall-fast:free",
-      "weighted_length": 232,
+      "label": "④ 免费资源 · Google AI Studio",
+      "text": "白嫖党和独立开发者的好消息，Google AI Studio 刚上线三项实用升级：现在最多可以零成本免费发布 10 个 AI 应用，还直接内置了 Firestore 数据库实时查看编辑器，并自带已发布应用的流量监控面板。做个人小工具连服务器和数据库运维费都省了。 https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "weighted_length": 250,
       "image": "3.png",
-      "hint": "OpenRouter 上线免费工具调用模型 scaledown/toolcall-fast:free"
+      "hint": "Google AI Studio开放免费发布10个AI应用并配数据库"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · mlx-vlm v0.8.5",
-      "text": "用 Mac 跑本地多模态的赶紧升级 mlx-vlm v0.8.5！这版干货很足：支持检测 Qwen4-MoE 权重的 MTP 头，修复了 Gemma 3 图像 Token 注意力范围，还加上了实时语音分离的跨请求说话人身份保持，苹果统一内存跑视觉和语音又顺手一截。 https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.5",
-      "weighted_length": 236,
+      "label": "⑤ 开源工具 · Diffusers.js",
+      "text": "以后跑多模态生成连 Python 环境都不用配了？Hugging Face 刚推出 Diffusers.js，支持直接在浏览器里本地生成图片、视频和音乐。算力完全跑在用户自己的设备上，既不用花钱租云端显卡，也不用担心隐私上传，前端与个人开发者都能直接白嫖套用。 https://huggingface.co/blog/diffusersjs",
+      "weighted_length": 250,
       "image": "4.png",
-      "hint": "Mac 本地多模态库 mlx-vlm 发布 v0.8.5，适配 Qwen4-MoE 与 Gemma 3"
+      "hint": "Hugging Face推出Diffusers.js实现浏览器本地多模态生成"
     },
     {
       "index": 5,
-      "label": "⑥ 重点消息 · iOS 零日 hotd0g",
-      "text": "苹果安全团队这次被架在火上烤了：一名安全研究员在提交 iOS 漏洞报告却未获回应后，直接在 GitHub 公开了名为 hotd0g 的零日利用工具，在 HackerNews 瞬间炸锅。现成工具都在公网了，大家近期用 iPhone 千万别乱点陌生链接，盯紧系统更新。 https://news.ycombinator.com/item?id=50906571",
-      "weighted_length": 247,
+      "label": "⑥ 实用技巧 · Unsloth Desktop",
+      "text": "本地想跑 476.75GB 的 DeepSeek-V4.1-Flash 但内存不够怎么办？64GB 电脑直接拉权重肯定爆内存。Unsloth Desktop 刚给出实用解法：靠自动 MoE 与 engram 卸载技术，哪怕设备内存不足也能顺利把大模型跑起来，省下升级顶配硬件的钱。 https://x.com/UnslothAI/status/2132779180165353516",
+      "weighted_length": 239,
       "image": "5.png",
-      "hint": "苹果未回应报告后，安全研究员直接公开 iOS 零日利用工具 hotd0g"
+      "hint": "Unsloth Desktop用自动卸载让小内存跑通DeepSeek-V4.1-Flash"
     }
   ]
 }
