@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-16-2000",
-  "title": "黑粉科技 · 12-16 晚报",
-  "updated_at": "2026-12-16T20:03:12.693813+08:00",
+  "id": "2026-12-17-0900",
+  "title": "黑粉科技 · 12-17 早报",
+  "updated_at": "2026-12-17T09:03:31.699454+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· gradium 开源 4.5M 级超轻量 TTS\n· 6.3 Astra 仅凭俯拍扫描图\n· v1.2.0：MoE 缓存引入图内专家查找与直连\n关键门槛都在图里了\nhttps://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
-      "weighted_length": 210,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google 发布 Gemini Decision\n· Anthropic、OpenAI 与 Meta\n· Ollama v0.40.23 上线\n关键门槛都在图里了\nhttps://x.com/NVIDIAAI/status/2132869189526512018",
+      "weighted_length": 190,
       "image": "0.png",
-      "hint": "4.5M语音本地跑，20分钟拼回碎纸机文件（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "7.2GB跑英伟达决策模型，谷歌新API输出0元（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · 6.3 Astra",
-      "text": "以后碎纸机真不保险了。海外开发者把4份文件扔进安全级交叉碎纸机，只拍了1张碎纸俯拍扫描图喂给6.3 Astra，没给任何上下文，也没告诉它有几份文件，结果AI只用20分钟就全给完整拼回来了。物理保密的底线正在被多模态推理彻底改写。 https://x.com/thijs/status/2132926162313920640",
-      "weighted_length": 239,
+      "label": "② 本地模型 · Nemotron 3.5 8B",
+      "text": "本地搭 Agent 路由终于不用拿通用大模型硬扛了！Ollama v0.40.23 刚上线 NVIDIA 开源的 Nemotron 3.5 Decision 8B，下载只要 7.2GB，16GB Mac 或 12GB 独显直接跑，单次推理直出选项概率，零云端延迟。 https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "weighted_length": 211,
       "image": "1.png",
-      "hint": "AI仅凭俯拍图20分钟复原4份碎纸机文件"
+      "hint": "Ollama原生支持英伟达8B开源决策模型，7.2GB本地直跑"
     },
     {
       "index": 2,
-      "label": "③ 免费资源 · Gemini Decision 2",
-      "text": "Google刚放出的Gemini Decision 2定价太狠了：输出Token直接免费，输入每100万才0.10美元，还带免费额度。原生支持图文音视频和PDF，256K上下文，端到端延迟只有120到170毫秒，拿来做Agent路由和实时内容判断简直白捡。 https://x.com/OfficialLoganK/status/2132955991616741488",
-      "weighted_length": 227,
+      "label": "③ 重点消息 · Gemini Decision 2",
+      "text": "Google 刚发的 Gemini Decision 2 把云端路由卷到极致了：端到端延迟 120-170ms，AA 决策榜 79 分并列第一，256K 上下文原生审阅视频音频和 PDF，最狠的是输入只要 0.1 美元/100万，输出直接免费。 https://x.com/GoogleAIStudio/status/2132956308865523830",
+      "weighted_length": 207,
       "image": "2.png",
-      "hint": "Google发布Gemini Decision 2输出零成本"
+      "hint": "Google发布Gemini Decision 2：延迟120ms且输出完全免费"
     },
     {
       "index": 3,
-      "label": "④ 本地模型 · Phonon 4.5M",
-      "text": "Mac本地跑语音合成又卷出新高度：gradium刚开源了Phonon超小英语TTS，最小只有4.5M参数（加编解码器才7.2M）就内置9种音色，6.8M版就能做声音克隆。重点是MLX-Audio当天原生支持，苹果芯片几乎不占内存就能离线跑。 https://x.com/Prince_Canuma/status/2132957733393469842",
-      "weighted_length": 223,
+      "label": "④ 免费资源 · Hydra 1 Flash",
+      "text": "Perplexity 居然直接把 Hydra 1 Flash 开源放上 Hugging Face 了！主打 4 个智能体协同跑网页研究，基准直接干到 80.6%。想自己白嫖搭一套本地 Deep Research 深度搜索工作流的，这个权重必须马上收进收藏夹。 https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "weighted_length": 218,
       "image": "3.png",
-      "hint": "gradium开源4.5M极小TTS首发登陆MLX"
+      "hint": "Perplexity开源Hydra 1 Flash，4智能体网页研究达80.6%"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · llama.cpp v1.2.0",
-      "text": "本地推理党记得升llama.cpp v1.2.0，这版底层干货很足：MoE缓存新增图内专家查找、流水线直连I/O和解码复用预填充空间，草稿模型还能和目标模型共享计算缓冲区，同时支持Cohere Transcribe 2.0和Nemotron 8B，跑MoE更省内存更快。 https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
-      "weighted_length": 237,
+      "label": "⑤ 开源工具 · Opensky",
+      "text": "开源社区的反应速度太恐怖了，OpenAI Skydive 刚火起来，开源平替 Opensky 就冲上了 Hacker News 热门。想研究新一代高速桌面 GUI Agent 又不想被闭源接口卡脖子的开发者，直接去翻它的仓库源码就行。 https://news.ycombinator.com/item?id=50920909",
+      "weighted_length": 210,
       "image": "4.png",
-      "hint": "llama.cpp v1.2.0大改MoE缓存与直连I/O"
+      "hint": "OpenAI Skydive开源平替Opensky登上HN热门"
     },
     {
       "index": 5,
-      "label": "⑥ 本地模型 · Qwen4-35B-A3B",
-      "text": "本地党最近都在下这个：去对齐版Qwen4-35B-A3B的GGUF量化版在HF已经破50万下载了。35B总参每次只激活3B，4-bit约占24GB，32GB统一内存Mac或24GB独显就能跑得很轻快，还给了IQ2_S到IQ3_S三档压缩，装进llama.cpp就能用。 https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
-      "weighted_length": 227,
+      "label": "⑥ 新潮Skill · OCI Agent Skills",
+      "text": "现在大家给编码 Agent 装第三方 Skill 基本都在裸奔，里面藏一行恶意脚本就能把本机密钥打包带走。NVIDIA 刚发了一套用 OCI 容器做可验证签名封装的分发方案，给 Skill 加上供应链安全锁，重度折腾 Agent 的强烈建议一读。 https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "weighted_length": 230,
       "image": "5.png",
-      "hint": "去对齐版Qwen4-35B-A3B低比特GGUF破50万下载"
+      "hint": "NVIDIA提出OCI容器化可验证方案，根治Agent Skill投毒"
     }
   ]
 }
