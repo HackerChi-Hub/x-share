@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-17-0900",
-  "title": "黑粉科技 · 12-17 早报",
-  "updated_at": "2026-12-17T09:03:31.699454+08:00",
+  "id": "2026-12-17-1300",
+  "title": "黑粉科技 · 12-17 午报",
+  "updated_at": "2026-12-17T13:02:59.799818+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google 发布 Gemini Decision\n· Anthropic、OpenAI 与 Meta\n· Ollama v0.40.23 上线\n关键门槛都在图里了\nhttps://x.com/NVIDIAAI/status/2132869189526512018",
-      "weighted_length": 190,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google DeepMind 发布 Gemini\n· 简街资本开源 socratic-tutor AI\n· llama.cpp 发布 b13408\n关键门槛都在图里了\nhttps://x.com/ArtificialAnlys/status/2133019469601775707",
+      "weighted_length": 196,
       "image": "0.png",
-      "hint": "7.2GB跑英伟达决策模型，谷歌新API输出0元（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "10亿押注Agent安全，双工语音与本地代理齐发（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 本地模型 · Nemotron 3.5 8B",
-      "text": "本地搭 Agent 路由终于不用拿通用大模型硬扛了！Ollama v0.40.23 刚上线 NVIDIA 开源的 Nemotron 3.5 Decision 8B，下载只要 7.2GB，16GB Mac 或 12GB 独显直接跑，单次推理直出选项概率，零云端延迟。 https://github.com/ollama/ollama/releases/tag/v0.40.23",
-      "weighted_length": 211,
+      "label": "② 重点消息 · Gemini Live Duplex",
+      "text": "Google DeepMind 刚刚放出 Gemini Live 1 和 Gemini Live Duplex 1，把实时语音交互往真正的全双工自然对话再推了一步。以前跟 AI 语音聊天总像在对讲机里等对方说完松手，全双工铺开后，打断、追问和并行响应才是下一代语音入口的分水岭。 https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "weighted_length": 246,
       "image": "1.png",
-      "hint": "Ollama原生支持英伟达8B开源决策模型，7.2GB本地直跑"
+      "hint": "Google DeepMind 发布全双工实时语音模型 Gemini Live Duplex 1"
     },
     {
       "index": 2,
-      "label": "③ 重点消息 · Gemini Decision 2",
-      "text": "Google 刚发的 Gemini Decision 2 把云端路由卷到极致了：端到端延迟 120-170ms，AA 决策榜 79 分并列第一，256K 上下文原生审阅视频音频和 PDF，最狠的是输入只要 0.1 美元/100万，输出直接免费。 https://x.com/GoogleAIStudio/status/2132956308865523830",
-      "weighted_length": 207,
+      "label": "③ 新潮 Skill · socratic-tutor",
+      "text": "看技术教程总是一看就会、一做就废？华尔街量化大佬简街资本（Jane Street）开源了一个叫 socratic-tutor 的 AI Skill。它不直接给你甩答案，而是用苏格拉底教学法一路追问，逼你自己把逻辑盘明白。想靠 AI 真学本事而不是抄作业的，这个插件很值一试。 https://x.com/dotey/status/2133399528870986168",
+      "weighted_length": 258,
       "image": "2.png",
-      "hint": "Google发布Gemini Decision 2：延迟120ms且输出完全免费"
+      "hint": "华尔街简街资本开源 socratic-tutor 学习 Skill，专治看懂不会做"
     },
     {
       "index": 3,
-      "label": "④ 免费资源 · Hydra 1 Flash",
-      "text": "Perplexity 居然直接把 Hydra 1 Flash 开源放上 Hugging Face 了！主打 4 个智能体协同跑网页研究，基准直接干到 80.6%。想自己白嫖搭一套本地 Deep Research 深度搜索工作流的，这个权重必须马上收进收藏夹。 https://huggingface.co/perplexity-ai/hydra-1-flash",
-      "weighted_length": 218,
+      "label": "④ 开源工具 · Arden",
+      "text": "不想花一整天配环境，也不想只为一个 Agent 外壳按月交订阅费？Hacker News 刚冒出一个 Mac 本地优先的个人智能体开源项目 Arden，Apache-2.0 协议，主打免订阅、开箱即用。本地跑 AI 的工具链越来越卷，能白嫖透明外壳就别给套壳软件交税了。 https://github.com/arden-hq/arden",
+      "weighted_length": 249,
       "image": "3.png",
-      "hint": "Perplexity开源Hydra 1 Flash，4智能体网页研究达80.6%"
+      "hint": "Mac 本地优先个人智能体 Arden 开源，免订阅开箱即用"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · Opensky",
-      "text": "开源社区的反应速度太恐怖了，OpenAI Skydive 刚火起来，开源平替 Opensky 就冲上了 Hacker News 热门。想研究新一代高速桌面 GUI Agent 又不想被闭源接口卡脖子的开发者，直接去翻它的仓库源码就行。 https://news.ycombinator.com/item?id=50920909",
-      "weighted_length": 210,
+      "label": "⑤ 重点消息 · Cyera",
+      "text": "专门管 AI Agent 安全的网络安全公司 Cyera 刚刚拿了 10 亿美元融资。他们的平台核心就干一件事：帮企业实时监控和审批 AI Agent 的操作行为。当 Agent 开始直接碰代码库、数据库和内部邮件，光靠模型自己「听话」远远不够，外部权限围栏正在变成最大刚需。 https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "weighted_length": 262,
       "image": "4.png",
-      "hint": "OpenAI Skydive开源平替Opensky登上HN热门"
+      "hint": "押注 AI Agent 行为监控与审批，安全初创公司 Cyera 融资 10 亿美元"
     },
     {
       "index": 5,
-      "label": "⑥ 新潮Skill · OCI Agent Skills",
-      "text": "现在大家给编码 Agent 装第三方 Skill 基本都在裸奔，里面藏一行恶意脚本就能把本机密钥打包带走。NVIDIA 刚发了一套用 OCI 容器做可验证签名封装的分发方案，给 Skill 加上供应链安全锁，重度折腾 Agent 的强烈建议一读。 https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "weighted_length": 230,
+      "label": "⑥ 开源工具 · llama.cpp b13408",
+      "text": "本地跑 GGUF 模型的老伙计可以更新了，llama.cpp 刚推送 b13408 版本。这次给 SYCL 后端补上了 ggml_internal_top_k_rows 算子支持，同时直接打包好了 macOS Apple Silicon (arm64) 预编译二进制并附带构建校验证明，Mac 和多卡本地党直接解压替换就能用。 https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
+      "weighted_length": 261,
       "image": "5.png",
-      "hint": "NVIDIA提出OCI容器化可验证方案，根治Agent Skill投毒"
+      "hint": "llama.cpp 发布 b13408：新增 SYCL Top-K 算子并提供 Mac 原生包"
     }
   ]
 }
