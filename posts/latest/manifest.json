@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-17-2000",
-  "title": "黑粉科技 · 12-17 晚报",
-  "updated_at": "2026-12-17T20:03:34.373970+08:00",
+  "id": "2026-12-18-0900",
+  "title": "黑粉科技 · 12-18 早报",
+  "updated_at": "2026-12-18T09:03:37.673015+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· NVIDIA 发布 Qwen4-35B-A3B 官方\n· Sundar Pichai 官宣 Gemini\n· v284：堵住 API Key 泄漏并支持推理强度元数据\n关键门槛都在图里了\nhttps://huggingface.co/apple/FLiTo",
-      "weighted_length": 216,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Mistral AI 放出 NemoChonk-Nan…\n· 谷歌 CEO 官宣前沿网络安全模型 Gemini\n· llama.cpp b13435 新增\n关键门槛都在图里了\nhttps://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "weighted_length": 206,
       "image": "0.png",
-      "hint": "Qwen4压进43.66GB与4.1GB离线同传（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "谷歌发网安模型，33GB去对齐Qwen4落地（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 本地模型 · Qwen4-35B-NVFP4",
-      "text": "NVIDIA 亲自下场把 Qwen4-35B-A3B 压成了官方 NVFP4 权重，精确体积 43.66GB。相比社区各种五花八门的魔改量化，厂商 Model Optimizer 原生出品精度更稳，64GB 内存的 Mac 或双 24GB 显卡现在就能直接拉下来本地跑。 https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-      "weighted_length": 224,
+      "label": "② 重点消息 · Gemini Titanium",
+      "text": "谷歌 CEO 刚官宣了前沿网络安全专用模型 Gemini Titanium，直接把漏洞发现、渗透测试、逆向工程和自动打补丁这 7 大高难安全能力做到了业界顶尖。安全攻防的自动化门槛正在被彻底拉平，不管搞开发还是做运维都值得紧盯。 https://x.com/sundarpichai/status/2133230996388827377",
+      "weighted_length": 228,
       "image": "1.png",
-      "hint": "NVIDIA 官方压出 43.66GB Qwen4 NVFP4 权重，64GB Mac 可跑"
+      "hint": "谷歌推出前沿网络安全模型 Gemini Titanium"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · LIVoice-Simul-4B",
-      "text": "腾讯混元悄悄开源了一个 4B 参数的流式同声传译模型 LIVoice-Simul-4B，直接语音到语音互译中英日韩。按 4-bit 算只占 4.1GB 左右显存，16GB Mac 或 8GB 独显就能完全离线跑，不用再忍受云端语音 API 的延迟和账单。 https://huggingface.co/tencent/LIVoice-Simul-4B",
-      "weighted_length": 224,
+      "label": "③ 本地模型 · Swift-Qwen4-35B",
+      "text": "手头有 64GB Mac 或双 24GB 显卡的朋友可以试试这个：Swift-Qwen4-35B-A3B 去对齐 Heretic GGUF 下载已经飙破 23 万次。UD-Q4_K_XL 精确体积 33.75GB 加 0.84GB 视觉组件，3B 激活跑得飞快，直接用 llama.cpp 本地就能跑。 https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF",
+      "weighted_length": 230,
       "image": "2.png",
-      "hint": "腾讯开源 4.1GB 离线流式同传模型，支持中英日韩实时互译"
+      "hint": "33.75GB 去对齐 Qwen4 MoE 权重已破 23 万下载"
     },
     {
       "index": 3,
-      "label": "④ 开源工具 · llama-swap v284",
-      "text": "用 llama-swap 在本地多 GGUF 模型间按需热切换的朋友赶紧升 v284。这版堵住了客户端 API Key 泄漏给对等节点的安全隐患，新增了按请求条件鉴权，还在 v1/models 里暴露了推理强度元数据，前端切思考深度更省心。 https://github.com/mostlygeek/llama-swap/releases/tag/v284",
-      "weighted_length": 221,
+      "label": "④ 开源工具 · MolmoWeb2",
+      "text": "Ollama 刚更新 v0.40.24-rc0，原生支持 Ai2 开源的浏览器智能体 MolmoWeb2 了！覆盖 2B 到 27B 四档，2B 版约 2.8GB 内存就能起步，配 Chrome 扩展直接看网页自动干活，既省云端视觉 API 钱又不怕泄露登录态。 https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "weighted_length": 218,
       "image": "3.png",
-      "hint": "本地多模型热切换神器 llama-swap 修复 API Key 泄漏漏洞"
+      "hint": "Ollama 原生支持开源浏览器智能体 MolmoWeb2"
     },
     {
       "index": 4,
-      "label": "⑤ 重点消息 · Jalapeño 17x",
-      "text": "SemiAnalysis 放了个硬件圈核弹：Jalapeño 在 AgentX 上的每瓦性能最高达到 Rubin NVL72 的 17 倍。更离谱的是，这只是周末随手适配开源模型 Muse Spark Open 跑出来的，换上深度定制的内部模型真不敢想。 https://x.com/SemiAnalysis_/status/2133368178252071183",
-      "weighted_length": 214,
+      "label": "⑤ 实用技巧 · llama.cpp",
+      "text": "本地跑 MoE 大模型老是手动折腾专家卸载比例、一不小心就爆显存？llama.cpp 刚发布的 b13435 新增了 --moe-cache-fit 参数，会自动帮你算好 CPU 常驻专家数、缓存大小和加载模式，Mac 和独显玩家建议直接更新省心不少。 https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "weighted_length": 227,
       "image": "4.png",
-      "hint": "SemiAnalysis 曝 Jalapeño 芯片每瓦性能达 Rubin NVL72 的 17 倍"
+      "hint": "llama.cpp 新增 MoE 缓存自动配平参数告别爆显存"
     },
     {
       "index": 5,
-      "label": "⑥ 重点消息 · PixVerse-Omni",
-      "text": "开源视频生成直接跳到 90 秒 2K 时代了？北大团队开源了 PixVerse-Omni，用单一骨干网络统一搞定文生视频、图生视频和多模态参考编辑，不再按任务拆分路由到一堆子模型，代码仓库已经挂上 GitHub。 https://github.com/DAGroup-PKU/PixVerse-Omni",
-      "weighted_length": 207,
+      "label": "⑥ 开源工具 · Unsloth",
+      "text": "Unsloth 联创刚放出圣诞大更，这波全是硬货：不仅新增了 Qwen4 和 GGUF 模型的 SSD 与内存卸载微调，显存不够也能硬训，还披露 Qwen4 在 RTX 5090 上解码冲到了 450 tok/s，顺手配上了新监控面板和自定义角色。 https://x.com/danielhanchen/status/2133558488626606559",
+      "weighted_length": 219,
       "image": "5.png",
-      "hint": "北大等开源 PixVerse-Omni：单骨干原生生成 90 秒 2K 视频"
+      "hint": "Unsloth 支持 Qwen4 硬盘内存卸载微调且 5090 达 450 tok/s"
     }
   ]
 }
