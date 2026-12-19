@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-19-1749-video",
-  "title": "黑粉科技 · 视频发布 · 模型权重变病毒？1行加载代码接管电脑！权重木马原理与",
-  "updated_at": "2026-12-19T17:49:55.502624+08:00",
+  "id": "2026-12-19-1808-video",
+  "title": "黑粉科技 · 视频发布 · 省掉98.7%Token！命令行CLI极简美学：AI",
+  "updated_at": "2026-12-19T18:08:01.316341+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "白嫖开源大模型，没安装包没 exe，为何敲一行加载代码 0.1 秒就被接管电脑？12 分钟实机反汇编拆透 .pt 权重木马、Sleepy Pickle、Picklescan 三连 0-day、PyTorch 9.3 分、GGUF 9.6 分与 ComfyUI 9.3 分千台显卡矿机劫持…\nYouTube：https://youtu.be/OpXgHukLT2A\nB站：https://www.bilibili.com/video/BV1CpULzpEVD",
-      "weighted_length": 269,
+      "text": "很多人觉得黑框命令行反人类，其实正好相反：180 份文件实测 22.5ms 归类，三条短命令 33.3ms 筛完报销单；Anthropic 工程实测更是直省 98.7% Token。但给 AI 终端权限必须配系统级只读硬锁，不能只靠提示词。6 分钟看懂命令行极简美学👇\n视频：https://youtu.be/iWcVUu9ryu0",
+      "weighted_length": 250,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
