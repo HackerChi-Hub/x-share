@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-19-1808-video",
-  "title": "黑粉科技 · 视频发布 · 省掉98.7%Token！命令行CLI极简美学：AI",
-  "updated_at": "2026-12-19T18:08:01.316341+08:00",
+  "id": "2026-12-19-2000",
+  "title": "黑粉科技 · 12-19 晚报",
+  "updated_at": "2026-12-19T20:03:35.736877+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "很多人觉得黑框命令行反人类，其实正好相反：180 份文件实测 22.5ms 归类，三条短命令 33.3ms 筛完报销单；Anthropic 工程实测更是直省 98.7% Token。但给 AI 终端权限必须配系统级只读硬锁，不能只靠提示词。6 分钟看懂命令行极简美学👇\n视频：https://youtu.be/iWcVUu9ryu0",
-      "weighted_length": 250,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Google 正式发布 Gemini Helium\n· 海外压测博主称 Anthropic Model 7\n· v0.1.939-beta：17GB 内存本地跑\n关键门槛都在图里了\nhttps://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "weighted_length": 209,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "8GB显存跑35B与17GB本地视觉编程（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 开源工具 · FreeToken",
+      "text": "8GB 显存的 RTX 4060 也能跑 350 亿参数大模型了！加州大学伯克利分校刚开源了推理系统 FreeToken，不仅把小显存极限拉高，还能在单张工作站 GPU 上跑起 7530 亿参数的 GLM-5.2，在 RTX 5090 上实测速度飙到 83 tok/s。低显存玩家值得马上关注。 https://www.ithome.com/1/044/304.htm",
+      "weighted_length": 251,
+      "image": "1.png",
+      "hint": "8GB显存跑350亿参数大模型！伯克利开源FreeToken"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Muse Glimmer 1.5",
+      "text": "Meta 刚出的 30B 视觉编程模型 Muse Glimmer 1.5，现在只需 17GB 内存就能在本地跑起来。Unsloth 刚发了新版，直接打通它的 1M 超长上下文与视觉推理，还顺手支持了 Mistral 5 的 95B MoE 模型 NemoChonk Nano，激活参数仅 6.7B。 https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta",
+      "weighted_length": 237,
+      "image": "2.png",
+      "hint": "17GB内存本地跑30B视觉编程模型！Unsloth极速适配"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · Gemini Helium",
+      "text": "Google 正式上线 Gemini Helium，Demis Hassabis 亲自发帖官宣。这次核心主打极速响应和高 Token 效率，专门面向高并发工作负载、并行子智能体调度和日常编程开发。今天起已经陆续推送到 Gemini App 和 Antigravity，重度开发者可以直接上手体验了。 https://x.com/demishassabis/status/2133966950648643796",
+      "weighted_length": 255,
+      "image": "3.png",
+      "hint": "Google正式上线Gemini Helium：专攻极速与并行子智能体"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · Darkline PDF",
+      "text": "付费 PDF 编辑器又来一个硬核开源平替！OpenCode 母公司 Anomaly 刚开源了 Darkline，纯 Rust 开发，免费支持 macOS、Windows、Linux 和 Web 四端。最戳极客的是它自带命令行和 MCP 服务，能直接让 AI Agent 接管读写 PDF。 https://www.ithome.com/1/044/339.htm",
+      "weighted_length": 231,
+      "image": "4.png",
+      "hint": "开源免费Rust跨平台PDF编辑器Darkline，原生自带MCP"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 实用技巧 · Agent协作范式",
+      "text": "模型越来越聪明、任务越跑越长之后，过去那套提示词工程正在失效。宝玉拆解了 Claude Devs 的最新长周期协作范式：以后别再把精力花在堆砌「必须」「严禁」这类死规则或全程盯屏上，真正的提效关键是把重心移到两头——提前搭好安全护栏和自动验收机制。 https://x.com/dotey/status/2134211770386407852",
+      "weighted_length": 259,
+      "image": "5.png",
+      "hint": "长周期AI任务不再靠堆提示词：护栏与自动验收才是关键"
     }
   ]
 }
