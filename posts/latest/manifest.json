@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-18-2000",
-  "title": "黑粉科技 · 12-18 晚报",
-  "updated_at": "2026-12-18T20:03:06.066414+08:00",
+  "id": "2026-12-19-0900",
+  "title": "黑粉科技 · 12-19 早报",
+  "updated_at": "2026-12-19T09:03:39.051146+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Mistral 发布 Mistral 5 Nano\n· Demis Hassabis 宣布 Gemini\n· Apple MLX 发布 v0.33.0\n关键门槛都在图里了\nhttps://huggingface.co/OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-      "weighted_length": 193,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Hydrogen：原价提分更省 Token，免费用户可用\n· OpenAI 模型 28 小时自主写出\n· v0.1.937-beta：DeepSeek V4\n关键门槛都在图里了\nhttps://openai.com/index/introducing-gpt-live-1-2",
+      "weighted_length": 213,
       "image": "0.png",
-      "hint": "6GB跑Mistral 5与2.8GB本地视觉代理（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "Gemini Helium免费用，显存沙箱提速130倍（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 本地模型 · Mistral 5 7B",
-      "text": "大家都在争论开源权重还能走多远，Mistral 直接杀回 7B 赛道，放出 Mistral 5 Nano 和 Flash 两款新模型。按 4-bit 估算只要约 6GB 显存，普通 16GB Mac 或 8GB 独显都能流畅本地跑，端侧主力模型终于又卷起来了。 https://x.com/MistralAI/status/2133629913743663493",
-      "weighted_length": 222,
+      "label": "② 重点消息 · Gemini Helium",
+      "text": "Google 刚发布 Gemini Helium 正式接替 Gemini 4 Hydrogen。主打便宜、高频大批量调用，API 价格不变但跑分更高、Token 更省，正面硬刚 Claude Sonnet 5.5，最关键的是 Gemini App 免费用户现在就能直接用上。 https://x.com/dotey/status/2133971856021434780",
+      "weighted_length": 218,
       "image": "1.png",
-      "hint": "Mistral 5 Nano 与 Flash 重返 7B 开源权重，6GB 内存可跑"
+      "hint": "Google 发布 Gemini Helium：原价提分更省 Token，免费用户也能用"
     },
     {
       "index": 2,
-      "label": "③ 开源工具 · MolmoWeb2",
-      "text": "Ollama 刚更新 v0.40.24，直接原生支持了 Ai2 的开源浏览器视觉代理 MolmoWeb2，提供 2B 到 27B 四档，最小 4-bit 只要 2.8GB 内存。装上配套 Chrome 扩展，隐私完全不出本机。 https://github.com/ollama/ollama/releases/tag/v0.40.24",
-      "weighted_length": 188,
+      "label": "③ 本地模型 · NemoChonk-95B",
+      "text": "Mistral 95B 激活 7B 的大块头也有端侧动态量化了。Unsloth 刚放出 NemoChonk-Nano-95B-A7B 的 UD-Q4_K_XL 权重，主体 49.72GB 外加 3.11GB 视觉投影文件，适合 128GB 统一内存 Mac 或多卡工作站本地试水。 https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "weighted_length": 215,
       "image": "2.png",
-      "hint": "Ollama v0.40.24 原生支持 MolmoWeb2，2.8GB 本地跑视觉代理"
+      "hint": "Unsloth 放出 NemoChonk-95B 动态量化版，主体 49.72GB"
     },
     {
       "index": 3,
-      "label": "④ 实用技巧 · MLX v0.33.0",
-      "text": "用 Mac 本地跑模型或微调的，赶紧升级 Apple MLX v0.33.0。这版暗藏两个很实用的提速省内存开关：MLX_ENABLE_INT8_QMM=1 开启 Int8 NAX 量化矩阵乘，MLX_COMPILE_RECOMPUTE=1 开启 JIT 自动检查点，大内存 Mac 跑训练更稳了。 https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
-      "weighted_length": 233,
+      "label": "④ 开源工具 · Unsloth",
+      "text": "本地微调神器 Unsloth 更新 v0.1.937-beta，这波升级很实用：一口气打通 GitHub、Notion、Telegram 等 26 款应用，聊天能直接 @ 调用 Skill，还修掉上百个 Bug，DeepSeek V4 和 Qwen4 的提示词处理速度直接快了 1.3 倍。 https://github.com/unslothai/unsloth/releases/tag/v0.1.937-beta",
+      "weighted_length": 228,
       "image": "3.png",
-      "hint": "Apple MLX v0.33.0 新增 Int8 量化加速与 JIT 自动检查点开关"
+      "hint": "Unsloth 新版让 DeepSeek V4 与 Qwen4 提速 1.3 倍，直连 26 应用"
     },
     {
       "index": 4,
-      "label": "⑤ 重点消息 · OpenAI 12亿周活",
-      "text": "OpenAI 发布了 2025 年资本重组后的首份年度影响力报告，有两个数字特别直观：周活用户已经突破 12 亿，而且超过 90% 的人都在用免费方案。这也说明免费层依然是 AI 产品的核心入口，大厂短期内只会继续卷免费额度。 https://www.ithome.com/1/044/217.htm",
-      "weighted_length": 224,
+      "label": "⑤ 开源工具 · gCPU",
+      "text": "为了给 AI Agent 提速，有开发者直接做了个跑在 Nvidia 显卡里的开源操作系统 gCPU。它彻底绕开 CPU 往返通信，直接在显存里执行 Bash、Git 和 Python，官方称沙箱运行速度比传统 CPU 方案暴涨 130 倍。 https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "weighted_length": 212,
       "image": "4.png",
-      "hint": "OpenAI 重组后首份年度报告：周活超 12 亿，90% 以上用免费版"
+      "hint": "开源 GPU 系统 gCPU 把 Agent 塞进显存，沙箱提速 130 倍"
     },
     {
       "index": 5,
-      "label": "⑥ 开源工具 · AASIST4",
-      "text": "现在的语音伪造检测有个大坑：在老数据集上准确率很高，一换新语音模型或新语种就失灵。刚开源的 AASIST4 用 W2V-BERT 2.0 前端配加深版 AASIST 图网络，专门攻克跨生成器与跨信道泛化难题，代码已经放出来了。 https://github.com/lab260ai/AASIST4",
-      "weighted_length": 219,
+      "label": "⑥ 实用技巧 · Reasoning API",
+      "text": "用推理模型 API 开满血思考模式（max reasoning effort）千万留神这个暗坑：独立评测者实测踩雷，一旦思考加输出撞上 128k Token 上限，整次结果直接清空、用户毛都没拿到，但账单照样按满额扣费。调高档推理前务必控好输出预算。 https://x.com/scaling01/status/2133993754688163980",
+      "weighted_length": 237,
       "image": "5.png",
-      "hint": "跨生成器语音 Deepfake 检测模型 AASIST4 正式开源代码"
+      "hint": "警惕推理模型 128k 截断暗坑：结果清空却照扣全额费用"
     }
   ]
 }
