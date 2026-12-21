@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-20-2000",
-  "title": "黑粉科技 · 12-20 晚报",
-  "updated_at": "2026-12-20T20:03:47.713697+08:00",
+  "id": "2026-12-21-0900",
+  "title": "黑粉科技 · 12-21 早报",
+  "updated_at": "2026-12-21T09:03:33.771705+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Bartowski发布Muse-Glimmer-1.5…\n· 独立测评人scaling01借AI\n· LM Studio宣布Bionic\n关键门槛都在图里了\nhttps://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
-      "weighted_length": 191,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DavidAU发布Qwen4-35B-A3B无审核去对…\n· 宝玉推荐开源免费fxtwitter API\n· llama.cpp发布b13559\n关键门槛都在图里了\nhttps://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp",
+      "weighted_length": 202,
       "image": "0.png",
-      "hint": "30B压进16GB，苹果发4GB加速模型（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "24GB跑35B无审核，免费X接口限千次（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · MITNC-1.0",
-      "text": "开源社区直接对Anthropic亮剑了。因为Anthropic宣布限制下一代Opus用于预训练研究，开发者火速推出MITNC-1.0（MIT + No Claude）许可证，允许所有人自由用，唯独禁用Anthropic，刚上HN就冲上热榜。闭源越收紧，开源本地跑的价值越凸显。 https://news.ycombinator.com/item?id=50966598",
-      "weighted_length": 243,
+      "label": "② 重点消息 · MITNC 许可证",
+      "text": "开源圈开始硬刚Anthropic了。因为Anthropic宣布要在下一代Opus里限制用户做大模型预训练研究，社区直接搞出个MITNC（MIT + NO Claude）新许可证，在MIT协议里明文禁掉Claude，甚至已有热门GitHub项目跟进改协议，这场开源与闭源的博弈彻底摆上台面了。 https://www.ithome.com/1/044/724.htm",
+      "weighted_length": 257,
       "image": "1.png",
-      "hint": "开源社区推出MIT+No Claude协议反制Anthropic"
+      "hint": "开源圈推出MITNC许可证反制Anthropic预训练限制"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · Muse-Glimmer-1.5",
-      "text": "30B级开源多模态代码模型现在16GB就能本地跑了。Bartowski刚放出Muse-Glimmer-1.5-30B标准GGUF，Q4_K_M主权重16.12GB，配3.58GB视觉模块，Apache 2.0协议主打编程和Agent任务，24GB独显或32GB内存Mac直接开跑。 https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF",
-      "weighted_length": 219,
+      "label": "③ 本地模型 · Qwen4-35B-A3B",
+      "text": "本地党新玩具来了！DavidAU把Qwen4-35B-A3B做成了无审核去对齐版，还保留了多模态图文能力。关键它是35B总参、每次只激活3B的MoE架构，4-bit量化大概占24GB，32GB以上Mac或1张24GB显卡就能跑得飞快，权重已经传上HF了。 https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x",
+      "weighted_length": 227,
       "image": "2.png",
-      "hint": "30B代码模型Muse-Glimmer-1.5压进16.12GB本地跑"
+      "hint": "Qwen4-35B-A3B无审核版上线，24GB显存跑多模态MoE"
     },
     {
       "index": 3,
-      "label": "④ 本地模型 · Apple dStreamer",
-      "text": "苹果悄悄在Hugging Face开源了端侧加速模型dStreamer，基于Qwen3-4B微调专攻投机解码，原生支持MLX和vLLM。按4-bit算只占4.1GB左右，16GB内存的Mac或8GB独显都能顺滑跑起来，Apple Silicon本地推理又多一个免费提速外挂。 https://huggingface.co/apple/dStreamer",
-      "weighted_length": 229,
+      "label": "④ 免费资源 · fxtwitter API",
+      "text": "写AI Agent经常卡在抓不到X内容？宝玉分享了个超省钱的办法：直接用开源免费的fxtwitter API，普通推文和X Article长文都能抓，每个IP每分钟给到1000次请求额度，个人日常完全够用，直接让Agent改走fxtwitter请求就行。 https://x.com/dotey/status/2134778081307173318",
+      "weighted_length": 227,
       "image": "3.png",
-      "hint": "苹果开源4.1GB端侧投机解码模型dStreamer"
+      "hint": "开源免费fxtwitter API：单IP每分钟1000次让Agent读X"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · Atomic Engine",
-      "text": "用小显存硬扛超大MoE模型的玩家建议更新Atomic Engine。刚发布的v0.1.66-r10修复了Windows CUDA下释放冷专家缓存后显存汇报延迟导致的KV Cache报错，现在会自动重检3次再判定，NVMe流式推理稳了不少，完全开源免费。 https://github.com/AtomicBot-ai/atomic-engine/releases/tag/atomic-v0.1.66-r10",
-      "weighted_length": 224,
+      "label": "⑤ 开源工具 · llama.cpp b13559",
+      "text": "llama.cpp更新节奏真快，刚发的b13559直接合入了Quark（QuarkForCausalLM）架构支持。这是个很有意思的16层混合模型：12层滑动窗口注意力拼门控短卷积，加4层全局GQA，每层还带第0层的值残差。Mac和消费级显卡很快就能用GGUF本地跑了。 https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "weighted_length": 242,
       "image": "4.png",
-      "hint": "Atomic Engine新版修复Windows CUDA显存误报"
+      "hint": "llama.cpp b13559支持16层混合架构Quark本地推理"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · llama.cpp ROCm",
-      "text": "给用AMD显卡跑本地模型的避个坑：llama.cpp在Linux ROCm后端跑Mistral 5 Nano刚曝出Flash Attention故障，只要ubatch超过64就会触发输出异常，已有十几位开发者复现。官方修复前记得把ubatch压到64以内，或先关掉FA。 https://github.com/ggml-org/llama.cpp/issues/35129",
-      "weighted_length": 225,
+      "label": "⑥ 本地模型 · muse-glimmer-1.5",
+      "text": "Ollama刚上架了muse-glimmer-1.5，一个30B规模、主打本地编程和Agent任务的开源新模型，而且给的是完全宽松的Apache 2.0协议。大内存Mac或高显存显卡用户，终端敲一句 ollama run muse-glimmer-1.5 就能直接开测。 https://x.com/ollama/status/2134403535123231102",
+      "weighted_length": 222,
       "image": "5.png",
-      "hint": "AMD显卡跑Mistral 5 Nano避坑：ubatch超64触发异常"
+      "hint": "Ollama上线Apache 2.0开源30B编程模型muse-glimmer-1.5"
     }
   ]
 }
