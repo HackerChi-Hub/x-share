@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-22-0900",
-  "title": "黑粉科技 · 12-22 早报",
-  "updated_at": "2026-12-22T09:03:10.818496+08:00",
+  "id": "2026-12-22-1300",
+  "title": "黑粉科技 · 12-22 午报",
+  "updated_at": "2026-12-22T13:03:47.996700+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· OpenAI 发布网络安全专用模型 GPT-6.2\n· DeepSeek V4.1 Flash 被曝不到 5\n· LiquidAI 联合 HF 公布 LFM3 +\n关键门槛都在图里了\nhttps://openai.com/index/introducing-gpt-6-2-cyber",
-      "weighted_length": 211,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DeepSeek-V4.1-Flash\n· Kimi K3.2 Flash 智商指数拿下 43\n· Capy Free 推出广告补贴免费无限 Agent\n关键门槛都在图里了\nhttps://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp",
+      "weighted_length": 204,
       "image": "0.png",
-      "hint": "0.25美元攻破Web，LFM3端侧提速4.5倍（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "2GB无审核模型与0.23美元攻防实测（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · DeepSeek V4.1",
-      "text": "不到5分钟、花不到0.25美元，DeepSeek V4.1 Flash 就能自动化攻破部分 Web 应用并窃取数据。高速低价模型把网络渗透的边际成本打到了地板价，传统 Web 防护和日常自建服务的暴露面得赶紧排查一遍了。 https://x.com/WatcherGuru/status/2135114657673437384",
-      "weighted_length": 209,
+      "label": "② 重点消息 · CyberWarBench",
+      "text": "AI搞网络渗透已经卷到白菜价了。刚发布的企业网攻防基准 CyberWarBench 实测，DeepSeek 智能体只花了 0.23 美元就连续攻陷多台模拟主机。攻击成本跌破 1 美元，还在裸奔的服务器真该赶紧做权限隔离了。 https://x.com/thoughtfullab/status/2135125705616916819",
+      "weighted_length": 211,
       "image": "1.png",
-      "hint": "0.25美元攻破Web！AI自动化渗透门槛跌穿地板"
+      "hint": "AI花0.23美元攻陷企业网多台主机，红蓝对抗基准来了"
     },
     {
       "index": 2,
-      "label": "③ 免费资源 · Claude Code",
-      "text": "Anthropic 发假期福利了：从现在到1月3日，Claude Code 直接给到最高2倍使用额度，Opus 5.6 和 Sonnet 5.6 都能敞开用。手里积压了重构或自动化脚本任务的开发者，这波免费增量别浪费。 https://x.com/bcherny/status/2135104183485501802",
-      "weighted_length": 196,
+      "label": "③ 本地模型 · DeepSeek-V4.1",
+      "text": "8GB 独显和 16GB 内存 Mac 有福了！去对齐作者 IndrasMirror 把 DeepSeek-V4.1-Flash 做成了无审核版，实测 hot-iq4-2g 权重只有 2.0GB，下载即跑不挑机器，本地离线玩完全没门槛。 https://huggingface.co/IndrasMirror/DeepSeek-V4.1-Flash-1214-XQ-EXL3-Uncensored",
+      "weighted_length": 192,
       "image": "2.png",
-      "hint": "Claude Code 限时免费送 2 倍额度，畅用 Opus 5.6"
+      "hint": "2.0GB无审核DeepSeek-V4.1来了，8GB独显直接跑"
     },
     {
       "index": 3,
-      "label": "④ 本地模型 · Inkling-2-Mini",
-      "text": "想在自己电脑上跑多模态视觉模型，Xylolabs 刚放出的 Inkling-2-Mini GGUF 很值得试。实查 IQ4_XS 权重14.65GB 加上0.32GB 视觉模块，24GB 独显或32GB 内存 Mac 就能离线跑起来，下载量已破8.8万。 https://huggingface.co/Xylolabs/Inkling-2-Mini-GGUF",
-      "weighted_length": 207,
+      "label": "④ 免费资源 · Capy Free",
+      "text": "多智能体并发平时最烧 Token，现在居然直接免费不限量了。Capy 推出广告补贴的 Capy Free，支持白嫖 DeepSeek V4.1 Flash、GLM 5.3 Flash 和 Particle-1 跑 Agent Swarms，符合地区的可以冲。 https://x.com/capydotai/status/2135152521446609395",
+      "weighted_length": 202,
       "image": "3.png",
-      "hint": "14.65GB 本地跑多模态！Inkling-2-Mini GGUF 量化版发布"
+      "hint": "多智能体蜂群免费不限量，DeepSeek与GLM随便调"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · Unsloth",
-      "text": "Unsloth 新版 v0.1.940-beta 直接打通了本地工作流：现在可以把 Claude Desktop 和 Claude CLI 接到本机跑的开源模型上，彻底省掉云端 API 账单。新版还支持手动设自动压缩阈值，长工具链断点恢复更稳了。 https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
-      "weighted_length": 214,
+      "label": "⑤ 开源工具 · mlx-audio",
+      "text": "在 Mac 上跑本地配音和语音识别的记得升一下 mlx-audio v0.6.13。这版把 float16 范数计算改用 float32 稳住精度，还让 IndexTTS 能正常读超万亿大整数，顺手修了 Parakeet 句级时间戳标注。 https://github.com/Neywa-Labs/mlx-audio/releases/tag/v0.6.13",
+      "weighted_length": 201,
       "image": "4.png",
-      "hint": "Unsloth 新版打通本地模型直连 Claude Desktop 与 CLI"
+      "hint": "Mac本地语音库mlx-audio更新v0.6.13，修复爆音与数字朗读"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · LFM3 + DFlash2",
-      "text": "轻薄本和手机跑本地模型总嫌出字慢？LiquidAI 联合 Hugging Face 刚公布了 LFM3 配合 DFlash2 草稿模型的投机解码方案，端侧推理速度最高直接飙升4.5倍，无需堆大显存就能把离线响应压进流畅区间。 https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "weighted_length": 207,
+      "label": "⑥ 实用技巧 · CLAUDE.md",
+      "text": "升级 Claude Opus 5.6 之前千万别直接沿用老配置。把官方指南贴进 Claude Code，让它通读你现有的 CLAUDE.md 和本地 Skills，把给旧版打的过时补丁和冗余指令全删掉，既省 Token 又能少踩坑。 https://x.com/aura_uniiiii/status/2135144264384524379",
+      "weighted_length": 202,
       "image": "5.png",
-      "hint": "笔记本与手机本地模型提速 4.5 倍：LFM3 搭配 DFlash2 方案"
+      "hint": "升级Opus 5.6别直接硬用，一条提示词先清理过时配置"
     }
   ]
 }
