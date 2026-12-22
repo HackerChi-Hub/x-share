@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-22-1300",
-  "title": "黑粉科技 · 12-22 午报",
-  "updated_at": "2026-12-22T13:03:47.996700+08:00",
+  "id": "2026-12-22-2000",
+  "title": "黑粉科技 · 12-22 晚报",
+  "updated_at": "2026-12-22T20:03:27.307645+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DeepSeek-V4.1-Flash\n· Kimi K3.2 Flash 智商指数拿下 43\n· Capy Free 推出广告补贴免费无限 Agent\n关键门槛都在图里了\nhttps://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp",
-      "weighted_length": 204,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Anthropic 正式发布 Claude Opus\n· Analysis：30B 的 Muse\n· b12974-nariv1：单张 12GiB 显存跑\n关键门槛都在图里了\nhttps://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "weighted_length": 201,
       "image": "0.png",
-      "hint": "2GB无审核模型与0.23美元攻防实测（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "12GiB跑35B长文本，18.17GB多模态上新（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · CyberWarBench",
-      "text": "AI搞网络渗透已经卷到白菜价了。刚发布的企业网攻防基准 CyberWarBench 实测，DeepSeek 智能体只花了 0.23 美元就连续攻陷多台模拟主机。攻击成本跌破 1 美元，还在裸奔的服务器真该赶紧做权限隔离了。 https://x.com/thoughtfullab/status/2135125705616916819",
-      "weighted_length": 211,
+      "label": "② 重点消息 · Claude Opus 5.6",
+      "text": "Anthropic 正式放出 Claude Opus 5.6 和 Sonnet 5.6 了！旗舰与主力中杯同日换代，今天海外已经有人拿 Opus 5.6 Max 连续跑了 4 个多小时做复杂剪辑基准。年底这波闭源更新节奏太猛，常用 Claude 写代码和跑 Agent 的可以直接去切模型实测了。 https://x.com/AnthropicAI/status/2135097431272693850",
+      "weighted_length": 249,
       "image": "1.png",
-      "hint": "AI花0.23美元攻陷企业网多台主机，红蓝对抗基准来了"
+      "hint": "Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · DeepSeek-V4.1",
-      "text": "8GB 独显和 16GB 内存 Mac 有福了！去对齐作者 IndrasMirror 把 DeepSeek-V4.1-Flash 做成了无审核版，实测 hot-iq4-2g 权重只有 2.0GB，下载即跑不挑机器，本地离线玩完全没门槛。 https://huggingface.co/IndrasMirror/DeepSeek-V4.1-Flash-1214-XQ-EXL3-Uncensored",
-      "weighted_length": 192,
+      "label": "③ 重点消息 · GPT-6.2 Cyber",
+      "text": "OpenAI 刚发布了网络安全专版 GPT-6.2 Cyber，专门用来挖漏洞、写补丁，还能在发版前对修复代码直接做红队测试。官方说这是和开源维护者一起打磨的，以后漏洞从曝光到修补的窗口期会被压缩到极致，搞代码安全和运维的一定得盯紧这个方向。 https://x.com/OpenAI/status/2135114759423078503",
+      "weighted_length": 245,
       "image": "2.png",
-      "hint": "2.0GB无审核DeepSeek-V4.1来了，8GB独显直接跑"
+      "hint": "OpenAI 发布网络安全专版 GPT-6.2 Cyber"
     },
     {
       "index": 3,
-      "label": "④ 免费资源 · Capy Free",
-      "text": "多智能体并发平时最烧 Token，现在居然直接免费不限量了。Capy 推出广告补贴的 Capy Free，支持白嫖 DeepSeek V4.1 Flash、GLM 5.3 Flash 和 Particle-1 跑 Agent Swarms，符合地区的可以冲。 https://x.com/capydotai/status/2135152521446609395",
-      "weighted_length": 202,
+      "label": "④ 本地模型 · Muse-Glimmer-1.5",
+      "text": "Mac 用户又有新玩具了！Meta 那个 30B 的 Muse-Glimmer-1.5 刚在编码代理榜上以不到十分之一参数紧咬大模型，社区 MLX 4bit 版已经出炉，实查权重 18.17GB，32GB 以上统一内存 Mac 就能本地跑通多模态加写代码，端侧性价比直接拉满。 https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
+      "weighted_length": 240,
       "image": "3.png",
-      "hint": "多智能体蜂群免费不限量，DeepSeek与GLM随便调"
+      "hint": "Meta 30B 多模态编程强将推出 18.17GB MLX 4bit 端侧版"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · mlx-audio",
-      "text": "在 Mac 上跑本地配音和语音识别的记得升一下 mlx-audio v0.6.13。这版把 float16 范数计算改用 float32 稳住精度，还让 IndexTTS 能正常读超万亿大整数，顺手修了 Parakeet 句级时间戳标注。 https://github.com/Neywa-Labs/mlx-audio/releases/tag/v0.6.13",
-      "weighted_length": 201,
+      "label": "⑤ 开源工具 · nari-llama.cpp",
+      "text": "12GiB 显存单卡就能跑 Qwen4-35B-A3B 的 128K 超长上下文了！nari-llama.cpp 新版靠 2.5 bpw 旋转格量化把显存压到极致。不过避坑提醒一定要看：这版只认专属 CUDA 分支，原生 Ollama 跑不了，Mac 上也只有 3.8 tok/s，N 卡老铁直接冲。 https://github.com/nari-labs/nari-llama.cpp/releases/tag/b12974-nariv1",
+      "weighted_length": 243,
       "image": "4.png",
-      "hint": "Mac本地语音库mlx-audio更新v0.6.13，修复爆音与数字朗读"
+      "hint": "NariQ 2.5 bpw 让单张 12GiB 显卡跑通 35B 模型 128K 上下文"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · CLAUDE.md",
-      "text": "升级 Claude Opus 5.6 之前千万别直接沿用老配置。把官方指南贴进 Claude Code，让它通读你现有的 CLAUDE.md 和本地 Skills，把给旧版打的过时补丁和冗余指令全删掉，既省 Token 又能少踩坑。 https://x.com/aura_uniiiii/status/2135144264384524379",
-      "weighted_length": 202,
+      "label": "⑥ 新潮 Skill · Claude 3D MCP",
+      "text": "Claude 这波新玩法有点狠：Claude 3D Builds 加上视觉 MCP 反馈，把 Opus 5.6 或免费的 Sonnet 5.6 接进 12 个开源 3D 仓库，能 0 成本直接完成零件建模、受力测试、渲染和切片。AI 自己看图改模型，玩 3D 打印的省大钱了。 https://x.com/kenonews/status/2135163251285438693",
+      "weighted_length": 231,
       "image": "5.png",
-      "hint": "升级Opus 5.6别直接硬用，一条提示词先清理过时配置"
+      "hint": "Claude 3D Builds 接入 12 个开源仓库，0 成本跑通建模与切片"
     }
   ]
 }
