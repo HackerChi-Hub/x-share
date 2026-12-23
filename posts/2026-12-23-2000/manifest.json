@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-23-2000",
+  "title": "黑粉科技 · 12-23 晚报",
+  "updated_at": "2026-12-23T20:03:36.866161+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Muse-Glimmer-1.5-30B\n· DeepSeek V4.1 Flash 1214\n· OpenRouter 新增免费模型\n关键门槛都在图里了\nhttps://huggingface.co/nari-labs/Qwen4-35B-A3B-NariQ-GGUF",
+      "weighted_length": 185,
+      "image": "0.png",
+      "hint": "12GB跑通DeepSeek与100万免费API（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Muse-Glimmer-30B",
+      "text": "30B 多模态去对齐模型已经冲破 14.2 万次下载。Muse-Glimmer-1.5-30B 无审核版放出精确 GGUF 权重，Q4_K_M 占 15.77GB 加视觉模块 3.58GB，24GB 独显或 32GB 以上 Mac 都能本地直跑图文任务，支持 llama.cpp 加载。 https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+      "weighted_length": 223,
+      "image": "1.png",
+      "hint": "30B无审核多模态本地权重下载破14万"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · DeepSeek V4.1",
+      "text": "12GB 显存居然也能流畅跑 DeepSeek V4.1 Flash 了。社区放出新的 GSQ-RCO 量化方案，配合 32GB 或 64GB 系统内存和 BF16 PLE 表，把原本吃显存的大模型压进中端显卡里跑出不错的质量，手里只有 12GB 卡又想本地玩大模型的值得盯一下。 https://x.com/coldniko/status/2135542838968365538",
+      "weighted_length": 241,
+      "image": "2.png",
+      "hint": "12GB显存也能流畅跑DeepSeek V4.1 Flash"
+    },
+    {
+      "index": 3,
+      "label": "④ 免费资源 · Particle-1 Free",
+      "text": "OpenRouter 刚上架了一个零成本超长上下文免费模型 particle-1:free，单次支持高达 1049K tokens 上下文。直接接进 Cline、OpenCode 或黑粉盒子就能免费调用，适合长文档和代码库初筛，不过目前只有 Particle AI 单供应商承载，高峰期注意限流波动。 https://openrouter.ai/particle-ai/particle-1",
+      "weighted_length": 255,
+      "image": "3.png",
+      "hint": "OpenRouter新增零成本1049K免费模型"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · llama-swap v286",
+      "text": "本地多模型热切换神器 llama-swap 更新到 v286，终于加上了异步视频生成接口 /v1/videos。这次最关键的是补上了异步任务追踪机制，模型正在跑视频生成时不会被意外卸载切走，同时优化了模型切换时的停止等待逻辑，本地一套接口管文本和视频更稳了。 https://github.com/mostlygeek/llama-swap/releases/tag/v286",
+      "weighted_length": 254,
+      "image": "4.png",
+      "hint": "本地多模型热切换神器支持异步视频接口"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Mistral Max-Tier",
+      "text": "Mistral 刚推出全新 Max-Tier 订阅套餐，直接打包给到 1800 美元的 Vibe 用量，在 Hacker News 冲上 325 分。现在大模型厂商都在卷重度开发者的包月账单上限，如果你平时高频调用编程或代理工具，可以去官网对照下这套高额度档位的真实单价。 https://news.ycombinator.com/item?id=51014479",
+      "weighted_length": 248,
+      "image": "5.png",
+      "hint": "Mistral推出含1800美元Vibe额度的Max套餐"
+    }
+  ]
+}
