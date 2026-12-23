@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-23-201855-video",
-  "title": "黑粉科技 · 视频发布 · ChatGPT接管电脑1分钟狂点346下！从按键精灵",
-  "updated_at": "2026-12-23T20:19:00.199450+08:00",
+  "id": "2026-12-23-212303-video",
+  "title": "黑粉科技 · 视频发布 · 纯代码造3D大片！深测Claude Opus 5.6",
+  "updated_at": "2026-12-23T21:23:06.884082+08:00",
   "entries": [
     {
       "index": 0,
       "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "2001 年网吧按 F10 开按键精灵抢红药，到今年 OpenAI Skydive 一分钟狂点 346 下接管整块桌面，人类教 AI 看懂屏幕整整走了 30 年。从抓像素、透视盲人读屏控件树到视频流反射弧，五代底层原理与安全底线看 1 楼👇\nYouTube：https://youtu.be/nhGQVLdLlOo\nB站：https://www.bilibili.com/video/BV1BSUxzyErW",
-      "weighted_length": 260,
+      "text": "把 Claude Opus 5.6 官网 16 条原片和 8 组第三方实测全核了一遍：纯代码手搓 3D 物理大片、综合 65 分登顶。可上线 48 小时开发者却炸了锅——外部预训练双层加锁、传统零留存吃 400，半价 Sonnet 5.6 还截胡日常活。9 分钟拆解放 1 楼👇\n视频：https://www.bilibili.com/video/BV1EoUXzRED8",
+      "weighted_length": 251,
       "image": "0.png",
       "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
