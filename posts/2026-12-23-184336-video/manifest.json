@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-23-184336-video",
+  "title": "黑粉科技 · 视频发布 · 17.9GB反杀35B守擂霸主？Meta新开源Mus",
+  "updated_at": "2026-12-23T18:43:39.903330+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "把 Meta 刚开源的 Muse-Glimmer-1.5（17.91GB，Apache 2.0）拉上 M5 Pro 跟 Qwen4 35B 真机跑满 6 关：峰值内存仅 19.2GB（对 43GB），Blender 建模一次零报错，界面逆向省 2/3 思考词元；但也抓出裸跑跌到 7.39 tok/s 必挂…\nYouTube：https://youtu.be/Hi25L5dN9Gg\nB站：https://www.bilibili.com/video/BV1m8UZzmEbC",
+      "weighted_length": 271,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}

@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-23-1300",
-  "title": "黑粉科技 · 12-23 午报",
-  "updated_at": "2026-12-23T13:04:05.628537+08:00",
+  "id": "2026-12-23-184336-video",
+  "title": "黑粉科技 · 视频发布 · 17.9GB反杀35B守擂霸主？Meta新开源Mus",
+  "updated_at": "2026-12-23T18:43:39.903330+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Meta开源30B权重Muse Glimmer\n· 开发者用GSQ-RCO量化将DeepSeek-V4.1…\n· Linux：两台旧M1 Mac联机跑LLM快约2倍\n关键门槛都在图里了\nhttps://x.com/GoogleDeepMind/status/2133963958016999919",
-      "weighted_length": 216,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "把 Meta 刚开源的 Muse-Glimmer-1.5（17.91GB，Apache 2.0）拉上 M5 Pro 跟 Qwen4 35B 真机跑满 6 关：峰值内存仅 19.2GB（对 43GB），Blender 建模一次零报错，界面逆向省 2/3 思考词元；但也抓出裸跑跌到 7.39 tok/s 必挂…\nYouTube：https://youtu.be/Hi25L5dN9Gg\nB站：https://www.bilibili.com/video/BV1m8UZzmEbC",
+      "weighted_length": 271,
       "image": "0.png",
-      "hint": "12GB显卡硬跑763B，旧M1联机提速2倍（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 本地模型 · GSQ-RCO 12GB",
-      "text": "12GB显存也能硬塞DeepSeek超大模型了？开发者刚刚放出GSQ-RCO极限量化版DeepSeek-V4.1-Flash-1214，直接把标称763B参数的权重压进12GB消费级显卡运行，还贴出实测基准。普通玩家不用砸钱买多卡就能尝鲜，端侧压缩又进一步。 https://x.com/mhelcig/status/2135506337626792162",
-      "weighted_length": 231,
-      "image": "1.png",
-      "hint": "12GB显卡也能跑DeepSeek-V4.1-Flash极限量化版"
-    },
-    {
-      "index": 2,
-      "label": "③ 开源工具 · Thunderbolt 4",
-      "text": "苹果只给雷电5开放的Mac联机跑大模型，被极客用开源驱动直接破局了。开发者Zach给Linux手写了一套雷电4互联驱动，把两台旧款M1 MacBook Pro串起来跑LLM，速度比原生llama.cpp快了约2倍，代码全部开源，手里有老Mac的真可以折腾起来。 https://x.com/ZachColem/status/2135499724849594447",
-      "weighted_length": 240,
-      "image": "2.png",
-      "hint": "开源Linux雷电4驱动让两台旧M1联机跑LLM快2倍"
-    },
-    {
-      "index": 3,
-      "label": "④ 实用技巧 · DeepSeek V4.1",
-      "text": "同样调用DeepSeek V4.1 Flash 1214，选错API供应商能多花34倍冤枉钱。Artificial Analysis实测了全球20家服务商的28个节点，发现单任务耗时差出约10倍，费用更是差了约34倍。MIT开源权重虽然人人能部署，但落地体验天差地别，接API前务必先看一圈横评。 https://x.com/ArtificialAnlys/status/2135498344424452109",
-      "weighted_length": 258,
-      "image": "3.png",
-      "hint": "同款DeepSeek开源模型28个API节点价差高达34倍"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 重点消息 · Muse Glimmer 1.5",
-      "text": "Meta刚刚开源了30B新模型Muse Glimmer 1.5，直接冲着本地编程和Agent场景来的。官方表示它基于更高效的架构，不需要多卡服务器，在一台支持的Mac或单张消费级显卡上就能本地跑起来，4-bit量化版也已同步落地，近期本地编程模型又多了一个强力选项。 https://x.com/AIatMeta/status/2134035004175028414",
-      "weighted_length": 254,
-      "image": "4.png",
-      "hint": "Meta开源30B编程Agent新模型，单张消费卡可本地跑"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 免费资源 · Boundless Shipmas",
-      "text": "想免费体验去对齐和安全向开源模型的可以看看这个。Boundless推出了Shipmas限免活动，直接开放15天免费推理额度，涵盖开源模型、网络安全类模型以及去对齐版本。不需要先在本地折腾几10GB显存环境，想快速试水或做对比测试的正好趁窗口期白嫖一波。 https://boundless.network",
-      "weighted_length": 254,
-      "image": "5.png",
-      "hint": "Boundless开放15天免费推理，支持安全与去对齐模型"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
