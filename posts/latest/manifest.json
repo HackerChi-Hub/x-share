@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-23-0900",
-  "title": "黑粉科技 · 12-23 早报",
-  "updated_at": "2026-12-23T09:03:05.158311+08:00",
+  "id": "2026-12-23-1300",
+  "title": "黑粉科技 · 12-23 午报",
+  "updated_at": "2026-12-23T13:04:05.628537+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Meta 30B多模态模型Muse-Glimmer-1…\n· Intellect：1000张H100\n· llama.cpp发布b13638版本\n关键门槛都在图里了\nhttps://huggingface.co/seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
-      "weighted_length": 196,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Meta开源30B权重Muse Glimmer\n· 开发者用GSQ-RCO量化将DeepSeek-V4.1…\n· Linux：两台旧M1 Mac联机跑LLM快约2倍\n关键门槛都在图里了\nhttps://x.com/GoogleDeepMind/status/2133963958016999919",
+      "weighted_length": 216,
       "image": "0.png",
-      "hint": "30B压进12.5GB与GPT-6.2实机修漏洞（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "12GB显卡硬跑763B，旧M1联机提速2倍（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · GPT-6.2 Cyber",
-      "text": "OpenAI刚放出GPT-6.2 Cyber的实机测试，直接把AI安全拉进了固件级闭环：面对运行最新软件的热门设备，模型不仅挖出漏洞，还自己写补丁、刷进真机验证修复，顺手起草了厂商披露报告。以后硬件固件攻防怕是要论分钟算了。 https://x.com/OpenAI/status/2135114765362180551",
-      "weighted_length": 227,
+      "label": "② 本地模型 · GSQ-RCO 12GB",
+      "text": "12GB显存也能硬塞DeepSeek超大模型了？开发者刚刚放出GSQ-RCO极限量化版DeepSeek-V4.1-Flash-1214，直接把标称763B参数的权重压进12GB消费级显卡运行，还贴出实测基准。普通玩家不用砸钱买多卡就能尝鲜，端侧压缩又进一步。 https://x.com/mhelcig/status/2135506337626792162",
+      "weighted_length": 231,
       "image": "1.png",
-      "hint": "GPT-6.2 Cyber真机自主挖洞并刷入固件补丁"
+      "hint": "12GB显卡也能跑DeepSeek-V4.1-Flash极限量化版"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · Muse-Glimmer-1.5",
-      "text": "Meta刚开源的30B多模态代码模型Muse-Glimmer-1.5，社区一天内就把GGUF压到了12.52GB（加1.91GB视觉组件），24GB独显或32GB内存Mac就能本地跑起来，想在Mac上吃满带宽还有16.18GB的MLX 4-bit版可选。 https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "weighted_length": 208,
+      "label": "③ 开源工具 · Thunderbolt 4",
+      "text": "苹果只给雷电5开放的Mac联机跑大模型，被极客用开源驱动直接破局了。开发者Zach给Linux手写了一套雷电4互联驱动，把两台旧款M1 MacBook Pro串起来跑LLM，速度比原生llama.cpp快了约2倍，代码全部开源，手里有老Mac的真可以折腾起来。 https://x.com/ZachColem/status/2135499724849594447",
+      "weighted_length": 240,
       "image": "2.png",
-      "hint": "Meta 30B多模态模型压进12.52GB，单卡可跑"
+      "hint": "开源Linux雷电4驱动让两台旧M1联机跑LLM快2倍"
     },
     {
       "index": 3,
-      "label": "④ 开源极客 · Rust裸机跑Qwen3.5",
-      "text": "太硬核了！海外极客在老旧的POCO F3手机上彻底干掉Android和Linux，直接写了个纯Rust内核裸机开机启动Qwen3.5，实测输出速度飙到26 tokens/s。这才是抽屉里吃灰旧手机该有的终极归宿，零系统拖累纯享本地离线推理。 https://x.com/neerxjbhatt/status/2135427679268884556",
-      "weighted_length": 223,
+      "label": "④ 实用技巧 · DeepSeek V4.1",
+      "text": "同样调用DeepSeek V4.1 Flash 1214，选错API供应商能多花34倍冤枉钱。Artificial Analysis实测了全球20家服务商的28个节点，发现单任务耗时差出约10倍，费用更是差了约34倍。MIT开源权重虽然人人能部署，但落地体验天差地别，接API前务必先看一圈横评。 https://x.com/ArtificialAnlys/status/2135498344424452109",
+      "weighted_length": 258,
       "image": "3.png",
-      "hint": "抛弃安卓！旧手机纯Rust内核裸机飙26 tok/s"
+      "hint": "同款DeepSeek开源模型28个API节点价差高达34倍"
     },
     {
       "index": 4,
-      "label": "⑤ 新潮 Skill · NVIDIA 3D Skill",
-      "text": "NVIDIA又悄悄给编程Agent喂了波猛料：刚开源一个新Skill，装上之后直接能让你的AI编程助手写代码生成3D视频，实测博主称效果比GPT Astra还好。不用再花钱抽卡文生视频，技术演示和科普动画这下彻底能靠代码精准控场了。 https://x.com/Ldataengineer/status/2135405322789425411",
-      "weighted_length": 227,
+      "label": "⑤ 重点消息 · Muse Glimmer 1.5",
+      "text": "Meta刚刚开源了30B新模型Muse Glimmer 1.5，直接冲着本地编程和Agent场景来的。官方表示它基于更高效的架构，不需要多卡服务器，在一台支持的Mac或单张消费级显卡上就能本地跑起来，4-bit量化版也已同步落地，近期本地编程模型又多了一个强力选项。 https://x.com/AIatMeta/status/2134035004175028414",
+      "weighted_length": 254,
       "image": "4.png",
-      "hint": "NVIDIA开源新Skill，教AI编程Agent做3D视频"
+      "hint": "Meta开源30B编程Agent新模型，单张消费卡可本地跑"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · Claude Code复盘",
-      "text": "这个AI编程提效思路绝了：1位开发者一年手改AI生成的UI超过7000次，干脆让Opus 5.6批量复盘了4000多次Claude Code会话，把AI反复犯的毛病（比如爱写多余交互文案）全揪了出来。与其瞎改提示词，不如让模型审计你的历史返工日志。 https://x.com/gwevans6/status/2135441238375489556",
-      "weighted_length": 236,
+      "label": "⑥ 免费资源 · Boundless Shipmas",
+      "text": "想免费体验去对齐和安全向开源模型的可以看看这个。Boundless推出了Shipmas限免活动，直接开放15天免费推理额度，涵盖开源模型、网络安全类模型以及去对齐版本。不需要先在本地折腾几10GB显存环境，想快速试水或做对比测试的正好趁窗口期白嫖一波。 https://boundless.network",
+      "weighted_length": 254,
       "image": "5.png",
-      "hint": "改了7000次AI前端后，用模型反查4000次日志避坑"
+      "hint": "Boundless开放15天免费推理，支持安全与去对齐模型"
     }
   ]
 }
