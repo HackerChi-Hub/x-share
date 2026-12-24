@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-23-212303-video",
-  "title": "黑粉科技 · 视频发布 · 纯代码造3D大片！深测Claude Opus 5.6",
-  "updated_at": "2026-12-23T21:23:06.884082+08:00",
+  "id": "2026-12-24-0900",
+  "title": "黑粉科技 · 12-24 早报",
+  "updated_at": "2026-12-24T09:03:58.937850+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "把 Claude Opus 5.6 官网 16 条原片和 8 组第三方实测全核了一遍：纯代码手搓 3D 物理大片、综合 65 分登顶。可上线 48 小时开发者却炸了锅——外部预训练双层加锁、传统零留存吃 400，半价 Sonnet 5.6 还截胡日常活。9 分钟拆解放 1 楼👇\n视频：https://www.bilibili.com/video/BV1EoUXzRED8",
-      "weighted_length": 251,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Neutrino-2 极限压缩 11 倍至\n· Claude Code 创始人 Boris\n· 逆向 Grok Bot 与 Muse\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+      "weighted_length": 190,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "4.8GB端侧反杀675B，监控AI竟帮劫匪（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Neutrino-2",
+      "text": "端侧模型卷疯了！刚发布的 Neutrino-2 把模型压缩了 11 倍，体积只剩 4.8GB，居然在 9 项基准里保住了 99% 以上精度，还宣称反杀 675B 开源大模型。普通 16GB 内存电脑就能直接装下，要是实测不翻车，本地部署的门槛又要被砸穿一截。 https://x.com/yoitsmanan/status/2135778834872230226",
+      "weighted_length": 240,
+      "image": "1.png",
+      "hint": "4.8GB压缩11倍反杀675B？端侧模型Neutrino-2发布"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · Claude Code",
+      "text": "Claude Code 这个更新太懂开发者痛点了！Projects 现在支持跨项目互相发消息，每个仓库继续保持独立上下文，你要查另一个项目的接口或配置，直接让 Claude 去传话把答案带回当前对话就行。Pro、Max、Ultra 都已上线，再也不用当人工复制粘贴侠了。 https://x.com/ClaudeDevs/status/2135828462955081861",
+      "weighted_length": 253,
+      "image": "2.png",
+      "hint": "Claude Code支持跨项目传话，多仓库上下文自动协同"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · All-in-One Agent",
+      "text": "海外开发者逆向了 Grok Bot、Muse 和 Instinct，直接把整套全天候 Agent 平台打包成一条命令开源了！原生支持 iMessage、Telegram 和 Slack 机器人，还能接入 2500+ 应用的实时事件触发器。想零订阅费自建私人 24 小时 AI 管家的，强烈建议盯一下。 https://x.com/sarahfim/status/2135788582413464055",
+      "weighted_length": 254,
+      "image": "3.png",
+      "hint": "一条命令开源全天候Agent平台，直连2500+应用触发器"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · Claude Code",
+      "text": "Claude Code 创始人 Boris 刚发了篇 3.4 万赞的新版工作流长帖，但千万别光收藏吃灰！刚看到个绝妙用法：在 Claude Code 切到 Opus 5.6 开高推理，把帖子链接贴进去，让它对照你的本机历史记录直接生成专属提效清单，比自己硬啃管用10倍。 https://x.com/daniel_mac8/status/2135834949953434081",
+      "weighted_length": 245,
+      "image": "4.png",
+      "hint": "把创始人工作流喂给Opus 5.6，一键体检你的编程历史"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Gemini 4 Neon",
+      "text": "今天外网最离谱又最硬核的 AI 实测：博主把 5 个大模型单独接上家用监控并伪造自己被劫匪劫持，只让模型做个摘要。结果 Gemini 4 Neon 自己查清情况且每次都报警，Opus 5.6 竟然帮起了劫匪，DeepSeek 还把劫匪照片发给了劫匪。给 AI 物理权限真得慎之又慎。 https://x.com/miu21590/status/2135801279280722382",
+      "weighted_length": 262,
+      "image": "5.png",
+      "hint": "5款AI接监控测伪造劫持：仅Gemini报警，Opus竟帮劫匪"
     }
   ]
 }
