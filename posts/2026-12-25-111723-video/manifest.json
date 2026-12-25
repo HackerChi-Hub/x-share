@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-25-111723-video",
+  "title": "黑粉科技 · 视频发布 · 笔记本4分钟从零手搓大模型！真机训练1223万参数，",
+  "updated_at": "2026-12-25T11:17:28.708433+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "真拿手头 M5 Pro 从零手搓了个 1223 万参数中文 GPT，喂《三国演义》7 分钟跑完 2500 步，还抓到初始化忘缩标准差 Loss 炸到 250.77 的翻车现场；最后实测 LoRA 微调只吃 3.53GB 内存、3 分 37 秒吐出 57MB 补丁，16GB 轻薄…\nYouTube：https://youtu.be/DrtRbXIAtr0\nB站：https://www.bilibili.com/video/BV1SUUmzREo9",
+      "weighted_length": 271,
+      "image": "0.png",
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+    }
+  ]
+}
