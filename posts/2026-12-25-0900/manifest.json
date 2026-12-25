@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-25-0900",
+  "title": "黑粉科技 · 12-25 早报",
+  "updated_at": "2026-12-25T09:03:52.711403+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 腾讯混元开源Hy4.1-flash-INT4多模态Mo…\n· Hy4.1-flash：单提示词前端与办公能力大升级\n· v0.40.26：MLX跑Claude\n关键门槛都在图里了\nhttps://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+      "weighted_length": 218,
+      "image": "0.png",
+      "hint": "30B压进14.25GB，混元4.1开源量化（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 开源工具 · Ollama v0.40.26",
+      "text": "用Mac本地跑Claude Code的兄弟赶紧升Ollama v0.40.26！MLX运行器终于支持在编辑回复后保留Prompt缓存，不用每次改句话就傻等全量重算了。还顺手修稳了Muse Glimmer工具调用和长文本流式速度，免费直接更新。 https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "weighted_length": 216,
+      "image": "1.png",
+      "hint": "Ollama更新解决MLX跑Claude Code丢缓存痛点"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Muse-Glimmer-30B",
+      "text": "30B多模态去对齐模型居然压进了14.25GB！HauhauCS刚放出的Muse-Glimmer-1.5-30B激进版，IQ4_XS主权重14.25GB加上3.58GB视觉模块，总共不到18GB，1张24GB独显或32GB Mac就能本地离线跑通看图对话。 https://huggingface.co/HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive",
+      "weighted_length": 206,
+      "image": "2.png",
+      "hint": "30B多模态去对齐模型压进14.25GB单卡可跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Hy4.1-flash-INT4",
+      "text": "腾讯混元Hy4.1-flash不仅同步上了OpenRouter，还直接在HF开源了INT4量化权重！这次是多模态MoE架构，重点拉高了PPT表格编辑能力和单提示词手搓前端SVG动画的水准，官方给INT4省了不少显存门槛。 https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "weighted_length": 204,
+      "image": "3.png",
+      "hint": "腾讯混元Hy4.1-flash开源INT4多模态MoE权重"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 重点消息 · WebsiteBench",
+      "text": "以后别再拿写贪吃蛇测编程Agent了！TIGER-AI-Lab开源了WebsiteBench：内置70个专家级全栈网站，不给源码，只给AI 16小时用浏览器自己点着逛，看它能不能从零复刻出外观功能一致的离线版，这才是真照妖镜。 https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "weighted_length": 214,
+      "image": "4.png",
+      "hint": "WebsiteBench开源：考AI逛浏览器复刻70个全栈网站"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Pangram AI检测",
+      "text": "AI检测器又闹大笑话了！Pangram把多位尼日利亚获奖作家的纯人类作品全判成100% AI生成，辩护理由居然是「他们天生写得就像大模型」。用概率模型抓AI代写本身就满是语料偏见，平时写论文写稿真别太迷信这些检测分。 https://x.com/Gravantus/status/2136160575831101622",
+      "weighted_length": 222,
+      "image": "5.png",
+      "hint": "AI检测器Pangram翻车：多位获奖作家被判100% AI写"
+    }
+  ]
+}
