@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-26-111917-video",
-  "title": "黑粉科技 · 视频发布 · RTX 5090涨破5万当冤大头？0元提速到双路服务",
-  "updated_at": "2026-12-26T11:19:21.175554+08:00",
+  "id": "2026-12-26-1300",
+  "title": "黑粉科技 · 12-26 午报",
+  "updated_at": "2026-12-26T13:03:51.632876+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "2026 年底 5090 挂破 5.2 万、128G 内存涨到 2.4 万，跑本地 AI 真别当冤大头。我把全渠道实查拉通：从 0 元压 KV 提速、5199 元 24G 卡，到 1.5 万淘 M1 Ultra 128G 和 2.3 万双路 EPYC 扛 671B，四档怎么选放 1 楼👇\nYouTube：https://youtu.be/hqwNjexQ34c\nB站：https://www.bilibili.com/video/BV1pPUUzyE7B",
-      "weighted_length": 264,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· NemoChonk-Nano-95B-A7B推出GGU…\n· xAI弃用JAX改裸金属C++训3.6T模型\n· 开源项目kvbits将KV缓存压进2KB\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/LFM3-1.7B-GGUF",
+      "weighted_length": 209,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "KV缓存压缩72倍，26GB本地跑95B模型（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 开源工具 · kvbits",
+      "text": "24GB显卡跑长上下文动不动爆显存，现在有硬核新解法了。hashgrid-labs开源kvbits，用跨层共享KV缓存压缩64到72倍，单Token直接压进2KB。原本Qwen3-4B跑4路32k并发就见底，本地长文本显存压力这下大减。 https://github.com/hashgrid-labs/kvbits",
+      "weighted_length": 211,
+      "image": "1.png",
+      "hint": "KV缓存压缩72倍：单Token压进2KB破24GB显存墙"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · NemoChonk-95B",
+      "text": "95B参数的大模型居然压缩到26.27GB了。Xylolabs刚放出NemoChonk-Nano-95B-A7B的GGUF量化版，基于Mistral的MoE架构，每次推理只激活7B参数。手头有64GB统一内存Mac或双24G显卡的玩家，现在可以直接拉回本地跑，下载量已破4.5万。 https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "weighted_length": 235,
+      "image": "2.png",
+      "hint": "95B大模型压进26.27GB，64GB Mac可本地运行"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · Claude Code",
+      "text": "AI把黑客门槛拉低到什么程度了？金融时报刚披露，一名26岁攻击者借助Claude Code和AI渗透工具Artex，在10月接连攻破多达9家韩国银行，窃取68,000人的信用卡与隐私数据。自动化代码代理一旦被滥用，传统金融防线正面临前所未有的实战冲击。 https://x.com/coinbureau/status/2136604150171619722",
+      "weighted_length": 245,
+      "image": "3.png",
+      "hint": "AI渗透击穿9家韩国银行，6.8万人金融数据遭窃"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 免费资源 · Claude Code",
+      "text": "圣诞节居然真有大羊毛可薅。海外开发者Derek Nee刚放出5,000份免费云端Claude Code通行证，内置Opus 5.6和Fable 5.2模型，不用绑信用卡也不用本地折腾安装。最近写代码刚好撞上额度上限的朋友，可以先去领个云端体验位救急。 https://x.com/DerekNee/status/2136493159047897466",
+      "weighted_length": 232,
+      "image": "4.png",
+      "hint": "5,000份云端Claude Code免费领，免绑卡用Opus 5.6"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 新潮 Skill · Browser Use",
+      "text": "还在手动往X长文里1张张贴图和代码框？宝玉刚分享了他的自动化工作流：用Codex搭GPT 6.3 Astra调用内置Browser Use，直接写了个publish-x-article的Skill。把文档里的配图、代码和表格一键发成X Article，浏览器代理的实用度真上台阶了。 https://x.com/dotey/status/2136658233972457855",
+      "weighted_length": 244,
+      "image": "5.png",
+      "hint": "宝玉公开Browser Use发长文Skill，一键自动排版发X"
     }
   ]
 }
