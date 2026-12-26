@@ -1,55 +1,15 @@
 {
-  "id": "2026-12-26-2001",
-  "title": "黑粉科技 · 12-26 晚报",
-  "updated_at": "2026-12-26T20:04:09.190397+08:00",
+  "id": "2026-12-26-201925-video",
+  "title": "黑粉科技 · 视频发布 · 超越OpenAI Skydive？本地千问4免费操控",
+  "updated_at": "2026-12-26T20:19:31.315490+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DeepSeek-V4.1-Flash-1214\n· M3 Max 跑 Qwen 35B A3B 飙至\n· b13721：Intel 新代核显解锁 XMX\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
-      "weighted_length": 199,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "能超越 OpenAI Skydive 吗？我给自制软件方寸智匣做了全本地桌面操控，用本地千问 4 真机实测：49ms 直通开应用、自己下棋、写 Python 改表、画图加控 Blender 建 3D。语音截断、重任务耗时和 Windows 延迟这 3 个短板也全摊…\nYouTube：https://youtu.be/hr3aqSBjTN4\nB站：https://www.bilibili.com/video/BV1ggSGzZEQB",
+      "weighted_length": 272,
       "image": "0.png",
-      "hint": "2.83GB本地权重与506GB免费3D库（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 本地模型 · DeepSeek-V4.1",
-      "text": "DeepSeek-V4.1-Flash 端侧量化版刚刚上架，体积直接压到 2.83GB。Xylolabs 发布的 Strata GGUF 权重门槛极低，8GB 独显或 16GB 内存 Mac 都能直接本地跑起来，想在轻薄本体验新模型的值得一试。 https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Strata",
-      "weighted_length": 204,
-      "image": "1.png",
-      "hint": "DeepSeek-V4.1 端侧版仅 2.83GB，8GB 显存直接本地跑"
-    },
-    {
-      "index": 2,
-      "label": "③ 重点消息 · Qwen 35B 330tps",
-      "text": "同样是 M3 Max 跑 Qwen 35B A3B，有开发者晒出实测视频把速度干到了 330 tps，而右边 llama.cpp 只有 50 tps，整整快了 6.6 倍而且逐 token 输出一致。端侧推理优化的潜力还远没见顶，坐等明天技术复盘。 https://x.com/mizorewww/status/2136769231870107853",
-      "weighted_length": 213,
-      "image": "2.png",
-      "hint": "M3 Max 跑 Qwen 35B 飙至 330tps，比 llama.cpp 快 6.6 倍"
-    },
-    {
-      "index": 3,
-      "label": "④ 免费资源 · SimReady 506GB",
-      "text": "做 3D 游戏或仿真的朋友别再烧 Token 让 AI 手搓模型了，英伟达直接免费放出了 506GB 的 SimReady 素材库。一共 3285 个允许商用的 3D 资产，涵盖汽车、医疗和工业设备，连物理属性与语义标签都配齐了。 https://x.com/Jackmudr/status/2136735296133734554",
-      "weighted_length": 212,
-      "image": "3.png",
-      "hint": "英伟达免费送 506GB 商用 3D 素材库，含 3285 个精模"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 开源工具 · OP Nova · 星启",
-      "text": "用 Rust 写的开源 AI Native 游戏引擎 OP Nova 刚放出演示，同台 M2 Pro 在 1080p Metal 下实测平均帧率比 Godot 高出 32.8%。它和 OP Studio 共用自研 Jian UI 框架，原生面向 AI 工作流，独立开发者可以关注。 https://x.com/FiniYang/status/2136751049180598738",
-      "weighted_length": 220,
-      "image": "4.png",
-      "hint": "Rust 开源 AI 游戏引擎 OP Nova 实测帧率领先 Godot 32.8%"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 实用技巧 · Agent 排版调优",
-      "text": "调文档排版总觉得别扭又说不清哪里不对，宝玉分享的这招很实用：别靠自己反复提要求，直接把高质量设计规范文章喂给 Agent 读，再让它对照规范去改样式，尤其针对中英文混排场景，改出来的质感明显稳得多。 https://x.com/dotey/status/2136650169361772612",
-      "weighted_length": 215,
-      "image": "5.png",
-      "hint": "别再靠嘴改文档样式，把设计规范直接喂给 Agent 读"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
