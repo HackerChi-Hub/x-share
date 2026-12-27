@@ -1,15 +1,55 @@
 {
-  "id": "2026-12-26-201925-video",
-  "title": "黑粉科技 · 视频发布 · 超越OpenAI Skydive？本地千问4免费操控",
-  "updated_at": "2026-12-26T20:19:31.315490+08:00",
+  "id": "2026-12-27-0900",
+  "title": "黑粉科技 · 12-27 早报",
+  "updated_at": "2026-12-27T09:03:38.655329+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "能超越 OpenAI Skydive 吗？我给自制软件方寸智匣做了全本地桌面操控，用本地千问 4 真机实测：49ms 直通开应用、自己下棋、写 Python 改表、画图加控 Blender 建 3D。语音截断、重任务耗时和 Windows 延迟这 3 个短板也全摊…\nYouTube：https://youtu.be/hr3aqSBjTN4\nB站：https://www.bilibili.com/video/BV1ggSGzZEQB",
-      "weighted_length": 272,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Xylolabs发布MiniCPM5-1B\n· OpenAI确认未来几天每日重置Codex速率限额\n· llama.cpp发布b13725\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1-GGUF",
+      "weighted_length": 199,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "0.64GB端侧小模型与Codex每日重置（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · MiniCPM5-1B",
+      "text": "本地小模型体积又卷出新低，Xylolabs刚放出的MiniCPM5-1B GGUF量化版，Q4_K_M精确体积只有0.64GB。8GB入门独显或16GB内存Mac都能直接跑起来，上线已经冲到25,821次下载，想在轻薄本常驻离线助手的可以去拉取了。 https://huggingface.co/Xylolabs/MiniCPM5-1B-GGUF",
+      "weighted_length": 220,
+      "image": "1.png",
+      "hint": "仅0.64GB！MiniCPM5-1B端侧量化版上线，普通轻薄本轻松跑"
+    },
+    {
+      "index": 2,
+      "label": "③ 免费资源 · OpenAI Codex",
+      "text": "用Codex写代码的这几天爽了，OpenAI刚确认继圣诞节重置之后，未来几天每天都会自动重置速率限额。平时怕额度见底不敢跑的大型重构、多端迁移或者通宵持续模式任务，正好趁这波每日免费回血集中干完，省得再额外买高价包。 https://x.com/testingcatalog/status/2136737736908587030",
+      "weighted_length": 229,
+      "image": "2.png",
+      "hint": "白嫖加餐！OpenAI确认未来几天每日重置Codex速率限额"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · llama.cpp",
+      "text": "在Mac或消费级显卡上跑MoE大模型的建议马上升级llama.cpp b13725。这个版本刚合入PR ，修掉了--moe-cache-fit在适配缓存时过早放弃的坑，避免明明内存够用却加载失败。Release里直接给了Apple Silicon arm64预编译包，解压即用。 https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "weighted_length": 236,
+      "image": "3.png",
+      "hint": "llama.cpp b13725发布：修复MoE缓存适配过早放弃分配缺陷"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 新潮 Skill · Cinetic 3.1",
+      "text": "现在的Agent Skill已经卷到直接做视频了。Leon Lin刚发布的Cinetic 3.1把整套视频制作工作流做成了开源Skill，原帖那条成品演示视频就是用它自己跑出来的。同时兼容Codex和Claude Code，独立开发者想低成本做产品宣传片的可以收进工具箱。 https://x.com/LexnLin/status/2136901233567027589",
+      "weighted_length": 245,
+      "image": "4.png",
+      "hint": "开源视频Skill Cinetic 3.1上线，接入Codex与Claude Code即用"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Gemini + DeepSeek",
+      "text": "别再迷信干什么都得上最贵闭源旗舰了。开发者dax刚晒出团队上线冲刺周的真实Token消耗图，实测下来用Gemini搭配DeepSeek几乎就能把所有生产任务全吃下来。这波一线账单数据很实在，小团队和个人开发者照着配能省下大笔API费用。 https://x.com/thdxr/status/2136859417899352356",
+      "weighted_length": 235,
+      "image": "5.png",
+      "hint": "实测生产账单曝光：用Gemini加DeepSeek已能覆盖团队几乎全部任务"
     }
   ]
 }
