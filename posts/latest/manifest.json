@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-28-0900",
-  "title": "黑粉科技 · 12-28 早报",
-  "updated_at": "2026-12-28T09:03:10.633360+08:00",
+  "id": "2026-12-28-1300",
+  "title": "黑粉科技 · 12-28 午报",
+  "updated_at": "2026-12-28T13:03:56.327527+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· M2.1：1.10GB 自主控思考量\n· Google AI Studio 即将开放\n· llama.cpp 发布 b13735 优化\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
-      "weighted_length": 194,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· MLX 社区上线 Muse-Glimmer-1.5-3…\n· 开发者逆向 Claude 桌面端，曝光登录后服务端下发…\n· Google AI Studio 曝光即将支持外部编程…\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+      "weighted_length": 238,
       "image": "0.png",
-      "hint": "1.1GB模型飙98词，3090专属引擎来了（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "6GB十合一多模态与2.7KB二维码语音（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 免费资源 · Google AI Studio",
-      "text": "好消息来了，Google AI Studio 即将开放从外部编程 Agent 直接部署应用，而且完全免费。以后不管是 Antigravity、Codex、Claude Code 还是 Open Code 写完的项目，都能省去折腾服务器和账单的麻烦直接上线，目前已经进入早期内测阶段。 https://x.com/OfficialLoganK/status/2137237622418530322",
-      "weighted_length": 242,
+      "label": "② 重点消息 · Claude 桌面端逆向",
+      "text": "Claude 桌面端被中国开发者逆向扒皮了。因为连封两个账号，他直接拆开客户端，挖出一个平时加密隐藏的模块：只要一登录，服务端就会下发临时密钥解密本地代码并扫描本机环境。用闭源客户端跑本地项目，隐私边界真得留个心眼。 https://x.com/_FORAB/status/2137375250337890705",
+      "weighted_length": 233,
       "image": "1.png",
-      "hint": "Google AI Studio 即将支持主流编程 Agent 完全免费直接部署"
+      "hint": "Claude 桌面端遭逆向：登录后竟下发密钥扫描本机"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · Minico M2.1",
-      "text": "端侧小模型又卷出新高度：刚刚开源的 Minico M2.1 只有 1.7B 参数，Q4_K_M 体积压到 1.10GB，在无风扇 M5 MacBook Air 上实测能飙到 98 tokens/s。最实用的是它能自己计数思考量及时收尾，不浪费 token，甚至连浏览器里都能直接跑。 https://x.com/morriszdweck/status/2137220353466503575",
-      "weighted_length": 239,
+      "label": "③ 本地模型 · Muse-Glimmer-30B",
+      "text": "32GB 内存 Mac 用户有新玩具了！MLX 社区刚放出了 Muse-Glimmer-1.5-30B-OptiQ-4bit，把 30B 多模态推理模型压到 18.17GB，支持图文输入与深度推理，24GB 独显也能直接本地跑，想测端侧多模态的可以拉下来试试。 https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-OptiQ-4bit",
+      "weighted_length": 220,
       "image": "2.png",
-      "hint": "1.10GB 开源模型 Minico M2.1 发布，M5 笔记本跑出 98 tokens/s"
+      "hint": "30B 多模态推理模型压到 18.17GB，Mac 原生 MLX 开跑"
     },
     {
       "index": 3,
-      "label": "④ 开源工具 · Tundra Engine",
-      "text": "手头还在用 RTX 3090、3080、3060 或 A6000 跑本地大模型的朋友有福了。开发者刚刚开源了专为 Ampere 架构打造的推理引擎 Tundra，把过去分散在各个模型分支里的 sm_86 CUDA 底层优化全整合到了一起，以后老卡党再也不用为不同模型来回切魔改仓库。 https://x.com/superalesha/status/2137235127629676811",
-      "weighted_length": 254,
+      "label": "④ 免费资源 · Google AI Studio",
+      "text": "谷歌准备给白嫖党再开一条高速路了。TestingCatalog 刚挖出新线索，Google AI Studio 即将支持直接接收 Antigravity、Codex、Claude Code 等外部编程 Agent 的免费应用部署，写完代码一键上线省去折腾服务器。 https://x.com/testingcatalog/status/2137240276922155176",
+      "weighted_length": 218,
       "image": "3.png",
-      "hint": "专为 RTX 3090 等 Ampere 老卡打造的 Tundra 推理引擎开源"
+      "hint": "Google AI Studio 将支持外部编程 Agent 一键免费部署"
     },
     {
       "index": 4,
-      "label": "⑤ 重点消息 · Umber Finch",
-      "text": "难怪最近这么多人莫名其妙吃 Claude 封号还没任何解释。有人把 Claude Desktop 客户端直接逆向拆了，发现里面藏着一个叫 Umber Finch 的加密模块。它平时锁在本地，一运行就由 Anthropic 服务器下发密钥动态解锁做风控，重度依赖云端订阅还是得留好本地后路。 https://x.com/bobopig57/status/2137252920085344457",
-      "weighted_length": 264,
+      "label": "⑤ 开源工具 · sanoTTS",
+      "text": "见过能印在 A4 纸上揣兜里带走的 AI 模型吗？开源项目 sanoTTS 把一个 8,979 参数的极简语音模型极限压到了 2,795 字节，也就是约 2.73KB，刚好塞进1张标准 Version 40-L 二维码里，扫完就能离线发声，硬核极客的压缩浪漫拉满了。 https://x.com/karminski3/status/2137365030371033529",
+      "weighted_length": 237,
       "image": "4.png",
-      "hint": "Claude 桌面端被逆向拆出隐藏模块 Umber Finch，揭开突发封号内幕"
+      "hint": "开源语音模型 sanoTTS 仅 2.73KB，直接塞进单张二维码"
     },
     {
       "index": 5,
-      "label": "⑥ 新潮 Skill · Muse 姿势服饰 MCP",
-      "text": "现在 AI 生图连提示词都快不用自己憋了：有人把 14,022 张人物姿势和服饰参考图免费放了出来，还直接封装成了 MCP。接到 Muse 上之后，想换姿势或换衣服直接说一句，模型自己挑好参考图就出真人写真或二次元成图，这种素材库加 MCP 的组合确实省事。 https://x.com/HadiATG666/status/2137227533636825244",
-      "weighted_length": 255,
+      "label": "⑥ 本地模型 · Uni-Merge-9B",
+      "text": "8GB 显存和 16GB 内存电脑又有高性价比本地多模态了。蚂蚁百灵开源了 Uni-Merge-Qwen3.5-9B-General-10in1，把 10 项能力融合进单个 9B 模型，Q4_K_M 权重 6.14GB 加 0.86GB 视觉模块，直接提供 GGUF 开箱即跑。 https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1",
+      "weighted_length": 220,
       "image": "5.png",
-      "hint": "14,022 张人物姿势与服饰图库封装为免费 MCP，直连 Muse 免憋提示词"
+      "hint": "蚂蚁百灵开源 6.14GB 十合一多模态模型，8GB 独显畅跑"
     }
   ]
 }

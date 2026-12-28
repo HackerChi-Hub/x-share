@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-28-1300",
+  "title": "黑粉科技 · 12-28 午报",
+  "updated_at": "2026-12-28T13:03:56.327527+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· MLX 社区上线 Muse-Glimmer-1.5-3…\n· 开发者逆向 Claude 桌面端，曝光登录后服务端下发…\n· Google AI Studio 曝光即将支持外部编程…\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+      "weighted_length": 238,
+      "image": "0.png",
+      "hint": "6GB十合一多模态与2.7KB二维码语音（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Claude 桌面端逆向",
+      "text": "Claude 桌面端被中国开发者逆向扒皮了。因为连封两个账号，他直接拆开客户端，挖出一个平时加密隐藏的模块：只要一登录，服务端就会下发临时密钥解密本地代码并扫描本机环境。用闭源客户端跑本地项目，隐私边界真得留个心眼。 https://x.com/_FORAB/status/2137375250337890705",
+      "weighted_length": 233,
+      "image": "1.png",
+      "hint": "Claude 桌面端遭逆向：登录后竟下发密钥扫描本机"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Muse-Glimmer-30B",
+      "text": "32GB 内存 Mac 用户有新玩具了！MLX 社区刚放出了 Muse-Glimmer-1.5-30B-OptiQ-4bit，把 30B 多模态推理模型压到 18.17GB，支持图文输入与深度推理，24GB 独显也能直接本地跑，想测端侧多模态的可以拉下来试试。 https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-OptiQ-4bit",
+      "weighted_length": 220,
+      "image": "2.png",
+      "hint": "30B 多模态推理模型压到 18.17GB，Mac 原生 MLX 开跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 免费资源 · Google AI Studio",
+      "text": "谷歌准备给白嫖党再开一条高速路了。TestingCatalog 刚挖出新线索，Google AI Studio 即将支持直接接收 Antigravity、Codex、Claude Code 等外部编程 Agent 的免费应用部署，写完代码一键上线省去折腾服务器。 https://x.com/testingcatalog/status/2137240276922155176",
+      "weighted_length": 218,
+      "image": "3.png",
+      "hint": "Google AI Studio 将支持外部编程 Agent 一键免费部署"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · sanoTTS",
+      "text": "见过能印在 A4 纸上揣兜里带走的 AI 模型吗？开源项目 sanoTTS 把一个 8,979 参数的极简语音模型极限压到了 2,795 字节，也就是约 2.73KB，刚好塞进1张标准 Version 40-L 二维码里，扫完就能离线发声，硬核极客的压缩浪漫拉满了。 https://x.com/karminski3/status/2137365030371033529",
+      "weighted_length": 237,
+      "image": "4.png",
+      "hint": "开源语音模型 sanoTTS 仅 2.73KB，直接塞进单张二维码"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 本地模型 · Uni-Merge-9B",
+      "text": "8GB 显存和 16GB 内存电脑又有高性价比本地多模态了。蚂蚁百灵开源了 Uni-Merge-Qwen3.5-9B-General-10in1，把 10 项能力融合进单个 9B 模型，Q4_K_M 权重 6.14GB 加 0.86GB 视觉模块，直接提供 GGUF 开箱即跑。 https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1",
+      "weighted_length": 220,
+      "image": "5.png",
+      "hint": "蚂蚁百灵开源 6.14GB 十合一多模态模型，8GB 独显畅跑"
+    }
+  ]
+}
