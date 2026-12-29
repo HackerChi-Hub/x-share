@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-29-0900",
+  "title": "黑粉科技 · 12-29 早报",
+  "updated_at": "2026-12-29T09:03:49.958800+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 月之暗面正式上线 Kimi K3.2 Flash\n· Unsloth 发布 Dynamic v3.5\n· 微软开源 1.49 万星 Agent 框架\n关键门槛都在图里了\nhttps://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "weighted_length": 204,
+      "image": "0.png",
+      "hint": "16GB跑35B量化与3.26GB端侧新模型（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Qwen4-35B UD3.5",
+      "text": "16GB 内存就能跑 35B 强编码模型了。Unsloth 刚发布 Dynamic v3.5 量化方案并放出 Qwen4-35B GGUF，直接登顶 Terminal Bench 4.1 和 DeepSWE，而且思考长度最接近满血版，再也不用忍受低比特量化满屏废话，本地跑 Agent 的门槛又降了一截。 https://x.com/UnslothAI/status/2137572385423606208",
+      "weighted_length": 246,
+      "image": "1.png",
+      "hint": "16GB内存就能跑！Unsloth发布Qwen4-35B动态3.5量化"
+    },
+    {
+      "index": 2,
+      "label": "③ 重点消息 · Kimi K3.2 Flash",
+      "text": "Kimi K3.2 Flash 正式上线开放 API，价格直接卷出新高度：1M 超长上下文加原生图视频输入，每100万 Token 输入仅 0.30 美元，命中缓存更是低到 0.006 美元，输出 1.20 美元。拿来做长代码库检索或高频多模态 Agent，日常账单能省下一大截。 https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "weighted_length": 246,
+      "image": "2.png",
+      "hint": "Kimi K3.2 Flash上线API：1M上下文+原生视频输入"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Dory 2.0 4B NVFP4",
+      "text": "8GB 独显和 16GB 轻薄本又多了个官方狠货。NVIDIA 刚在 Hugging Face 放出 Dory 2.0 4B 的 NVFP4 权重，实查总体积仅 3.26GB，比 BF16 版直接砍掉一半多，基于 Nemotron v3 后训练数据打造，想在本地常驻轻量对话模型的可以直接拉下来试。 https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "weighted_length": 245,
+      "image": "3.png",
+      "hint": "仅3.26GB！NVIDIA开源Dory 2.0 4B端侧NVFP4权重"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Microsoft FreeHand",
+      "text": "微软悄咪咪在 GitHub 开源了一个叫 FreeHand 的 Agent 框架，核心思路特别反传统：不再写一堆死板的硬编码流程图，而是把执行决策权彻底交还给模型自己。MIT 协议直接放开用，最近模型规划能力突飞猛进，这种轻量化 Harness 确实更顺手。 https://github.com/microsoft/FreeHand",
+      "weighted_length": 244,
+      "image": "4.png",
+      "hint": "微软MIT开源Agent框架FreeHand，把决策权交还模型"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Google Workspace MCP",
+      "text": "用 MCP 接 Google 办公套件跑 AI 自动化的注意了。海外开发者刚爆出 Google Workspace 拟从 2 月 1 日起收紧政策，限制通过 API 和 MCP 读取 Gmail、Docs、日历和 Drive 数据用于任何 AI 场景。云端接口说变就变，核心工作流还是得留一手本地备份。 https://x.com/scotchmcclure/status/2137628557429874725",
+      "weighted_length": 254,
+      "image": "5.png",
+      "hint": "Google Workspace拟2月起限制AI通过API/MCP读取数据"
+    }
+  ]
+}
