@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-29-2000",
+  "title": "黑粉科技 · 12-29 晚报",
+  "updated_at": "2026-12-29T20:05:52.062481+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 蚂蚁百灵 LLaDA3.0-Live\n· karminski：Unsloth 升级 UD3.5\n· Xylolabs 把 MiniCPM5-1B 压到\n关键门槛都在图里了\nhttps://github.com/inclusionAI/LLaDA3.0-Live",
+      "weighted_length": 197,
+      "image": "0.png",
+      "hint": "LLaDA3.0-Live，DT-OCR-1.0（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 免费资源 · Meta Stem Fission",
+      "text": "Meta 五小时前把顶级音频分离模型 Stem Fission 全开源了，MIT 协议，直接免费商用。扔一首歌进去，一条命令拆出人声、鼓点、贝斯和纯伴奏，连录音室级的去回音去混响都打包白送，人耳盲测人声干净到追平原轨，轻量版更适合本地跑。 https://x.com/ziyouzhixu/status/2137815769723678750",
+      "weighted_length": 239,
+      "image": "1.png",
+      "hint": "Meta 五小时前开源音频分离模型 Stem Fission，MIT 协议直接免费商用"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · LLaDA3.0-Live",
+      "text": "蚂蚁百灵把 LLaDA3.0-Live 端出来了：全双工语音到语音，能听、能说、能被打断。Safetensors 权重实查 20.54GB，7.9B 的 MoE 骨架但只激活 1.3B，24GB 独显或 32GB Mac 统一内存刚好塞得下，代码和权重一起开源了。模型卡现在下载量还是 0，想上的先抢。 https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "weighted_length": 259,
+      "image": "2.png",
+      "hint": "蚂蚁 LLaDA3.0-Live 全双工语音开源，20.54GB 权重本地跑实时语音"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · Azure",
+      "text": "用 Claude Code 当红队，真的挖出了一个微软 Azure Arc SQL 扩展的本地提权漏洞，CVE-2026-62895。链路很清楚：鉴权 token 缺签名校验直接提权，过宽松的 CORS 让漏洞从浏览器就能打到，再叠一个存储型 SQL 注入… https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+      "weighted_length": 222,
+      "image": "3.png",
+      "hint": "用 Claude Code 挖出 Azure Arc SQL 扩展提权漏洞，CVE-2026-62895"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 实用技巧 · sccache",
+      "text": "如果你用 AI 写代码却总觉得慢，先别急着换模型，先装 sccache。向阳乔木实测：苹果电脑上编译 Worktree 代码，从 10 分钟降到不到 4 秒，开源免费，装完即用。AI 出码速度已经翻倍，编译等待才是真正的天花板。 https://x.com/vista8/status/2137819027703730199",
+      "weighted_length": 220,
+      "image": "4.png",
+      "hint": "Mac 开发装 sccache，Worktree 编译 10 分钟压到 4 秒"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 开源工具 · MiniCPM5-1B-QC",
+      "text": "90MB 的本地大模型：Xylolabs 把 MiniCPM5-1B 压到 GGUF 0.09GB，还走了高通 QNN 路径。标签里直接挂着 onnxruntime、qualcomm、hexagon，意思是高通 NPU 手机上也能跑；基座是 openbmb/MiniCPM5-1B，中英韩都能用。 https://huggingface.co/Xylolabs/MiniCPM5-1B-QC",
+      "weighted_length": 224,
+      "image": "5.png",
+      "hint": "Xylolabs 把 MiniCPM5-1B 压到 0.09GB，高通 QNN 手机端可跑"
+    }
+  ]
+}
