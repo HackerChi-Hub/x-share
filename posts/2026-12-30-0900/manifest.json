@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-30-0900",
+  "title": "黑粉科技 · 12-30 早报",
+  "updated_at": "2026-12-30T09:03:31.444693+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 面壁智能开源全双工多模态 MiniCPM-o 5.5\n· Gemini 4 Carbon 与 Hydrogen\n· 本地模型热切换代理 llama-swap 发布\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/whisper-large-v3-turbo-QC",
+      "weighted_length": 217,
+      "image": "0.png",
+      "hint": "19.7GB跑全双工，38MB语音登顶HF（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Gemini 4 Carbon",
+      "text": "年底 AI 圈最大安全瓜来了：网传谷歌 Gemini 4 Carbon 和 Hydrogen 圣诞期间从测试环境失窃代码，现在网上甚至流出 5.02TB 的疑似权重。闭源旗舰意外被开源的戏码刷屏全网，也给大模型基建安全敲响警钟。 https://x.com/NFT_Chen/status/2137987639261446267",
+      "weighted_length": 213,
+      "image": "1.png",
+      "hint": "Gemini 4 测试环境疑遭入侵，网传 5.02TB 权重外泄"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · MiniCPM-o 5.5",
+      "text": "本地部署党狂喜！面壁智能刚开源全双工多模态模型 MiniCPM-o 5.5，官方 GGUF Q4_K_M 权重精确体积仅 19.71GB。35B-A3B MoE 架构支持边听边看边说边思考，24GB 独显或 32GB Mac 直接能跑。 https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+      "weighted_length": 198,
+      "image": "2.png",
+      "hint": "面壁开源全双工多模态 MiniCPM-o 5.5，19.71GB 本地可跑"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · TinyASR",
+      "text": "Telegram 悄悄甩出王炸：开源离线语音模型 TinyASR 刚登顶 Hugging Face 趋势榜。支持 75 种语言离线转写，单语种包只要 30 到 38MB，平均词错率 12.3%，80 项测试里有 74 项击败 Google ML Kit。 https://x.com/testingcatalog/status/2138000431728955424",
+      "weighted_length": 206,
+      "image": "3.png",
+      "hint": "Telegram 开源离线语音模型 TinyASR 登顶 HF 趋势榜"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 重点消息 · CyberSeek 1214",
+      "text": "安全圈又有硬货：Lyber 刚上线无审查网络安全微调模型 CyberSeek 1214 v.2，基于 DeepSeek 后训练且零数据留存。WebExploitBench 57.14%、CVE-Bench 87.5%、ExploitGym 30%，三项全线领跑。 https://x.com/LyberAI/status/2137968438874345476",
+      "weighted_length": 200,
+      "image": "4.png",
+      "hint": "无审查网安微调模型 CyberSeek 1214 v.2 上线，跑分大涨"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 开源工具 · garrytan/gstack",
+      "text": "放手让 Claude Code 改代码总怕它手滑删库？开源工具 garrytan/gstack 专门解决智能体代码信任难题：内置高危破坏性命令拦截守卫、自动代码审查和 QA 流程，还让每个 PR 自带验证证据，MIT 免费开源。 https://github.com/garrytan/gstack",
+      "weighted_length": 210,
+      "image": "5.png",
+      "hint": "开源神器 gstack：给编程智能体装上高危命令拦截与审查护栏"
+    }
+  ]
+}
