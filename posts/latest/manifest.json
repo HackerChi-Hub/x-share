@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-31-0900",
-  "title": "黑粉科技 · 12-31 早报",
-  "updated_at": "2026-12-31T09:04:12.009520+08:00",
+  "id": "2026-12-31-1300",
+  "title": "黑粉科技 · 12-31 午报",
+  "updated_at": "2026-12-31T13:02:43.870496+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· DeepSeek-V4.1-Flash 去对齐\n· AI：仅 Gemini 4 Neon 阻止攻击医院\n· Studio：全平台 100% 本地生图音频视频\n关键门槛都在图里了\nhttps://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "weighted_length": 213,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 通义千问发布 Qwen-Audio-4 系列\n· Anthropic 因 Claude\n· Unsloth 发布 v0.1.944-beta\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/GroovaMusic",
+      "weighted_length": 193,
       "image": "0.png",
-      "hint": "5.38GB跑9B新权重，SGLang爆严重漏洞（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "35.9GB本地跑全模态，Claude陷隐秘扫描诉讼（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 开源工具 · Unsloth Creative",
-      "text": "Unsloth 把本地多模态做成了开源全家桶。新推的 Creative Studio 跨全平台运行，把 FLUX 3、Qwen-Image、MiniMax-H3 与 Kokoro 整合进同一套界面，配自定义加速内核，生图、音频和视频全部 100% 本地搞定，彻底省掉云端订阅费，折腾本地创作的可以直接试。 https://x.com/UnslothAI/status/2138283930663149622",
-      "weighted_length": 261,
+      "label": "② 重点消息 · Qwen-Audio-4",
+      "text": "阿里刚刚发布了 Qwen-Audio-4 系列，一次性放出三款专精语音模型。最亮眼的是 Live 版本，采用原生全双工架构，支持边听边说和 Agent 实时协作，彻底告别传统语音助手一问一答的卡顿延迟，实时语音交互门槛又要降一大截。 https://x.com/Alibaba_Qwen/status/2138470285439598687",
+      "weighted_length": 229,
       "image": "1.png",
-      "hint": "Unsloth 开源本地多模态套件，全平台离线生成图文音视频"
+      "hint": "通义千问开源发布 Qwen-Audio-4，原生全双工语音来了"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · Ornith-1.5-9B",
-      "text": "9B 本地模型又有新选择，Q4_K_M 体积仅 5.38GB。Xylolabs 放出 Ornith-1.5-9B 高保真 GGUF 量化版，8GB 独显或 16GB 内存 Mac 都能直接流畅跑，上线很快突破 5.2 万次下载，找轻量离线主力模型的可以先拉来测。 https://huggingface.co/Xylolabs/Ornith-1.5-9B-GGUF",
-      "weighted_length": 219,
+      "label": "③ 本地模型 · MiniCPM-o-5.5",
+      "text": "64GB 内存 Mac 用户狂喜！面壁刚更新的 MiniCPM-o-5.5 原版重达 66.95GB，Xylolabs 已经火速放出 MLX 8bit 量化版，体积直接压到 35.93GB。不用上 128GB 顶配，消费级 64GB 统一内存就能在本地稳跑最新全双工多模态模型。 https://huggingface.co/Xylolabs/MiniCPM-o-5_5-MLX-8bit",
+      "weighted_length": 229,
       "image": "2.png",
-      "hint": "Ornith-1.5-9B 高保真 GGUF 发布，Q4_K_M 仅 5.38GB"
+      "hint": "66.95GB 压到 35.93GB，64GB Mac 本地跑全双工多模态"
     },
     {
       "index": 3,
-      "label": "④ 安全预警 · CVE-2026-15978",
-      "text": "用 SGLang 部署私有模型的赶紧自查，刚爆出 CRITICAL 级漏洞 CVE-2026-15978。1.0.0 前的权重传输接口无鉴权，攻击者发 HTTP 就能把外部节点拉进进程组，不仅能窃取全部模型权重，还能反向注入篡改线上模型，务必立刻升级。 https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
-      "weighted_length": 231,
+      "label": "④ 开源工具 · Unsloth Studio",
+      "text": "以前只拿 Unsloth 做模型微调，现在它直接把多模态创作工作台卷穿了！最新 v0.1.944-beta 正式上线 Creative Studio，把生图修图、视频生成编辑、音乐创作和声音克隆全塞进一个免费开源界面，再也不用折腾一堆冲突环境了。 https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+      "weighted_length": 230,
       "image": "3.png",
-      "hint": "SGLang 爆出 CRITICAL 级未鉴权漏洞，可远程窃取并篡改权重"
+      "hint": "Unsloth 上线开源 Creative Studio，音视频图文一站搞定"
     },
     {
       "index": 4,
-      "label": "⑤ 新潮 Skill · photoskin",
-      "text": "原本 33.2MB 的 4096 像素贴图，被压成 0 图片文件、仅 1.2MB 纯代码在浏览器里实时渲染，火、雨、长剑与冬景细节全在。作者靠自制 Claude Code Skill photoskin 把图转成代码，体积暴降超 96%，做前端和独立开发的真该看看。 https://x.com/ediz_mercan/status/2138330449172656273",
-      "weighted_length": 233,
+      "label": "⑤ 重点消息 · Claude 隐私诉讼",
+      "text": "Claude 桌面端隐私风波正式进法院了！Hall Attorneys 等律所已提交 56 页集体起诉书、列出 11 项法律指控，告 Anthropic 未经同意秘密扫描用户电脑。今天连内部员工都承认客户端里藏了 Umber Finch 文件，闭源客户端权限真得盯紧点。 https://x.com/Lovislexus/status/2138440908223946998",
+      "weighted_length": 240,
       "image": "4.png",
-      "hint": "Claude Code Skill 把 33.2MB 4K 贴图压进 1.2MB 纯代码渲染"
+      "hint": "Anthropic 遭集体诉讼：Claude 被指秘密扫描用户电脑"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · Agent Memory",
-      "text": "越用 AI 写代码越觉得别扭？知名开发者 Theo 刚在 X 上泼了一盆冷水：Claude Code 和 Codex 里的 Agent 记忆与历史功能，绝大多数时候都在起反作用。他几个月前把这两项全关了，写起项目反而更顺手，从来没怀念过。上下文总跑偏的话，不妨试试关掉自动记忆。 https://x.com/theo/status/2138397215387447458",
-      "weighted_length": 263,
+      "label": "⑥ 免费资源 · Wan 2.2 I2V 14B",
+      "text": "想玩 14B 参数的 Wan 2.2 图生视频但电脑显卡扛不住？Hugging Face 飙升榜刚冲上来一个免费在线空间，基于 Gradio 封装，直接支持挂载自定义 LoRA 风格。零部署免配环境，打开浏览器传张图就能白嫖测试。 https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "weighted_length": 213,
       "image": "5.png",
-      "hint": "开发者实测避坑：关掉 Claude Code 与 Codex 自动记忆更稳"
+      "hint": "免显卡零部署！浏览器免费直玩 14B 图生视频自定义 LoRA"
     }
   ]
 }
