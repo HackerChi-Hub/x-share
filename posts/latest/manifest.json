@@ -1,55 +1,15 @@
 {
-  "id": "2027-01-01-0900",
-  "title": "黑粉科技 · 01-01 早报",
-  "updated_at": "2027-01-01T09:03:37.893082+08:00",
+  "id": "2027-01-01-114522-video",
+  "title": "黑粉科技 · 视频发布 · 手机还剩30%的电，为什么天一冷，点开录像就关机？",
+  "updated_at": "2027-01-01T11:45:27.052484+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· xAI 正式上线 Grok 5 与 grok-4.7\n· Analysis：Grok 5 智商指数暴涨 25\n· v1.3.0：支持磁盘级 MoE 缓存与 8 款新架构\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/Nemotron-Labs-Dory2.0-4B-GGUF",
-      "weighted_length": 221,
+      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
+      "text": "雪地里，手机还有三成电，看时间正常，一点录像却黑屏。回屋没充电又能开机，这电跑哪儿去了？我拿一桶水和两只杯子演给你看。\nYouTube：https://youtu.be/JCKJV5gjJXo\nB站：https://www.bilibili.com/video/BV1CX2bzpEKQ",
+      "weighted_length": 180,
       "image": "0.png",
-      "hint": "Grok 5网安登顶，19.1GB本地跑27B（总览大图，点击链接自动挂载文字与高清配图发 X）"
-    },
-    {
-      "index": 1,
-      "label": "② 重点消息 · Grok 5 API",
-      "text": "xAI 刚把 Grok 5 和 grok-4.7 正式推上 API 了。直接给到 500k 超长上下文、支持图文输入，而且彻底取消了单次输出长度限制。200k 以内输入 $2、缓存 $0.50、输出 $6 每100万 tokens，写长代码和跑 Agent 性价比很猛。 https://docs.x.ai/docs/release-notes",
-      "weighted_length": 226,
-      "image": "1.png",
-      "hint": "Grok 5 正式开放 API，500k 上下文无输出上限"
-    },
-    {
-      "index": 2,
-      "label": "③ 重点消息 · Grok 5 网安实测",
-      "text": "SemiAnalysis 刚放出 Grok 5 的网络安全实测，直接拿了 59.3% 登顶所有通用大模型第一！第二名 Muse Wonder Full 只有 35.2%，差距直接断层，全榜只输给 OpenAI 专用安全模型 GPT-6.2 Cyber，单任务成本才 $2.71。 https://x.com/SemiAnalysis_/status/2138743160742289667",
-      "weighted_length": 222,
-      "image": "2.png",
-      "hint": "Grok 5 拿下通用模型网络安全实测第一，得分 59.3%"
-    },
-    {
-      "index": 3,
-      "label": "④ 开源工具 · llama.cpp v1.3.0",
-      "text": "本地跑大模型必更！llama.cpp 刚发了 v1.3.0 大版本，一口气把 GLM-5.4、MiniCPM-o 5.5 等新模型全支持了。最实用的是新增了磁盘级 MoE 缓存分层、稀疏 KV 卸载和持久化 Prompt 缓存，小内存跑大 MoE 又稳了一截。 https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
-      "weighted_length": 222,
-      "image": "3.png",
-      "hint": "llama.cpp v1.3.0 发布：磁盘级 MoE 缓存与 8 款新模型"
-    },
-    {
-      "index": 4,
-      "label": "⑤ 本地模型 · Qwen3.8-27B GGUF",
-      "text": "开源社区这版 Qwen3.8-27B 去审查 GGUF 彻底火了，10 天狂涨 103 万下载。作者直接给了 23 档量化，4-bit 占约 19.1GB 显存，24GB 显卡或者 32GB Mac 都能流畅本地跑，做本地红队安全测试或无拒答创作很省事。 https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-      "weighted_length": 218,
-      "image": "4.png",
-      "hint": "Qwen3.8-27B 去审查量化版走红，19.1GB 即可本地跑"
-    },
-    {
-      "index": 5,
-      "label": "⑥ 免费资源 · Telegram TinyASR",
-      "text": "Telegram 悄悄在 Hugging Face 开源了 TinyASR 语音转文字模型，主打的就是手机端完全离线运行。不用连云端服务器、不花一分钱 API 费，录音也不用担心隐私泄露，做本地语音笔记或者移动端 AI 助手的强烈建议收下。 https://huggingface.co/TelegramMessenger/TinyASR",
-      "weighted_length": 223,
-      "image": "5.png",
-      "hint": "Telegram 开源 TinyASR，手机端完全离线语音转文字"
+      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
     }
   ]
 }
