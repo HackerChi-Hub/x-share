@@ -1,15 +1,55 @@
 {
-  "id": "2027-01-01-114522-video",
-  "title": "黑粉科技 · 视频发布 · 手机还剩30%的电，为什么天一冷，点开录像就关机？",
-  "updated_at": "2027-01-01T11:45:27.052484+08:00",
+  "id": "2027-01-01-1300",
+  "title": "黑粉科技 · 01-01 午报",
+  "updated_at": "2027-01-01T13:03:13.454440+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "🎬 正片发布 · 一键带封面与视频链接发 X",
-      "text": "雪地里，手机还有三成电，看时间正常，一点录像却黑屏。回屋没充电又能开机，这电跑哪儿去了？我拿一桶水和两只杯子演给你看。\nYouTube：https://youtu.be/JCKJV5gjJXo\nB站：https://www.bilibili.com/video/BV1CX2bzpEKQ",
-      "weighted_length": 180,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 蚂蚁百灵发布 10 合 1 融合多模态模型\n· Anthropic 承认自 2024 年 6\n· llama.cpp 发布 b13880\n关键门槛都在图里了\nhttps://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
+      "weighted_length": 200,
       "image": "0.png",
-      "hint": "点击蓝色主按钮即可自动带上 16:9 正式封面与线上视频链接跳转 X，直接点「发帖」即可。"
+      "hint": "16.5GB跑27B多模态，Claude曝跨年隐私泄露（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Anthropic 隐私泄露",
+      "text": "Anthropic 承认自 2024 年 6 月起，向外部公司泄露用户私密对话标题、逐字提示词与手机定位，Claude 全档位订阅和 Claude Code 均中招。拿云端 AI 处理敏感代码与私密信息，数据边界真得留心，核心流程最好备一套本地模型。 https://x.com/Binkg_/status/2138824410429554825",
+      "weighted_length": 231,
+      "image": "1.png",
+      "hint": "Anthropic 承认跨年泄露全档位用户私密提示词与定位"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen3.8-27B",
+      "text": "蚂蚁百灵放出 10 合 1 融合多模态模型 Uni-Merge-Qwen3.8-27B，实查 Q4_K_M 精确体积 16.5GB 外加 0.87GB 视觉投影文件。手头有 24GB 独显或 32GB 以上 Mac 统一内存就能直接本地拉起，27B 级通用图文模型已经稳稳落进个人主机门槛里。 https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+      "weighted_length": 242,
+      "image": "2.png",
+      "hint": "蚂蚁百灵 27B 十合一多模态模型上线，Q4 仅占 16.5GB"
+    },
+    {
+      "index": 3,
+      "label": "④ 重点消息 · PewDiePie Ajax",
+      "text": "顶流博主 PewDiePie 闷头折腾一年多，正式发布自研 AI 模型 Ajax。他在视频里直接炮轰 Anthropic 和 ChatGPT 不支持本地 AI 发展，并直言更偏爱支持自由使用的中国开源 AI。连游戏圈顶流都在用脚投票，本地化与开源浪潮已经藏不住了。 https://x.com/officialrnintel/status/2138799603503726850",
+      "weighted_length": 241,
+      "image": "3.png",
+      "hint": "PewDiePie 发布自研 AI 模型 Ajax，公开力挺本地与中国开源 AI"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 开源工具 · Flarewright",
+      "text": "受够了改一点特效就得重启 Godot 看实机，开发者直接撸出 MIT 开源网页 VFX 工作台 Flarewright。打开浏览器就能实时切换剑气、火环、雷箭等效果，一口气覆盖 3D、像素、水墨、二次元和复古 3D 风格，零配置免安装就能白嫖调试。 https://x.com/BeyondTheBoxCN/status/2138809937161855407",
+      "weighted_length": 236,
+      "image": "4.png",
+      "hint": "MIT 开源网页 VFX 工作台 Flarewright，告别反复重启引擎"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 实用技巧 · Agent Skills",
+      "text": "常用 Claude Code 等 Agent 工具的朋友注意了，宝玉提醒定期检查 ~/.agents/skills 与 ~/.claude/skills 目录。平时顺手装的冗余 Skill 会持续占据系统提示词，白白吞噬上下文窗口与推理预算，用不到的早点删掉省心又省钱。 https://x.com/dotey/status/2138787146429288904",
+      "weighted_length": 231,
+      "image": "5.png",
+      "hint": "定期清理本地冗余 Agent Skill，别让无用定义白吃上下文"
     }
   ]
 }
