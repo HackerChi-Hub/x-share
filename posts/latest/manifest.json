@@ -1,55 +1,55 @@
 {
-  "id": "2026-12-31-2000",
-  "title": "黑粉科技 · 12-31 晚报",
-  "updated_at": "2026-12-31T20:03:32.340584+08:00",
+  "id": "2027-01-01-0900",
+  "title": "黑粉科技 · 01-01 早报",
+  "updated_at": "2027-01-01T09:03:37.893082+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 面壁智能发布全双工多模态模型 MiniCPM-o-5_…\n· VoiceDive：不到 1 元/小时平替 500\n· Unsloth 推出开源免费本地多模态套件\n关键门槛都在图里了\nhttps://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "weighted_length": 228,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· xAI 正式上线 Grok 5 与 grok-4.7\n· Analysis：Grok 5 智商指数暴涨 25\n· v1.3.0：支持磁盘级 MoE 缓存与 8 款新架构\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/Nemotron-Labs-Dory2.0-4B-GGUF",
+      "weighted_length": 221,
       "image": "0.png",
-      "hint": "4.32GB端侧新模型与1元/时开源平替（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "Grok 5网安登顶，19.1GB本地跑27B（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 本地模型 · Nemotron Dory 2.0",
-      "text": "英伟达刚放出 4.32GB 的 Nemotron Dory 2.0 4B 量化版，8GB 独显或 16GB 统一内存的 Mac 就能直接本地跑。它采用 NVFP4 与 GGUF 格式原生适配 llama.cpp，更新仅 6 小时下载已破 2069 次，家里有轻薄本或入门显卡想低成本体验离线文本推理的… https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
-      "weighted_length": 249,
+      "label": "② 重点消息 · Grok 5 API",
+      "text": "xAI 刚把 Grok 5 和 grok-4.7 正式推上 API 了。直接给到 500k 超长上下文、支持图文输入，而且彻底取消了单次输出长度限制。200k 以内输入 $2、缓存 $0.50、输出 $6 每100万 tokens，写长代码和跑 Agent 性价比很猛。 https://docs.x.ai/docs/release-notes",
+      "weighted_length": 226,
       "image": "1.png",
-      "hint": "英伟达放出 4.32GB 本地新模型，8GB 独显即可流畅运行"
+      "hint": "Grok 5 正式开放 API，500k 上下文无输出上限"
     },
     {
       "index": 2,
-      "label": "③ 免费资源 · VoiceDive",
-      "text": "不用再花 500 美元开 ChatGPT Pro 会员了，有开发者把 10 万人围观的 SkyDive 平替项目 VoiceDive 正式免费开源。它取消了每周时长限制，只需接上 OpenRouter API 就能用，实测连续跑一小时花费不到 1 元人民币… https://x.com/KinGao476942/status/2138541102932328810",
-      "weighted_length": 221,
+      "label": "③ 重点消息 · Grok 5 网安实测",
+      "text": "SemiAnalysis 刚放出 Grok 5 的网络安全实测，直接拿了 59.3% 登顶所有通用大模型第一！第二名 Muse Wonder Full 只有 35.2%，差距直接断层，全榜只输给 OpenAI 专用安全模型 GPT-6.2 Cyber，单任务成本才 $2.71。 https://x.com/SemiAnalysis_/status/2138743160742289667",
+      "weighted_length": 222,
       "image": "2.png",
-      "hint": "开源项目 VoiceDive 上线，每小时不到 1 元平替 500 美元会员"
+      "hint": "Grok 5 拿下通用模型网络安全实测第一，得分 59.3%"
     },
     {
       "index": 3,
-      "label": "④ 开源工具 · Unsloth Studio",
-      "text": "本地多模态创作门槛又被拉低了，Unsloth 团队刚推出免费开源的 Unsloth Creative Studio，把本地生图、带音效视频生成和声音克隆全部塞进一个套件里。过去折腾这三样得配好几套独立环境，现在一个开源工具全包圆，想摆脱云端订阅费的本地部署玩家值得重点关注。 https://x.com/UnslothAI/status/2138432859161694579",
-      "weighted_length": 266,
+      "label": "④ 开源工具 · llama.cpp v1.3.0",
+      "text": "本地跑大模型必更！llama.cpp 刚发了 v1.3.0 大版本，一口气把 GLM-5.4、MiniCPM-o 5.5 等新模型全支持了。最实用的是新增了磁盘级 MoE 缓存分层、稀疏 KV 卸载和持久化 Prompt 缓存，小内存跑大 MoE 又稳了一截。 https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "weighted_length": 222,
       "image": "3.png",
-      "hint": "Unsloth 推出免费开源本地多模态套件，生图视频配音全集成"
+      "hint": "llama.cpp v1.3.0 发布：磁盘级 MoE 缓存与 8 款新模型"
     },
     {
       "index": 4,
-      "label": "⑤ 新潮 Skill · impeccable",
-      "text": "写前端老觉得 AI 生成的界面一股粗糙模板味？GitHub 上飙到 13.4 万星的 Rust 开源项目 impeccable 专门治这个病。它给编程 Agent 配了一套设计词表与审查流程，开发时引导优化视觉细节，交付前自动审计拦截劣质产出，采用 Apache-2.0 协议完全免费… https://github.com/pbakaus/impeccable",
-      "weighted_length": 256,
+      "label": "⑤ 本地模型 · Qwen3.8-27B GGUF",
+      "text": "开源社区这版 Qwen3.8-27B 去审查 GGUF 彻底火了，10 天狂涨 103 万下载。作者直接给了 23 档量化，4-bit 占约 19.1GB 显存，24GB 显卡或者 32GB Mac 都能流畅本地跑，做本地红队安全测试或无拒答创作很省事。 https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "weighted_length": 218,
       "image": "4.png",
-      "hint": "13.4 万星 Rust 开源神器 impeccable，专治 AI 编程粗糙产出"
+      "hint": "Qwen3.8-27B 去审查量化版走红，19.1GB 即可本地跑"
     },
     {
       "index": 5,
-      "label": "⑥ 重点消息 · Claude Code",
-      "text": "用过 Claude Code 的开发者赶紧排查本机环境！海外社区刚爆出实测警报：就算你已经彻底卸载了 Claude Code，浏览器里依然可能被 Sift 持续追踪。尽管 Anthropic 此前就 Umber Finch 致歉称只是已关闭的 10% 测试，但扫描机器仍发现残留，安全底线不能掉以轻心。 https://x.com/PokeBenchTV/status/2138469599234441458",
-      "weighted_length": 266,
+      "label": "⑥ 免费资源 · Telegram TinyASR",
+      "text": "Telegram 悄悄在 Hugging Face 开源了 TinyASR 语音转文字模型，主打的就是手机端完全离线运行。不用连云端服务器、不花一分钱 API 费，录音也不用担心隐私泄露，做本地语音笔记或者移动端 AI 助手的强烈建议收下。 https://huggingface.co/TelegramMessenger/TinyASR",
+      "weighted_length": 223,
       "image": "5.png",
-      "hint": "隐私警报：实测卸载 Claude Code 后浏览器仍遭 Sift 追踪"
+      "hint": "Telegram 开源 TinyASR，手机端完全离线语音转文字"
     }
   ]
 }
