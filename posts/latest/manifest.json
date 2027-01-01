@@ -1,55 +1,55 @@
 {
-  "id": "2027-01-01-1300",
-  "title": "黑粉科技 · 01-01 午报",
-  "updated_at": "2027-01-01T13:03:13.454440+08:00",
+  "id": "2027-01-01-2000",
+  "title": "黑粉科技 · 01-01 晚报",
+  "updated_at": "2027-01-01T20:03:52.765268+08:00",
   "entries": [
     {
       "index": 0,
       "label": "① 本期总览 · 全景风向",
-      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 蚂蚁百灵发布 10 合 1 融合多模态模型\n· Anthropic 承认自 2024 年 6\n· llama.cpp 发布 b13880\n关键门槛都在图里了\nhttps://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
-      "weighted_length": 200,
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Xylolabs 发布 Gemma 4\n· PewDiePie 发布单卡本地模型 Ajax\n· Dyalith：纯 Rust、零 CUDA 依赖的\n关键门槛都在图里了\nhttps://huggingface.co/bartowski/worv-ai_WoRV-0-9B-GGUF",
+      "weighted_length": 202,
       "image": "0.png",
-      "hint": "16.5GB跑27B多模态，Claude曝跨年隐私泄露（总览大图，点击链接自动挂载文字与高清配图发 X）"
+      "hint": "15.6GB跑Gemma4，9B单卡基准翻倍（总览大图，点击链接自动挂载文字与高清配图发 X）"
     },
     {
       "index": 1,
-      "label": "② 重点消息 · Anthropic 隐私泄露",
-      "text": "Anthropic 承认自 2024 年 6 月起，向外部公司泄露用户私密对话标题、逐字提示词与手机定位，Claude 全档位订阅和 Claude Code 均中招。拿云端 AI 处理敏感代码与私密信息，数据边界真得留心，核心流程最好备一套本地模型。 https://x.com/Binkg_/status/2138824410429554825",
-      "weighted_length": 231,
+      "label": "② 本地模型 · Gemma-4-26B-GGUF",
+      "text": "Gemma 4 26B-A4B 的去对齐 GGUF 量化版刚放出来，下载量已经冲到 2.29 万了。Q4_K_M 主权重精确 15.64GB，加上 1.11GB 视觉模块，24GB 独显或 32GB 内存 Mac 直接本地跑满血图文多模态，小显存记得关掉 thinking 防爆上下文。 https://huggingface.co/Xylolabs/gemma-4-26B-A4B-it-Uncensored-GGUF",
+      "weighted_length": 233,
       "image": "1.png",
-      "hint": "Anthropic 承认跨年泄露全档位用户私密提示词与定位"
+      "hint": "Gemma 4 26B 去对齐多模态 GGUF 放出，15.64GB 本地直跑"
     },
     {
       "index": 2,
-      "label": "③ 本地模型 · Qwen3.8-27B",
-      "text": "蚂蚁百灵放出 10 合 1 融合多模态模型 Uni-Merge-Qwen3.8-27B，实查 Q4_K_M 精确体积 16.5GB 外加 0.87GB 视觉投影文件。手头有 24GB 独显或 32GB 以上 Mac 统一内存就能直接本地拉起，27B 级通用图文模型已经稳稳落进个人主机门槛里。 https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
-      "weighted_length": 242,
+      "label": "③ 重点消息 · Ajax / Qwen3.5-9B",
+      "text": "魔幻现实来了：PewDiePie 发布了能在单张显卡本地跑的 AI 模型 Ajax。靠自研 Agent 框架和额外训练，他硬生生把 Qwen 3.5 9B 在 GAIA 基准上的成绩从 26.2% 翻倍拉到了 54.7%。这说明端侧小模型远没到天花板，外围调度才是真杀手锏。 https://x.com/KalshiAI/status/2138833791393358110",
+      "weighted_length": 240,
       "image": "2.png",
-      "hint": "蚂蚁百灵 27B 十合一多模态模型上线，Q4 仅占 16.5GB"
+      "hint": "PewDiePie 开源单卡模型 Ajax，9B 模型 GAIA 基准直接翻倍"
     },
     {
       "index": 3,
-      "label": "④ 重点消息 · PewDiePie Ajax",
-      "text": "顶流博主 PewDiePie 闷头折腾一年多，正式发布自研 AI 模型 Ajax。他在视频里直接炮轰 Anthropic 和 ChatGPT 不支持本地 AI 发展，并直言更偏爱支持自由使用的中国开源 AI。连游戏圈顶流都在用脚投票，本地化与开源浪潮已经藏不住了。 https://x.com/officialrnintel/status/2138799603503726850",
-      "weighted_length": 241,
+      "label": "④ 开源工具 · Dyalith",
+      "text": "受够了折腾动辄几个 G 的 CUDA 环境和版本报错？刚冒头的开源项目 Dyalith 直接用纯 Rust 写了个零 CUDA 依赖的 GPU 推理引擎，从老将 Volta 到最新 Blackwell 架构显卡全支持。本地 AI 推理去 CUDA 化又往前迈了一大步。 https://github.com/dyalith/dyalith",
+      "weighted_length": 229,
       "image": "3.png",
-      "hint": "PewDiePie 发布自研 AI 模型 Ajax，公开力挺本地与中国开源 AI"
+      "hint": "纯 Rust 零 CUDA 的开源 GPU 推理引擎 Dyalith 亮相"
     },
     {
       "index": 4,
-      "label": "⑤ 开源工具 · Flarewright",
-      "text": "受够了改一点特效就得重启 Godot 看实机，开发者直接撸出 MIT 开源网页 VFX 工作台 Flarewright。打开浏览器就能实时切换剑气、火环、雷箭等效果，一口气覆盖 3D、像素、水墨、二次元和复古 3D 风格，零配置免安装就能白嫖调试。 https://x.com/BeyondTheBoxCN/status/2138809937161855407",
-      "weighted_length": 236,
+      "label": "⑤ 新潮 Skill · affaan-m/ECC",
+      "text": "模型越来越强，决定编程效率上限的其实是外围 Harness。GitHub 上 33 万星的 MIT 开源框架 ECC 把 Skills、记忆、安全规则和研究优先开发流全打通了，Claude Code、Codex、Cursor 都能直接接入，刚又推送了新年更新。 https://github.com/affaan-m/ECC",
+      "weighted_length": 225,
       "image": "4.png",
-      "hint": "MIT 开源网页 VFX 工作台 Flarewright，告别反复重启引擎"
+      "hint": "33 万星开源 Agent 性能框架 ECC，一站式打通记忆与安全"
     },
     {
       "index": 5,
-      "label": "⑥ 实用技巧 · Agent Skills",
-      "text": "常用 Claude Code 等 Agent 工具的朋友注意了，宝玉提醒定期检查 ~/.agents/skills 与 ~/.claude/skills 目录。平时顺手装的冗余 Skill 会持续占据系统提示词，白白吞噬上下文窗口与推理预算，用不到的早点删掉省心又省钱。 https://x.com/dotey/status/2138787146429288904",
-      "weighted_length": 231,
+      "label": "⑥ 实用技巧 · Grok 5 服务条款",
+      "text": "提醒所有写代码的朋友：别随便拿 Grok 5 个人版查商业项目 bug。服务条款第 4 条写得很直白，代码归你，但 SpaceXSI 获得永久、不可撤销、可用于任何目的的免费复制修改与再授权权利。核心代码排错，还是切回本地模型最踏实。 https://x.com/heydengai/status/2138851194978410949",
+      "weighted_length": 233,
       "image": "5.png",
-      "hint": "定期清理本地冗余 Agent Skill，别让无用定义白吃上下文"
+      "hint": "用 Grok 5 个人版查 bug 前先看第 4 条，代码或被永久授权"
     }
   ]
 }
