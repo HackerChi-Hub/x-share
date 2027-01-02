@@ -1,15 +1,55 @@
 {
-  "id": "20270102-ai2026-Wh8ubvdYlAo",
-  "title": "黑粉科技 · 2026 AI 年度回顾",
-  "updated_at": "2027-01-02T14:29:47.574817+08:00",
+  "id": "2027-01-02-2000",
+  "title": "黑粉科技 · 01-02 晚报",
+  "updated_at": "2027-01-02T20:03:28.847904+08:00",
   "entries": [
     {
       "index": 0,
-      "label": "2026 AI 年度回顾",
-      "text": "机器人拿了 91.7 分，为什么还会夹住果篮的边？\n翻到计分细则我才发现，清掉不该放的水果、找来指定的水果，光这两步就值 60 分。91.7 是平均得分。\n我挑了四条线回看 2026 年的 AI，片尾留了三个能验证的预测。\nhttps://youtu.be/Wh8ubvdYlAo",
-      "weighted_length": 220,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· Qwen4-35B-A3B 无审核 GGUF 下载破\n· Jin：Nvidia Nemotron 4\n· v1.8.0：全迁移 NVRTC/hipRTC\n关键门槛都在图里了\nhttps://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+      "weighted_length": 199,
       "image": "0.png",
-      "hint": ""
+      "hint": "35B无审核24GB可跑，Gemma减算44%（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 本地模型 · Qwen4-35B-A3B",
+      "text": "本地无审核 MoE 彻底火了：Qwen4-35B-A3B-Uncensored-GGUF 13 天下载飙升 744 万次，累计突破 2267 万。总参 35B 但每次只激活 3B，4-bit 约占 24GB，RTX 3090/4090 或 32GB 内存 Mac 都能流畅本地跑，还提供 IQ2 到 IQ3 等 8 档量化可选。 https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "weighted_length": 246,
+      "image": "1.png",
+      "hint": "无审核 35B MoE 13 天狂飙 744 万下载，24GB 显存流畅跑"
+    },
+    {
+      "index": 2,
+      "label": "③ 开源工具 · ExLlamaV3 v1.8.0",
+      "text": "用消费级显卡本地跑低比特大模型的可以升级了：ExLlamaV3 刚发布 v1.8.0，内核全面迁移至 NVRTC 与 hipRTC，显著加快构建与 CUDA、HIP 注意力及 GEMM 计算，还新增 NUMA 感知多 CPU 张量并行卸载与更快投机解码，显存吃紧时更好扛。 https://github.com/turboderp-org/exllamav3/releases/tag/v1.8.0",
+      "weighted_length": 239,
+      "image": "2.png",
+      "hint": "ExLlamaV3 v1.8.0 大更：NVRTC 提速并支持多 CPU 卸载"
+    },
+    {
+      "index": 3,
+      "label": "④ 免费资源 · River Pilot",
+      "text": "想免费体验多智能体协作编程的可以顺手领一波：River AI 旗下编程应用 River Pilot 日活连续翻倍，官方宣布给所有用户发放一大批免费额度，覆盖 Astra、Claude、Gemini、Kimi 和 DeepSeek 五大主流模型，直接上手测多 Agent 协同省下不少 API 费。 https://x.com/river_ai_inc/status/2139145826601697314",
+      "weighted_length": 253,
+      "image": "3.png",
+      "hint": "多 Agent 编程应用 River Pilot 送大额五大模型免费额度"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 重点消息 · Gemma 4 31B",
+      "text": "推理模型老爱啰嗦拖慢响应，Google 官方刚放出实操解法：用 Tunix 在 Cloud TPU v6e 上对 Gemma 4 31B 做端到端 GRPO 强化学习微调，直接把平均思考 Token 砍掉 44.4%，多轮对话延迟同步降低 26.4%，省算力又提速。 https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "weighted_length": 223,
+      "image": "4.png",
+      "hint": "Google 用 GRPO 微调 Gemma 4：思考少 44.4%、延迟降 26.4%"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Anthropic 隐私风波",
+      "text": "Anthropic 这次真被隐私与反欺诈风波架在火上了：工程负责人 Rahul Patil 亲自发长文致歉，坦承团队过去几天深度排查用户隐私和反欺诈系统时确实发现了失误。大厂闭源桌面端到底在后台收什么数据，再次成了开发者最敏感的红线。 https://x.com/AnthropicAI/status/2138823724597948788",
+      "weighted_length": 235,
+      "image": "5.png",
+      "hint": "Anthropic 工程负责人致歉：承认隐私与反欺诈系统有失误"
     }
   ]
 }
