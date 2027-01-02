@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-02-0900",
+  "title": "黑粉科技 · 01-02 早报",
+  "updated_at": "2027-01-02T09:03:23.475175+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 蚂蚁百灵开源 Uni-Merge-Qwen3.5-4B…\n· Grok：1.8T 循环模型由 22 万张\n· Atomic Engine 发布 v0.1.66-r2…\n关键门槛都在图里了\nhttps://huggingface.co/Xylolabs/WoRV-0-9B-Uncensored-GGUF",
+      "weighted_length": 213,
+      "image": "0.png",
+      "hint": "3.4GB跑16合1视觉模型，警惕Mac窃密木马（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 安全预警 · RPG Stealer",
+      "text": "Mac 用户紧急避坑：一款伪装成 Chrome 更新的窃密木马 RPG Stealer 正在扩散，专门收割 Claude Code、Codex、Gemini、Cursor 和 Copilot 的账号凭证，连带加密钱包一起盗取。更新浏览器请务必走官方通道，别轻信网页弹窗安装包。 https://x.com/Pirat_Nation/status/2139090785223991710",
+      "weighted_length": 236,
+      "image": "1.png",
+      "hint": "假 Chrome 更新木马专偷 5 款主流 AI 工具凭证"
+    },
+    {
+      "index": 2,
+      "label": "③ 本地模型 · Qwen3.5-4B-16in1",
+      "text": "蚂蚁百灵刚开源了 16 合 1 多模态小钢炮 Uni-Merge-Qwen3.5-4B，Q4 量化权重仅 2.77GB，加上视觉编码器总共 3.4GB，8GB 独显或 16GB Mac 都能流畅本地跑。单模型覆盖 OCR、文档解析、GUI 定位和编程数学，端侧实用度拉满。 https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+      "weighted_length": 230,
+      "image": "2.png",
+      "hint": "蚂蚁百灵开源 3.4GB 本地 16 合 1 多模态模型"
+    },
+    {
+      "index": 3,
+      "label": "④ 开源工具 · Atomic Engine",
+      "text": "低显存跑 MoE 大模型又有新黑科技。Atomic Engine 发布 0.1.66-r24，给 DeepSeek V4.1 Flash 接入内置 RL40 预测器，根据前一个 token 提前预判 IQ2_XXS 冷专家布局并动态流式调度，把内存预算死死锁在消费级机器范围内。 https://github.com/AtomicBot-ai/atomic-engine/releases/tag/atomic-v0.1.66-r24",
+      "weighted_length": 229,
+      "image": "3.png",
+      "hint": "Atomic Engine 接入 RL40 预测器流式跑 DeepSeek"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 新潮 Skill · Brainmaxxing",
+      "text": "Grok Bot 开发者 Lauren Tan 刚给 Claude Code 开源了一套自我进化记忆系统 Brainmaxxing。它能记住你每次指出的错误，从历史对话里自动提炼工程经验，还会定期整理记忆、反向优化本地 Skills，直接把仓库丢给它就能接入使用。 https://x.com/MMaxFan/status/2139054611684315326",
+      "weighted_length": 234,
+      "image": "4.png",
+      "hint": "Claude Code 开源持续记忆与技能自进化系统"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 重点消息 · Grok 5 Looped",
+      "text": "Grok 5 底层架构参数刚被扒出：1.8T 参数采用循环（Looped）结构，动用 22 万张英伟达 GB300 芯片，仅用 11 天就训完 100T tokens。今年不止 Arcee，顶级闭源旗舰也全面押注循环推理架构，算力压榨到极致了。 https://x.com/scaling01/status/2139122909352284389",
+      "weighted_length": 217,
+      "image": "5.png",
+      "hint": "Grok 5 底层架构曝光：1.8T 循环模型 11 天训完"
+    }
+  ]
+}
