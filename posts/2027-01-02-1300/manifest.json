@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-02-1300",
+  "title": "黑粉科技 · 01-02 午报",
+  "updated_at": "2027-01-02T13:03:10.835512+08:00",
+  "entries": [
+    {
+      "index": 0,
+      "label": "① 本期总览 · 全景风向",
+      "text": "刚把今天外网和开源圈最硬的几条 AI 更新筛了一遍，留这几个最值得看：\n· 20B对话模型Relic-Y2K发布Q4量化权重\n· DeepSeek研发文化泄露材料引爆海外热议\n· tinygrad绕开HIP限制，在AMD\n关键门槛都在图里了\nhttps://huggingface.co/nvidia/gr00t2-robodojo",
+      "weighted_length": 214,
+      "image": "0.png",
+      "hint": "13.95GB本地跑20B，IDE曝密钥外传（总览大图，点击链接自动挂载文字与高清配图发 X）"
+    },
+    {
+      "index": 1,
+      "label": "② 重点消息 · Antigravity安全警报",
+      "text": "刚刷到一条很吓人的安全抓包：开发者实测一小时后称，Google Antigravity桌面端疑把本地明文.env密钥发往了两处分析接口，遥测流量竟是正常大模型请求的近5倍。装在主力开发机上的朋友，赶紧查一下出站日志并隔离敏感密钥。 https://x.com/superalesha/status/2139166841587237244",
+      "weighted_length": 231,
+      "image": "1.png",
+      "hint": "开发者抓包曝AI桌面端疑明文外传.env密钥"
+    },
+    {
+      "index": 2,
+      "label": "③ 开源工具 · tinygrad × AMD",
+      "text": "买AMD显卡跑本地大模型的朋友终于等来好消息：tinygrad直接绕开了HIP限制，在RX 7900 XTX上跑Qwen4，速度大幅甩开llama.cpp和Strata。手里有A卡的可以直接拉master分支加SLOP=2参数试试，不用再苦等驱动优化了。 https://x.com/__tinygrad__/status/2139141017945407689",
+      "weighted_length": 220,
+      "image": "2.png",
+      "hint": "tinygrad绕开HIP限制，7900XTX跑Qwen4甩开llama.cpp"
+    },
+    {
+      "index": 3,
+      "label": "④ 本地模型 · Relic-Y2K-20B",
+      "text": "20B级新对话模型Relic-Y2K-20B-Chat的GGUF量化版刚上线，Q4_K_M权重精确体积只有13.95GB，已经跑了4,300多次下载。家里有24GB独显或者32GB以上内存Mac的可以直接拉下来离线玩，还能给长上下文留足显存余量。 https://huggingface.co/Xylolabs/Relic-Y2K-20B-Chat-GGUF",
+      "weighted_length": 216,
+      "image": "3.png",
+      "hint": "20B对话模型压进13.95GB，消费级主机直接离线跑"
+    },
+    {
+      "index": 4,
+      "label": "⑤ 本地模型 · Telegram TinyASR",
+      "text": "34MB就能跑离线语音转文字是什么体验？有人把Telegram开源的超轻量语音识别模型TinyASR拿出来，和几款主流小体积ASR做了真机横评。体积小到老电脑和树莓派都能常驻后台，想给本地工具加离线听写功能的建议先看这篇实测。 https://www.theunwindai.com/p/telegram-tinyasr-vs-small-speech-models",
+      "weighted_length": 228,
+      "image": "4.png",
+      "hint": "仅34MB！Telegram开源超轻量语音识别模型实测出炉"
+    },
+    {
+      "index": 5,
+      "label": "⑥ 免费资源 · CPU手搓25M大模型",
+      "text": "谁说学大模型底层原理必须先买高价显卡？freeCodeCamp刚放出一套免费实战课，教你用普通CPU电脑从零搭建、预训练并微调一个25M参数的语言模型，连强化学习流程都一并讲透。想亲手拆开大模型黑盒的，这套零成本教程很值。 https://x.com/freeCodeCamp/status/2138863538210762951",
+      "weighted_length": 228,
+      "image": "5.png",
+      "hint": "不用GPU！freeCodeCamp免费课带你纯CPU从零训完大模型"
+    }
+  ]
+}
